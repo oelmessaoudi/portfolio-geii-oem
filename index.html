@@ -3,416 +3,293 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oussama El Messaoudi, systèmes embarqués et automatisme</title>
+<title>Oussama El Messaoudi, électronique et systèmes embarqués</title>
 <meta name="description" content="Portfolio d'Oussama El Messaoudi, étudiant en BUT GEII à l'IUT de Troyes : électronique, systèmes embarqués et automatisme industriel.">
 <script>try{if(localStorage.anim!=='off')document.documentElement.classList.add('anim')}catch(e){document.documentElement.classList.add('anim')}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
-:root{--w:#fff;--k:#0b0b0b;--g:#5c5c5c;--s:#ededed;--r:#e3170a;--m:clamp(20px,3.2vw,56px);--gap:24px;--bar:56px;
---t:Archivo,'Arial Narrow',Arial,sans-serif;--c:'STIX Two Text',Georgia,serif;--e:cubic-bezier(.22,1,.36,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 24px);-webkit-text-size-adjust:100%}
-body{background:var(--w);color:var(--k);font:400 1.1875rem/1.58 var(--c)}
-img{display:block;max-width:100%}ul,ol{list-style:none}
-h1,h2,h3,.big{font-family:var(--t);font-weight:900;font-stretch:62%;letter-spacing:-.005em;word-spacing:.07em;line-height:.95;text-wrap:balance;overflow-wrap:break-word}
-h2{font-size:clamp(3.5rem,10.5vw,11rem)}h2.sm{font-size:clamp(3.2rem,7.5vw,7rem)}
-h3{font-size:clamp(2rem,3.6vw,3.4rem)}
-nav,.btn,figcaption,small,label,.ui{font-family:var(--t);font-weight:500}
-figcaption{font-size:.9rem;line-height:1.45;color:var(--g);padding-top:12px}
-a{color:inherit}:focus-visible{outline:3px solid var(--k);outline-offset:4px}
-.lk{text-decoration:none;padding-bottom:3px;background:linear-gradient(var(--r),var(--r)) 0 100%/100% 2px no-repeat;transition:background-size .35s var(--e)}
-.lk:hover{background-size:0 2px;background-position:100% 100%}
-.wrap{padding:0 var(--m);max-width:2100px;margin:0 auto}
-section{padding-top:clamp(96px,13vw,190px)}
-.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
-.lead{font-size:clamp(1.45rem,2.3vw,2.1rem);line-height:1.34;text-wrap:pretty}
-.txt{max-width:62ch}.txt p+h3{margin-top:44px}.txt h3{margin-bottom:12px}
+:root{--ink:#1d1d1f;--mid:#3d424b;--line:#cbd0d8;--soft:#fff;--bg:#eceff3;--blue:#0a5fd0;--blue2:#0850b2;--font:"Hanken Grotesk",-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:clip;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}ul,ol{list-style:none;padding:0}a{color:var(--blue);text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.w{width:min(1040px,100% - 44px);margin-inline:auto}
+h1,h2,h3{font-weight:600;text-wrap:balance}
+h2{font-size:clamp(28px,3.1vw,38px);line-height:1.14;letter-spacing:-.02em}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.008em}
+.sub{font-size:clamp(18px,1.6vw,20px);line-height:1.45;color:var(--mid);text-wrap:pretty}
+.lk{position:relative}.lk::after{content:"";position:absolute;inset:auto 0 -2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.lk:hover::after,.lk:focus-visible::after{transform:scaleX(1);transform-origin:left}
 
-header{position:sticky;top:0;z-index:20;background:var(--w)}
-header .wrap{height:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:16px}
-header b{font:900 1.35rem var(--t);font-stretch:62%;text-decoration:none}
-nav{display:flex;gap:clamp(14px,2.4vw,34px);font-size:.98rem}
-nav a{text-decoration:none;padding:8px 0;background:linear-gradient(var(--r),var(--r)) 0 calc(100% - 4px)/0 2px no-repeat;transition:background-size .3s var(--e)}nav a:hover{background-size:100% 2px}
-#prog{position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--r);transform:scaleX(0);transform-origin:0 50%}
+header{position:sticky;top:0;z-index:10;background:rgb(236 239 243/.86);backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.on{border-color:rgb(0 0 0/.09)}
+header .w{display:flex;align-items:center;gap:28px;height:54px;font-size:14px}
+header b{font-weight:600;margin-right:auto}header a{color:var(--ink)}header nav{display:flex;gap:26px}
 
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border:0;background:var(--k);color:#fff;font-size:1.05rem;line-height:1.5;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.btn.alt{background:var(--w);color:var(--k);box-shadow:inset 0 0 0 2px var(--k)}
-.fill{position:absolute;inset:-1px;background:var(--r);transform:scaleY(0);transform-origin:50% 100%}
-.btn-in,.lbl{position:relative;display:block}.lbl-win{display:block;position:relative;overflow:hidden}
-.lbl2{position:absolute;inset:0;color:#fff;transform:translateY(100%);text-align:center}
-html:not(.anim) .btn:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 21px;border-radius:22px;background:var(--blue);color:#fff;font-size:16px;font-weight:500;transition:background-color .25s}
+.btn:hover{background:var(--blue2)}.btn.alt{background:#fff;color:var(--blue2)}.btn.alt:hover{background:#dde7f5}
+.btn:focus-visible{border-radius:22px}
 
-#hero{padding:0;position:relative;min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;touch-action:pan-y}
-#hero h1{font-size:19vw;line-height:.86;text-transform:uppercase;padding:0 var(--m)}
-#hero.cv h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
-#sig{display:none;width:100%}#hero.cv #sig{display:block}
-#hero .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:28px 48px;padding-top:14px;padding-bottom:32px;width:100%;margin-top:auto}
-#hero .lead{max-width:32ch}#hero .row{display:flex;gap:12px;flex-shrink:0}
-#duty{width:100%;font-size:.9rem;color:var(--g);padding-top:4px;min-height:1.6em;font-variant-numeric:tabular-nums}
-html.anim #hero .foot>*{animation:monte .6s var(--e) both .3s}html.anim #hero .foot>*+*{animation-delay:.38s}
-@keyframes monte{from{transform:translateY(32px);opacity:0}}
+#hero{padding:clamp(72px,13vh,132px) 0 clamp(64px,11vh,108px);text-align:center}
+h1{font-size:clamp(34px,4.5vw,54px);line-height:1.08;letter-spacing:-.028em}
+h1 .l{display:block}h1 .g{color:var(--mid)}
+#hero .sub{text-wrap:balance;max-width:33em;margin:22px auto 30px}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
-.sk{margin-top:clamp(36px,5vw,72px)}.sk li.dom{border-top:2px solid var(--k);padding:26px 0 40px}
-.sk h3{grid-column:1/7;font-size:clamp(2.4rem,5vw,5rem);transition:font-stretch .45s var(--e)}
-.sk .dom:hover h3{font-stretch:78%}
-.sk .d{grid-column:7/13}.sk .d p{font-size:1.3rem;line-height:1.4;margin-bottom:18px}
-.sk .d ul{columns:2;column-gap:var(--gap);color:var(--g);font-size:1.05rem}.sk .d li{break-inside:avoid;padding:3px 0}
+#competences .w{border-top:1px solid var(--line);padding-top:52px}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:34px}
+.sk p{font-size:16px;color:var(--mid);margin:6px 0 16px;min-height:4.5em}
+.sk li li{font-size:15px;line-height:1.4;padding:8px 0;border-top:1px solid var(--line)}
 
-.plate{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(28px,4vw,64px);cursor:ew-resize;touch-action:pan-y;overflow:clip}
-.plate div{position:relative}.plate div::before{content:'';position:absolute;left:0;right:0;top:calc(50% - 1.5px);height:3px;background:var(--k)}
-.plate svg{position:relative;display:block;width:100%;height:clamp(280px,35vw,600px)}
-.num{font-weight:700;color:var(--k);font-variant-numeric:tabular-nums;display:inline-block;min-width:2.6em}
-.art{margin-top:clamp(48px,6vw,96px)}.art .lead{grid-column:1/6}.art .txt{grid-column:7/13}
+.pj,#projets{scroll-margin-top:-44px}.pj{padding-top:clamp(92px,13vh,136px)}
+.hd{text-align:center;max-width:640px;margin:0 auto 38px}.hd .sub{margin-top:12px;text-wrap:balance}
+.pan{position:relative;overflow:hidden;border-radius:26px;background:var(--soft);box-shadow:0 1px 2px rgb(30 40 60/.06),0 14px 34px -16px rgb(30 40 60/.2)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:34px}
+.cols p,.duo p{color:var(--mid);font-size:16px;line-height:1.52;text-wrap:pretty}.cols b,.duo b{color:var(--ink);font-weight:600}
+.cap{font-size:14px;color:var(--mid);text-align:center;margin-top:14px}.num{display:inline-block;min-width:1.8em;color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 
-.scene{position:relative;container-type:inline-size;margin-top:0}
-.cut{position:relative;overflow:hidden;aspect-ratio:1280/860;--o:-9.2cqw;background:#777}
-.cut .pic,.cut .wh{position:absolute;max-width:none}.cut .pic{left:0;top:var(--o);width:100cqw;height:100cqw}
-.cut .wh{left:23.5714cqw;top:calc(var(--o) + 18.2143cqw);width:20cqw;height:10.7143cqw}
-.cut h2{position:absolute;left:0;right:0;top:calc(var(--o) + 13cqw);text-align:center;color:#fff;font-size:12.4cqw;line-height:1;white-space:nowrap}
-.rb{margin-top:clamp(48px,6vw,96px);align-items:start}.rb .txt{grid-column:1/7}.rb .side{grid-column:8/13;display:grid;gap:40px}
-.side img{width:100%;height:auto}.side .ink{filter:grayscale(1) contrast(1.25);mix-blend-mode:multiply}
-.quote{margin-top:clamp(72px,9vw,140px);border-top:2px solid var(--k);padding-top:26px}.quote .big{grid-column:1/8;font-size:clamp(2.4rem,5.4vw,5.6rem)}.quote p{grid-column:9/13}
+#sky{height:400px;background:linear-gradient(#cfe1f7,#eaf2fb 55.9%,#d4d7dc 56.1%,#eeeff1);touch-action:pan-y}
+#sky .o{position:absolute;top:56%;transform:translate(-50%,-50%)}
+#pl{left:33%;width:min(52%,540px);height:0}#pl img{position:absolute;left:0;bottom:0;width:100%;height:auto;transform-origin:50% 55%;margin-bottom:-21%}
+#in{left:77%;width:min(27%,262px)}#in svg{overflow:visible;filter:drop-shadow(0 14px 18px rgb(20 30 50/.25))}
 
-.ph{overflow:hidden;position:relative}.ph .zoom,.ph img{width:100%;height:100%}.ph img{object-fit:cover}
-.pin{margin-top:clamp(48px,6vw,96px)}.stage{display:none}
-.blk{max-width:760px;padding-bottom:72px;position:relative}.blk h3{font-size:clamp(2.6rem,5.2vw,5rem);margin-bottom:18px}.blk .ph{aspect-ratio:4/5;margin-bottom:26px}.blk .ph.l{aspect-ratio:5/4}
-@media(min-width:900px) and (min-height:560px){
-html.pret .pin{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,90px);padding-right:var(--m)}
-html.pret .stage{display:block;position:sticky;top:var(--bar);height:calc(100vh - var(--bar));overflow:hidden;background:var(--s)}
-.stage>div{position:absolute;inset:0;overflow:hidden}.stage img{width:100%;height:100%;object-fit:cover}
-html.pret .blk figure{display:none}html.pret .blk{min-height:82vh;display:flex;flex-direction:column;justify-content:center;padding:0}
-html.pret .pin.wrap{padding-left:0;max-width:none}}
+.duo{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:64px;align-items:center}
+.duo .pan{aspect-ratio:5/7}.duo .pan img{position:absolute;inset:-5% 0;width:100%;height:110%;object-fit:cover;object-position:50% 0}
+.duo li+li{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}.duo h3{margin-bottom:5px}
 
-.sim{background:var(--s);margin-top:clamp(64px,9vw,140px);padding:clamp(40px,5vw,80px) 0}
-.sim .grid{align-items:center}.sim .v{grid-column:1/9;position:relative;height:clamp(340px,50vw,720px);touch-action:pan-y;margin-left:calc(var(--m)*-1)}
-.sim canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
-.sim .p{grid-column:9/13}.sim h3{margin-bottom:22px}
-.sim .btn{width:100%}.bar{height:4px;background:#cfcfcf;margin:18px 0 8px}.bar i{display:block;height:100%;background:var(--r);transform:scaleX(0);transform-origin:0 50%}
-#steps li{font:500 1.02rem/1.35 var(--t);color:var(--g);padding:11px 0 11px 18px;position:relative;transition:color .2s}
-#steps li::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:4px;background:var(--r);transform:scaleY(0);transform-origin:50% 100%;transition:transform .35s var(--e)}
-#steps li.on{color:var(--k);font-weight:700}#steps li.on::before{transform:none}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,590px);gap:64px;align-items:center;margin-top:64px}
+#mq{aspect-ratio:4/3}#mq>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s}
+#mq.go>img{opacity:0}#mq svg{position:absolute;inset:0;width:100%;height:100%}#mq{aspect-ratio:1400/1060}
+#mq .air,#mq .ev{transition:stroke .2s,fill .2s}#mq text{font-size:30px;font-weight:500;fill:#3d424b;text-anchor:middle}
+#sim{min-width:212px}#say{color:var(--mid);font-size:16px;margin:6px 0 20px;min-height:3em}
+.bar{width:212px;margin-top:18px;height:4px;border-radius:2px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);transform:scaleX(0);transform-origin:left}
 
-.idx{margin-top:clamp(36px,5vw,72px)}.idx li{position:relative;overflow:hidden;border-top:2px solid var(--k)}.idx li:last-child{border-bottom:2px solid var(--k)}
-.idx .fill{background:var(--k)}.idx .wrap{position:relative;padding-top:30px;padding-bottom:34px;transition:color .2s}
-.idx h3{grid-column:1/7;font-size:clamp(2.2rem,4.6vw,4.4rem)}.idx p{grid-column:7/13;max-width:60ch}
-.idx li.on .wrap{color:#fff}
+#rb svg{width:100%;height:auto;aspect-ratio:1040/440}
+.etat{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:16px;min-height:28px;font-size:16px}.etat p{font-weight:500}
+.etat dl{display:flex;gap:26px;font-size:14px;color:var(--mid)}.etat div{display:flex;align-items:center;gap:10px}.etat dd{margin:0;width:84px;height:4px;border-radius:2px;background:var(--line);overflow:hidden}.etat i{display:block;height:100%;background:var(--blue);transform:scaleX(0);transform-origin:left}
+.pcb{display:grid;grid-template-columns:168px 168px minmax(0,1fr);gap:20px;align-items:center;margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.pcb img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:#fff;filter:saturate(.45)}.pcb img:first-child{object-fit:contain;padding:12px}.pcb p{color:var(--mid);font-size:16px;margin-left:12px}.pcb b{color:var(--ink);font-weight:600}
 
-.pro .lead{grid-column:1/10;font-size:clamp(1.6rem,3vw,2.7rem);margin:clamp(28px,4vw,56px) 0}
-.tab{grid-column:span 6}.tab h3{margin-bottom:18px}.tab li{display:grid;grid-template-columns:8.2rem 1fr;gap:12px;border-top:1px solid var(--k);padding:14px 0 18px}.tab small{font-size:1rem;color:var(--g);padding-top:3px}
-.prat{grid-column:1/13;border-top:1px solid var(--k);padding-top:16px;margin-top:40px;color:var(--g)}
+.lst{margin-top:26px}.lst li{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:40px;padding:20px 0;border-top:1px solid var(--line)}
+.lst p{color:var(--mid);font-size:16px}.lst h3{transition:color .25s}.lst li:hover h3{color:var(--blue)}
 
-#contact{background:var(--r);color:#fff;margin-top:clamp(96px,13vw,190px);padding:clamp(64px,8vw,120px) 0 28px;min-height:92svh;display:flex}
-#contact .wrap{width:100%;display:flex;flex-direction:column}#contact h2{font-size:clamp(5rem,19vw,20rem);line-height:.9}
-#contact .lead{max-width:30ch;margin:26px 0 40px}#contact :focus-visible{outline-color:#fff}
-#contact .mail{font:900 clamp(1.7rem,5vw,5rem)/1.05 var(--t);font-stretch:62%;text-decoration:none;align-self:flex-start;overflow-wrap:anywhere}
-#contact .lk,#contact .mail{background:linear-gradient(#fff,#fff) 0 100%/100% 3px no-repeat;transition:background-size .35s var(--e)}#contact .lk:hover,#contact .mail:hover{background-size:0 3px;background-position:100% 100%}
-#contact .row{display:flex;flex-wrap:wrap;gap:16px 36px;margin:34px 0 60px;font:500 1.2rem var(--t)}
-#contact footer{margin-top:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:500 1rem var(--t)}#anim{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:4px 0}
+.pro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 64px;margin-top:32px}
+.pro dl{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px 0;font-size:16px;margin-top:12px}.pro dt{color:var(--mid)}.pro dd{margin:0}
+#profil .sub{max-width:38em;margin-top:12px}
 
-.ln{display:block;overflow:hidden;overflow:clip;padding:.22em .06em .24em;margin:-.22em -.06em -.24em}.ln>span{display:block}.sp{display:flex;flex-direction:column}
-html.anim.pret .wait .ln>span{transform:translateY(150%)}html.anim.pret .up.wait{opacity:0}html.anim.pret .ph.wait{clip-path:inset(100% 0 0 0)}
-@media(max-width:899px){
-.sk h3,.sk .d,.art .lead,.art .txt,.rb .txt,.rb .side,.quote .big,.quote p,.sim .v,.sim .p,.idx h3,.idx p,.pro .lead,.tab{grid-column:1/13}
-.sk .d,.idx p,.quote p{margin-top:16px}.art .txt,.rb .side,.tab+.tab{margin-top:44px}.sim .v{margin-right:calc(var(--m)*-1)}.sim .p{margin-top:24px}}
-@media(max-width:620px){body{font-size:1.125rem}#hero .foot{flex-direction:column;align-items:stretch;padding-bottom:24px}#hero .row{flex-direction:column}header b{display:none}header .wrap{justify-content:space-between}nav{width:100%;justify-content:space-between}
-.plate{grid-template-columns:1fr}.plate svg{height:auto;aspect-ratio:640/480}.cut{aspect-ratio:1;--o:0cqw}.sk .d ul{columns:1}.tab li{grid-template-columns:1fr;gap:0}}
-@media print{.wait,.wait .ln>span{transform:none!important;opacity:1!important;clip-path:none!important}header{position:static}}
+#contact{margin-top:clamp(96px,13vh,136px);background:var(--soft);padding:84px 0 26px;text-align:center}
+#contact .sub{margin:10px 0 26px}.more{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:center;margin-top:26px;font-size:16px}
+footer{display:flex;justify-content:space-between;gap:20px;margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mid)}
+footer button:hover{color:var(--ink)}
+.anim.pret .wait{opacity:0}
+
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}.duo,.sim{grid-template-columns:minmax(0,1fr);gap:30px}#mq{order:-1}.duo .pan{aspect-ratio:1;max-width:440px;width:100%;margin-inline:auto}.cols{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media(max-width:620px){body{font-size:16px}header b{display:none}header .w{height:50px}header nav{flex:1;justify-content:space-between;gap:8px}header .cv{display:none}
+ .sk{grid-template-columns:minmax(0,1fr);gap:32px}.sk p{min-height:0;margin-bottom:12px}.pan{border-radius:20px}
+ #sky{height:370px;background:linear-gradient(#cfe1f7,#eaf2fb 29.9%,#d4d7dc 30.1%,#eeeff1 60%)}#sky .o{top:30%}#pl{left:50%;width:88%}#in{left:50%;width:150px}#sky #in{top:73%}
+ #sim,.bar{width:100%}.sk li ul{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.sk li li{font-size:14px}footer{text-align:left}
+ #rb svg{aspect-ratio:4/3}.etat{flex-direction:column;align-items:flex-start;gap:8px}#mq text{display:none}.pcb{grid-template-columns:1fr 1fr}.pcb p{grid-column:1/-1;margin:0}.lst li{grid-template-columns:minmax(0,1fr);gap:4px}.pro{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><b><a href="#hero" style="text-decoration:none">Oussama El Messaoudi</a></b><nav aria-label="Principal"><a href="#competences">Compétences</a><a href="#horizon">Projets</a><a href="#profil">Profil</a><a href="#contact">Contact</a></nav></div><div id="prog"></div></header>
+<header><div class="w"><b><a href="#hero">Oussama El Messaoudi</a></b><nav aria-label="Principal"><a class="lk" href="#competences">Compétences</a><a class="lk" href="#projets">Projets</a><a class="lk" href="#profil">Profil</a><a class="lk" href="#contact">Contact</a><a class="lk cv" href="CV_Oussama_ElMessaoudi.pdf">CV</a></nav></div></header>
 <main>
-<section id="hero">
- <h1>Oussama El&nbsp;Messaoudi</h1>
- <canvas id="sig" aria-hidden="true"></canvas>
- <div class="wrap ui" id="duty" aria-hidden="true"></div>
- <div class="wrap foot"><p class="lead">Je conçois et programme des systèmes embarqués, avec l'aéronautique comme objectif.</p>
- <div class="row"><a class="btn" href="#horizon">Voir mes projets</a><a class="btn alt" href="CV_Oussama_ElMessaoudi.pdf">Mon CV</a></div></div>
-</section>
+<section id="hero"><div class="w">
+ <h1><span class="l">Oussama El&nbsp;Messaoudi</span> <span class="l g">Électronique et systèmes embarqués</span></h1>
+ <p class="sub">De la carte électronique au programme qui la fait vivre. Étudiant en BUT GEII à Troyes, je vise l'aéronautique.</p>
+ <div class="row"><a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="CV_Oussama_ElMessaoudi.pdf">Mon CV</a></div>
+</div></section>
 
-<section id="competences"><div class="wrap">
- <h2 class="sm" data-titre>Compétences</h2>
+<section id="competences"><div class="w">
+ <h2 class="up">Compétences</h2>
  <ul class="sk">
-  <li class="dom grid up"><h3>Électronique</h3><div class="d"><p>Je conçois une carte, je la soude et je vérifie ses signaux.</p><ul><li>Schéma et routage sous KiCad</li><li>Soudure CMS et traversante</li><li>Circuits analogiques et numériques</li><li>Simulation LTspice et SimulIDE</li><li>Oscilloscope et multimètre</li></ul></div></li>
-  <li class="dom grid up"><h3>Programmation embarquée</h3><div class="d"><p>J'écris le programme qui lit les capteurs et commande les moteurs ou l'affichage.</p><ul><li>C/C++ sur ATmega328P et ESP32</li><li>Registres et interruptions</li><li>Bus I²C et SPI</li><li>PWM, ADC, machines à états</li><li>Applications PC en C++ avec Qt</li></ul></div></li>
-  <li class="dom grid up"><h3>Automatisme industriel</h3><div class="d"><p>Je câble une armoire à partir de ses plans et je programme son automate.</p><ul><li>Schneider M221 et M340</li><li>GRAFCET, Ladder et IHM</li><li>EcoStruxure Control Expert, Unity Pro</li><li>Câblage triphasé 400 V</li><li>Habilitation B1V, consignation</li></ul></div></li>
-  <li class="dom grid up"><h3>Essais et méthode</h3><div class="d"><p>Je teste par étapes et je remonte jusqu'à la cause d'une panne.</p><ul><li>Analyse fonctionnelle</li><li>Procédures d'essais</li><li>Diagnostic de pannes</li><li>Dossiers techniques</li></ul></div></li>
+  <li class="up"><h3>Électronique</h3><p>Je conçois une carte, je la soude et je vérifie ses signaux.</p><ul><li>Schéma et routage KiCad</li><li>Soudure CMS et traversante</li><li>Simulation LTspice</li><li>Oscilloscope, multimètre</li></ul></li>
+  <li class="up"><h3>Embarqué</h3><p>J'écris le programme qui lit les capteurs et commande les moteurs.</p><ul><li>C/C++ sur ATmega et ESP32</li><li>Registres, interruptions</li><li>I²C, SPI, PWM, ADC</li><li>Applications PC avec Qt</li></ul></li>
+  <li class="up"><h3>Automatisme</h3><p>Je câble une armoire d'après ses plans et je programme l'automate.</p><ul><li>Schneider M221 et M340</li><li>GRAFCET, Ladder, IHM</li><li>Câblage triphasé 400 V</li><li>Habilitation B1V</li></ul></li>
+  <li class="up"><h3>Essais</h3><p>Je teste par étapes et je remonte jusqu'à la cause d'une panne.</p><ul><li>Analyse fonctionnelle</li><li>Procédures d'essais</li><li>Diagnostic de pannes</li><li>Dossiers techniques</li></ul></li>
  </ul>
 </div></section>
 
-<section id="horizon">
- <div class="wrap"><h2 data-titre>Horizon artificiel pour avion</h2></div>
- <div class="plate" id="plate" role="img" aria-label="Un avion vu de derrière s'incline. Son instrument de bord s'incline avec lui, mais la ligne d'horizon de l'instrument reste alignée sur l'horizon réel.">
-  <div><svg viewBox="-320 -236 640 472"><g class="ac" transform="rotate(14)" fill="#0b0b0b"><path d="M0 14L-290-22V-27L-20-8H20L290-27V-22Z"/><path d="M-4-28L-2-125H2L4-28Z"/><path d="M0-20L-105-36V-40L0-30L105-40V-36Z"/><circle r="31"/><circle cx="-104" cy="17" r="16"/><circle cx="104" cy="17" r="16"/></g></svg></div>
-  <div><svg viewBox="-320 -236 640 472"><defs><clipPath id="dq"><circle r="138"/></clipPath></defs><g class="ac" transform="rotate(14)"><path d="M-165-165H165V165H-165Z" fill="#0b0b0b"/><g fill="#5c5c5c"><circle cx="-142" cy="-142" r="8"/><circle cx="142" cy="-142" r="8"/><circle cx="-142" cy="142" r="8"/><circle cx="142" cy="142" r="8"/></g>
-   <g clip-path="url(#dq)"><g class="lev" transform="rotate(-14)"><path d="M-200-200H200V0H-200Z" fill="#fff"/><path d="M-200 0H200V200H-200Z" fill="#8a8a8a"/><path d="M-200 0H200" stroke="#0b0b0b" stroke-width="4"/><path d="M-22-32H22M-40-64H40M-22-96H22M-22 32H22M-40 64H40M-22 96H22" stroke="#0b0b0b" stroke-width="3"/></g></g>
-   <path d="M-104 0h62l42 26 42-26h62" fill="none" stroke="#e3170a" stroke-width="9"/></g></svg></div>
+<div id="projets">
+<section class="pj" id="horizon"><div class="w">
+ <div class="hd"><h2 class="up">Horizon artificiel</h2><p class="sub up">Dans un nuage, un pilote peut pencher sans le sentir. Cet instrument lui montre où est l'horizon.</p></div>
+ <div class="pan" id="sky" role="img" aria-label="Un avion vu de derrière s'incline. Sur son instrument de bord, la ligne d'horizon reste alignée avec l'horizon réel.">
+  <div class="o" id="pl"><img src="img/avion.webp" width="1500" height="700" alt=""></div>
+  <div class="o" id="in"><svg viewBox="-150 -150 300 300"><defs>
+    <linearGradient id="bz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4d54"/><stop offset=".12" stop-color="#2a2c31"/><stop offset="1" stop-color="#15161a"/></linearGradient>
+    <linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08090b"/><stop offset="1" stop-color="#5b5e66"/></linearGradient>
+    <linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4fb0"/><stop offset="1" stop-color="#4c97f0"/></linearGradient>
+    <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5e67"/><stop offset="1" stop-color="#2c2e34"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".48" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="ci"><circle r="112"/></clipPath></defs>
+   <g id="case"><rect x="-146" y="-146" width="292" height="292" rx="34" fill="url(#bz)"/><g id="vis"></g><circle r="119" fill="url(#rg)"/>
+   <g clip-path="url(#ci)"><g id="lev"><rect x="-180" y="-180" width="360" height="181" fill="url(#cs)"/><rect x="-180" y="0" width="360" height="180" fill="url(#cg)"/><path d="M-180 0H180" stroke="#fff" stroke-width="2.6"/><g id="ech"></g></g><path d="M0-98l-6.500 12h13z" fill="#ffb81c"/></g>
+   <path d="M-74 0h36l0 9M74 0h-36l0 9" fill="none" stroke="#15161a" stroke-width="8.500"/><path d="M-74 0h36l0 9M74 0h-36l0 9" fill="none" stroke="#ffb81c" stroke-width="5"/><circle r="4.500" fill="#ffb81c" stroke="#15161a" stroke-width="1.500"/>
+   <circle r="112" fill="url(#gl)"/></g></svg></div>
  </div>
- <div class="wrap"><figcaption>Avion incliné de <span class="num" id="phi">+14°</span> Image de l'instrument tournée de <span class="num" id="psi">−14°</span><br>La ligne de l'instrument reste dans l'axe de l'horizon réel. Le repère rouge représente les ailes.</figcaption>
-  <div class="grid art"><p class="lead up">Dans un nuage, un pilote peut pencher sans le sentir. Cet instrument lui montre où est l'horizon.</p>
-  <div class="txt up"><h3>De la mesure à l'image</h3><p>Un capteur inertiel mesure la direction de la pesanteur. Un microcontrôleur ESP32 en déduit l'inclinaison de l'avion et filtre les vibrations. Quand l'avion penche à droite, mon programme fait tourner l'image d'autant vers la gauche : la ligne reste parallèle à l'horizon réel. J'ai aussi développé une application Qt/C++ qui affiche l'instrument sur PC.</p>
-  <h3>Sa limite</h3><p>En virage, l'accéléromètre seul peut indiquer des ailes à plat alors que l'avion est incliné. J'ai préparé une variante avec gyroscope pour corriger ce défaut.</p>
-  <p style="margin-top:26px"><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">Voir la démonstration sur LinkedIn</a></p></div></div></div>
-</section>
-
-<section id="robot">
- <div class="scene"><div class="cut"><img class="pic" src="img/robot.jpg" width="1400" height="1400" alt="Le robot assemblé, posé au sol" loading="lazy"><h2 id="rt">Robot suiveur de ligne</h2><img class="wh" src="img/robot_roue.png" width="280" height="150" alt="" loading="lazy"></div></div>
- <div class="wrap"><div class="grid rb">
-  <div class="txt"><p class="lead up">Il suit une piste seul, même quand la ligne s'interrompt, et s'arrête à 15 cm d'un obstacle.</p><br>
-   <div class="up"><h3>Mon rôle</h3><p>Dans ce projet en trinôme, j'étais responsable de la carte moteur et du programme de navigation.</p>
-   <h3>La carte</h3><p>Je l'ai routée sous KiCad, puis j'ai soudé ses composants CMS à la main. Elle alimente les deux moteurs et règle leur sens, leur vitesse et leur freinage.</p>
-   <h3>Le programme</h3><p>Cinq capteurs infrarouges lisent la piste. Si le robot dévie, un correcteur proportionnel ralentit une roue et accélère l'autre. Une machine à états gère les virages à 90° et les coupures de ligne. Pour les moteurs et les capteurs, je programme directement les registres du microcontrôleur.</p></div></div>
-  <div class="side"><figure><div class="ph" data-fixe><img src="img/routage_kicad.png" width="512" height="389" alt="Routage de la carte moteur sous KiCad" loading="lazy"></div><figcaption>Le routage de la carte moteur</figcaption></figure>
-  <figure><img class="ink" src="img/schema_vnh.png" width="1430" height="671" alt="Schéma d'un pilote moteur" loading="lazy"><figcaption>Le schéma d'un des deux pilotes moteur</figcaption></figure></div>
+ <p class="cap">L'avion penche de <span class="num" id="phi">12°</span> L'instrument penche avec lui, sa ligne blanche reste sur l'horizon réel.</p>
+ <div class="cols">
+  <p class="up"><b>Mesurer.</b> Un capteur inertiel mesure la direction de la pesanteur. Un microcontrôleur ESP32 en déduit l'inclinaison et filtre les vibrations.</p>
+  <p class="up"><b>Afficher.</b> Mon programme fait tourner l'image d'autant, dans l'autre sens. J'ai aussi écrit une application Qt/C++ qui affiche l'instrument sur PC.</p>
+  <p class="up"><b>Voir.</b> L'instrument tourne en direct, sur son écran comme sur l'ordinateur. La démonstration est <a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">sur LinkedIn</a>.</p>
  </div>
- <div class="grid quote"><p class="big" data-titre>Il se bloquait après le premier virage.</p><p class="up">Une variable gardait sa valeur d'une étape à la suivante. Je l'ai remise à zéro avant chaque transition, et le défaut a disparu.</p></div></div>
-</section>
+</div></section>
 
-<section id="armoire">
- <div class="wrap"><h2 data-titre>Armoire électrique et maquette à vérins</h2><p class="lead up" style="max-width:34em;margin-top:32px">En binôme, nous avons câblé une armoire industrielle, puis programmé l'automate qui fait ranger des pièces à une maquette.</p></div>
- <div class="wrap pin" id="pin">
-  <div class="stage" aria-hidden="true"><div id="s0"><img src="img/armoire_fini.jpg" alt="" loading="lazy" style="object-position:50% 42%"></div><div id="s1" style="clip-path:inset(100% 0 0 0)"><img src="img/maquette.jpg" alt="" loading="lazy" style="object-position:56% 50%"></div></div>
-  <div>
-   <div class="blk"><figure><div class="ph" data-photo><div class="zoom"><img src="img/armoire_fini.jpg" alt="L'armoire câblée" loading="lazy"></div></div></figure><h3>Câbler</h3><p>Nous sommes partis des plans pour câbler l'armoire triphasée et raccorder son automate Schneider M340. La partie 400 V commande un moteur dans les deux sens. La partie 24 V relie les boutons, les voyants et l'automate.</p></div>
-   <div class="blk"><h3>Mettre sous tension</h3><p>Avant d'intervenir, nous consignions l'installation et vérifiions l'absence de tension. La mise en service s'est faite par paliers. Le boîtier rouge est un relais de sécurité à deux canaux.</p></div>
-   <div class="blk"><figure><div class="ph l" data-photo><div class="zoom"><img src="img/maquette.jpg" alt="La maquette à vérins" loading="lazy"></div></div></figure><h3>Faire tourner le cycle</h3><p>Le cycle est écrit en GRAFCET, puis transcrit en Ladder. Le signal du capteur variait en début de mouvement, et la machine pouvait passer trop tôt à l'étape suivante. Une temporisation exige maintenant 2 secondes de signal stable avant de continuer.</p></div>
-  </div>
+<section class="pj" id="armoire"><div class="w">
+ <div class="hd"><h2 class="up">Armoire électrique et maquette à vérins</h2><p class="sub up">En binôme, nous avons câblé une armoire industrielle, puis programmé l'automate qui pilote la machine.</p></div>
+ <div class="duo"><div class="pan pz"><img src="img/armoire.jpg" width="900" height="1350" alt="L'armoire électrique câblée" loading="lazy"></div>
+  <ul><li class="up"><h3>Câbler</h3><p>Nous sommes partis des plans. La partie 400 V commande un moteur dans les deux sens. La partie 24 V relie les boutons, les voyants et l'automate Schneider M340.</p></li>
+  <li class="up"><h3>Mettre sous tension</h3><p>Consignation, vérification d'absence de tension, puis mise en service par paliers. Le boîtier rouge est un relais de sécurité à deux canaux.</p></li>
+  <li class="up"><h3>Fiabiliser</h3><p>Le signal d'un capteur variait en début de mouvement, et la machine pouvait avancer trop tôt. Une temporisation exige maintenant 2 secondes de signal stable.</p></li></ul></div>
+ <div class="sim"><div><h3>La maquette en marche</h3><p id="say" aria-live="polite">Elle range des pièces dans un casier. Le cycle est écrit en GRAFCET, puis transcrit en Ladder.</p><button class="btn" id="sim" type="button">Lancer la simulation</button><div class="bar"><i id="simb"></i></div></div>
+  <div class="pan" id="mq"><svg id="plan" viewBox="0 0 1400 1060" aria-hidden="true"></svg><img src="img/maquette.jpg" width="1400" height="1060" alt="La maquette à vérins vue de dessus" loading="lazy"></div></div>
+</div></section>
+
+<section class="pj" id="robot"><div class="w">
+ <div class="hd"><h2 class="up">Robot suiveur de ligne</h2><p class="sub up">Il suit une piste seul, même quand la ligne s'interrompt, et s'arrête à 15&nbsp;cm d'un obstacle.</p></div>
+ <div class="pan" id="rb"><svg viewBox="0 0 1040 440" role="img" aria-label="Vue de dessus : le robot suit la ligne, franchit une coupure, prend deux virages à 90 degrés et s'arrête à 15 cm d'un obstacle."></svg></div>
+ <div class="etat"><p id="et">Suivi de ligne</p><dl><div><dt>Roue gauche</dt><dd><i id="rg1"></i></dd></div><div><dt>Roue droite</dt><dd><i id="rd1"></i></dd></div></dl></div>
+ <div class="cols">
+  <p class="up"><b>Mon rôle.</b> Dans ce projet en trinôme, j'étais responsable de la carte moteur et du programme de navigation.</p>
+  <p class="up"><b>Le programme.</b> Cinq capteurs infrarouges lisent la piste. Un correcteur proportionnel ajuste la vitesse de chaque roue, une machine à états gère les virages et les coupures.</p>
+  <p class="up"><b>Le défaut trouvé.</b> Il se bloquait après le premier virage : une variable gardait sa valeur d'une étape à la suivante. Je la remets à zéro avant chaque transition.</p>
  </div>
- <div class="sim" style="margin-top:0"><div class="wrap grid"><div class="v" id="mc3d" aria-label="Simulation 3D de la maquette"></div>
-  <div class="p"><h3>La maquette en marche</h3><button class="btn" id="sim" type="button">Lancer le cycle</button><div class="bar"><i id="simb"></i></div>
-  <ol id="steps"><li>Un vérin pousse la pièce sur le plateau</li><li>Le plateau tourne, le capteur confirme</li><li>Un vérin éjecte la pièce dans le casier</li><li>Le casier se décale d'une colonne</li><li>La deuxième pièce suit le même trajet</li><li>Le casier revient au départ</li></ol></div></div></div>
-</section>
+ <div class="pcb up"><img src="img/robot.webp" width="1049" height="786" alt="Le robot assemblé" loading="lazy"><img src="img/routage_kicad.png" width="512" height="389" alt="Routage de la carte moteur sous KiCad" loading="lazy"><p><b>La carte moteur.</b> Je l'ai routée sous KiCad, puis j'ai soudé ses composants CMS à la main. Elle alimente les deux moteurs et règle leur sens, leur vitesse et leur freinage.</p></div>
+</div></section>
 
-<section id="autres">
- <div class="wrap"><h2 class="sm" data-titre>Autres projets</h2></div>
- <ul class="idx">
-  <li><span class="fill"></span><div class="wrap grid"><h3>Véhicule autonome</h3><p>Un projet d'équipe : un véhicule équipé de LiDAR, suivi à distance depuis un PC. La supervision Qt/C++ reçoit ses données par réseau TCP et se reconnecte seule en cas de coupure.</p></div></li>
-  <li><span class="fill"></span><div class="wrap grid"><h3>Régulation de température</h3><p>En trinôme, un régulateur autour de 38 °C, sans microcontrôleur. Sept cartes câblées déclenchent la chauffe sous 35 °C et la coupent au-dessus de 41 °C. <a class="lk" href="rapport_regulation.pdf">Lire le rapport</a></p></div></li>
-  <li><span class="fill"></span><div class="wrap grid"><h3>Ligne de tri automatisée</h3><p>Une ligne qui trie des pièces à l'aide d'un capteur de couleur. Le programme du M221 gère les capteurs, l'interface opérateur et l'arrêt d'urgence.</p></div></li>
-  <li><span class="fill"></span><div class="wrap grid"><h3>Multimètre numérique</h3><p>Il mesure tension, courant et résistance. J'ai dimensionné et routé les étages de mesure ; un Arduino Nano gère le calibrage automatique et l'affichage.</p></div></li>
-  <li><span class="fill"></span><div class="wrap grid"><h3>Shield Arduino Nano</h3><p>Une carte d'extension avec LED, boutons, potentiomètre et capteur de température. Assemblée au four à refusion et au fer, puis contrôlée composant par composant.</p></div></li>
- </ul>
-</section>
+<section class="pj" id="autres"><div class="w"><h2 class="up">Autres projets</h2>
+ <ul class="lst">
+  <li class="up"><h3>Véhicule autonome</h3><p>Projet d'équipe. Une application Qt/C++ reçoit par le réseau les données des capteurs LiDAR et les affiche. J'ai aussi coordonné les tâches de l'équipe.</p></li>
+  <li class="up"><h3>Régulation de température</h3><p>En trinôme, un système qui régule la température autour de 38 °C. Il se compose de sept cartes, soudées et testées une par une. <a class="lk" href="rapport_regulation.pdf">Lire le rapport</a></p></li>
+  <li class="up"><h3>Ligne de tri automatisée</h3><p>J'ai programmé un automate Schneider M221 en Ladder et GRAFCET. Il gère les capteurs de la ligne et l'interface opérateur.</p></li>
+  <li class="up"><h3>Multimètre numérique</h3><p>Tension, courant et résistance. J'ai dimensionné et routé les étages de mesure ; un Arduino Nano gère le calibrage automatique.</p></li>
+  <li class="up"><h3>Shield Arduino Nano</h3><p>Une carte d'extension assemblée au four à refusion et au fer, puis contrôlée composant par composant.</p></li>
+ </ul></div></section>
+</div>
 
-<section id="profil"><div class="wrap grid pro">
- <h2 class="sm" data-titre style="grid-column:1/13">Profil</h2>
- <p class="lead up">Je suis en 2e année de BUT GEII à l'IUT de Troyes, parcours électronique et systèmes embarqués. J'ai obtenu le Brevet d'initiation à l'aéronautique, et c'est dans ce secteur que je veux travailler.</p>
- <div class="tab up"><h3>Formation</h3><ul><li><small>Depuis 2025</small><div>BUT GEII, IUT de Troyes</div></li><li><small>2024</small><div>Brevet d'initiation à l'aéronautique</div></li><li><small>2024</small><div>Bac général, mathématiques et physique-chimie, lycée Camille Claudel, Troyes</div></li></ul></div>
- <div class="tab up"><h3>Expérience</h3><ul><li><small>Depuis 2026</small><div>Opérateur de surveillance, Troyes Parc Auto. Supervision à distance et maintenance de premier niveau des automates d'accès.</div></li><li><small>2025</small><div>Opérateur logistique, GSF Ariane. Tri et acheminement de colis.</div></li></ul></div>
- <p class="prat">Troyes, mobile en France. Permis B, véhicule personnel. Anglais professionnel, espagnol intermédiaire.</p>
+<section class="pj" id="profil"><div class="w"><h2 class="up">Profil</h2>
+ <p class="sub up">Je suis en 2e année de BUT GEII, parcours électronique et systèmes embarqués. Titulaire du Brevet d'initiation à l'aéronautique, c'est dans ce secteur que je veux travailler.</p>
+ <div class="pro"><div class="up"><h3>Formation</h3><dl><dt>Depuis 2025</dt><dd>BUT GEII, IUT de Troyes</dd><dt>2026</dt><dd>Brevet d'initiation à l'aéronautique</dd><dt>2024</dt><dd>Bac général, mathématiques et physique-chimie</dd></dl></div>
+ <div class="up"><h3>Expérience</h3><dl><dt>Depuis 2026</dt><dd>Opérateur de surveillance, Troyes Parc Auto. Supervision à distance et maintenance de premier niveau.</dd><dt>2025</dt><dd>Opérateur logistique, GSF Ariane</dd></dl></div>
+ <div class="up"><h3>Langues</h3><dl><dt>Anglais</dt><dd>Professionnel</dd><dt>Espagnol</dt><dd>Intermédiaire</dd></dl></div>
+ <div class="up"><h3>Mobilité</h3><dl><dt>Basé à</dt><dd>Troyes, mobile en France</dd><dt>Permis</dt><dd>B, véhicule personnel</dd></dl></div></div>
 </div></section>
 </main>
-<section id="contact"><div class="wrap">
- <h2 data-titre>Contact</h2>
- <p class="lead">Une question sur un projet, ou un sujet à me proposer ? Écrivez-moi ou appelez-moi.</p>
- <a class="mail" href="mailto:oussama.elmessaoudi@proton.me">oussama.elmessaoudi@proton.me</a>
- <div class="row"><a class="lk" href="tel:+33749403078">07 49 40 30 78</a><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">LinkedIn</a><a class="lk" href="CV_Oussama_ElMessaoudi.pdf">CV</a><a class="lk" href="mailto:oussama.el-messaoudi@etudiant.univ-reims.fr">E-mail universitaire</a></div>
- <footer><span>BUT GEII, IUT de Troyes</span><button id="anim" type="button">Couper les animations</button></footer>
+<section id="contact"><div class="w"><h2 class="up">Contact</h2><p class="sub up">Une question sur un projet, ou un sujet à me proposer ?</p>
+ <a class="btn" href="mailto:oussama.elmessaoudi@proton.me">oussama.elmessaoudi@proton.me</a>
+ <div class="more"><a class="lk" href="tel:+33749403078">07 49 40 30 78</a><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">LinkedIn</a><a class="lk" href="CV_Oussama_ElMessaoudi.pdf">CV en PDF</a></div>
+ <footer><span>Oussama El Messaoudi, IUT de Troyes</span><button id="anim" type="button">Couper les animations</button></footer>
 </div></section>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/","motion":"https://cdn.jsdelivr.net/npm/motion@15.0.1/+esm"}}</script>
+<script type="importmap">{"imports":{"motion":"https://cdn.jsdelivr.net/npm/motion@15.0.1/+esm","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.30/+esm"}}</script>
 <script>
-/* bannière : le nom est haché en PWM, la courbe est le filtrage RC de ces impulsions */
+/* horizon : l'avion et l'instrument s'inclinent, la ligne reste horizontale */
 (function(){
- const R=document.documentElement,hero=document.getElementById('hero'),cv=document.getElementById('sig'),c=cv.getContext('2d'),out=document.getElementById('duty');
- const lim=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>1-Math.pow(1-lim(t,0,1),4),touch=!matchMedia('(hover:hover)').matches;
- let W,H,m,small,cap,dpr,red,blk,t0=0,vis=true,raf=0,ph=0,last=0;
- let N,D=.62,ox=0,oy=0,tN,tD=.62,tx=0,ty=0;
- const rest=()=>{tN=small?16:40;tD=.62;tx=ty=0};
- function layer(col){const l=document.createElement('canvas');l.width=cv.width;l.height=cv.height;const x=l.getContext('2d');x.scale(dpr,dpr);x.fillStyle=col;
-  x.font='900 200px Archivo, "Arial Narrow", Arial, sans-serif';if('fontStretch' in x)x.fontStretch='extra-condensed';
-  return{l,draw(p){x.clearRect(0,0,W,H);let y=cap.top;['OUSSAMA','EL MESSAOUDI'].forEach((t,i)=>{const b=x.measureText(t),h=cap.h[i],w=b.actualBoundingBoxLeft+b.actualBoundingBoxRight,a=x.measureText('H').actualBoundingBoxAscent,k=1-ease((p-i*80)/700);
-   x.save();x.beginPath();x.rect(0,y-h*.03,W,h*1.06);x.clip();x.translate(m,y+h+k*h*1.15);x.scale((W-2*m)/w,h/a);x.fillText(t,b.actualBoundingBoxLeft,0);x.restore();y+=h+cap.gap})}}}
- function size(){W=hero.clientWidth;small=W<700;dpr=Math.min(devicePixelRatio||1,2);m=parseFloat(getComputedStyle(hero.querySelector('.foot')).paddingLeft);
-  const vh=innerHeight,h1=small?Math.min(W*.36,vh*.17):Math.max(110,Math.min(W*.2,vh*.285,(vh-425)/1.69));cap={top:small?18:20,gap:small?12:18,h:[h1,h1*.69]};cap.bot=cap.top+h1*1.69+cap.gap;cap.wave=small?58:Math.min(90,vh*.1);
-  H=Math.round(cap.bot+(small?22:26)+cap.wave+10);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';red=layer('#e3170a');blk=layer('#0b0b0b');red.draw(1e4);blk.draw(1e4);rest();if(N===undefined)N=tN}
- const duty=x=>lim(D+.33*Math.sin(2*Math.PI*1.5*x/W-ph),.06,.97);
- function paint(el){const off=small?[3,5]:[8,12],chop=ease((el-400)/900)*W*1.02;
-  if(el<900){red.draw(el);blk.draw(el)}
-  c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
-  if(chop>0){c.save();c.beginPath();c.rect(0,0,chop,H);c.clip();c.drawImage(red.l,off[0]+ox,off[1]+oy,W,H);c.restore()}
-  const T=W/N,tau=small?12:38;c.save();c.beginPath();
-  for(let i=0;i<N;i++){const x=i*T,w=duty(x+T/2)*T;if(x<chop)c.rect(x+(T-w)/2,0,w,cap.bot+4)}
-  if(chop<W)c.rect(chop,0,W-chop,cap.bot+4);c.clip();c.drawImage(blk.l,0,0,W,H);c.restore();
-  const y1=H-8,y0=y1-cap.wave;let v=duty(0);c.beginPath();
-  for(let x=-T*4;x<=Math.min(W,chop);x++){const q=((x%T)+T)%T,w=duty(Math.floor(x/T)*T+T/2)*T,u=q>(T-w)/2&&q<(T+w)/2?1:0;v+=(u-v)/tau;if(x>=0)c.lineTo(x,y1-v*(y1-y0))}
-  c.strokeStyle='#e3170a';c.lineWidth=small?2.5:3.5;c.lineJoin='round';c.stroke()}
- let txt='';const say=()=>{const s='Signal PWM, rapport cyclique '+Math.round(D*100)+' %. '+(touch?'Glissez le doigt sur le nom.':'Bougez la souris.');if(s!==txt)out.textContent=txt=s};
- function loop(t){raf=0;if(!t0)t0=t;const dt=Math.min((t-last)/1000,.05);last=t;const on=R.classList.contains('anim');
-  const k=1-Math.pow(.92,dt*60);N+=(tN-N)*k;D+=(tD-D)*k;ox+=(tx-ox)*k;oy+=(ty-oy)*k;if(on)ph+=dt*.6;
-  paint(on?t-t0:1e4);say();if(on&&vis)raf=requestAnimationFrame(loop)}
+ const R=document.documentElement,$=s=>document.getElementById(s),sky=$('sky'),pl=sky.querySelector('#pl img'),box=$('case'),lev=$('lev'),phi=$('phi');
+ let e='';for(const a of[-60,-30,-20,-10,0,10,20,30,60])e+=`<path d="M0-110V-${a%30?102:98}" transform="rotate(${a})" stroke="#fff" stroke-width="${a%30?1.6:2.6}"/>`;
+ for(const p of[10,20])for(const s of[-1,1]){const y=s*p*2.3,w=p===10?20:30;e+=`<path d="M${-w} ${y}H${w}M-10 ${y-s*11.5}H10" stroke="#fff" stroke-width="1.6"/>`+[-1,1].map(d=>`<text x="${d*(w+11)}" y="${y+3.6}" fill="#fff" font-size="10" font-weight="500" text-anchor="middle">${p}</text>`).join('')}
+ $('ech').innerHTML=e;
+ $('vis').innerHTML=[[-1,-1],[1,-1],[-1,1],[1,1]].map(([x,y])=>`<g transform="translate(${x*122} ${y*122}) rotate(${x*y*25+20})"><circle r="8" fill="#0d0e10"/><circle r="6.6" fill="#6d7078"/><path d="M-4.600 0H4.600M0-4.600V4.600" stroke="#1b1c20" stroke-width="1.7"/></g>`).join('');
+ let a=12,to=null,vis=false,raf=0,last=0,t=0;
+ const set=()=>{pl.style.transform=`rotate(${a.toFixed(2)}deg)`;box.setAttribute('transform',`rotate(${a.toFixed(2)})`);lev.setAttribute('transform',`rotate(${(-a).toFixed(2)})`);const n=Math.abs(Math.round(a))+'°.';if(phi.textContent!==n)phi.textContent=n};
+ const loop=n=>{raf=0;const dt=Math.min((n-last)/1000,.05),on=R.classList.contains('anim');last=n;if(on)t+=dt;
+  if(on||to!==null)a+=((to??14*Math.sin(t*.6+1.1))-a)*(1-Math.pow(.95,dt*60));set();if(vis&&(on||to!==null))raf=requestAnimationFrame(loop)};
  const go=()=>{if(!raf){last=performance.now();raf=requestAnimationFrame(loop)}};
- hero.addEventListener('pointermove',e=>{if(!R.classList.contains('anim'))return;const r=cv.getBoundingClientRect(),x=lim((e.clientX-r.left)/W,0,1),y=lim((e.clientY-r.top)/H,0,1);
-  if(e.pointerType==='touch'){tD=.35+.5*x;return}tN=12+52*x;tD=.85-.5*y;tx=(x-.5)*12;ty=(y-.5)*12},{passive:true});
- hero.addEventListener('pointerleave',rest);
- Promise.race([document.fonts?document.fonts.load('900 200px Archivo','OUSSAMA'):0,new Promise(r=>setTimeout(r,1200))]).catch(()=>{}).then(()=>{
-  hero.classList.add('cv');size();new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting;if(vis)go()}).observe(hero);go();
-  document.fonts&&document.fonts.ready.then(()=>{size();go()});
-  let w=innerWidth,h=innerHeight;addEventListener('resize',()=>{if(innerWidth===w&&(small||innerHeight===h))return;w=innerWidth;h=innerHeight;size();go()})});
- addEventListener('anim',()=>{rest();go()});
-
- /* horizon : l'avion et l'instrument s'inclinent, la ligne reste horizontale */
- const pl=document.getElementById('plate'),ac=pl.querySelectorAll('.ac'),lev=pl.querySelector('.lev'),phi=document.getElementById('phi'),psi=document.getElementById('psi');
- let a=14,ta=null,pv=false,pr=0,pt=0,cl=0;const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+'°';
- const set=()=>{ac.forEach(g=>g.setAttribute('transform',`rotate(${a.toFixed(2)})`));lev.setAttribute('transform',`rotate(${(-a).toFixed(2)})`);const r=Math.round(a);phi.textContent=sg(r);psi.textContent=sg(-r)};
- const roll=t=>{pr=0;const dt=Math.min((t-pt)/1000,.05);pt=t;const on=R.classList.contains('anim');if(on)cl+=dt;if(on||ta!==null)a+=((ta??18*Math.sin(cl*.7+.9))-a)*(1-Math.pow(.94,dt*60));set();if(pv&&(on||ta!==null))pr=requestAnimationFrame(roll)};
- const rg=()=>{if(!pr){pt=performance.now();pr=requestAnimationFrame(roll)}};
- pl.addEventListener('pointermove',e=>{const r=pl.getBoundingClientRect();ta=((e.clientX-r.left)/r.width-.5)*60;rg()},{passive:true});
- ['pointerleave','pointercancel'].forEach(n=>pl.addEventListener(n,()=>{ta=null}));
- new IntersectionObserver(e=>{pv=e[e.length-1].isIntersecting;if(pv)rg()}).observe(pl);addEventListener('anim',rg);
+ sky.addEventListener('pointermove',e=>{const r=sky.getBoundingClientRect();to=((e.clientX-r.left)/r.width-.5)*56;go()},{passive:true});
+ for(const n of['pointerleave','pointercancel'])sky.addEventListener(n,()=>to=null);
+ new IntersectionObserver(e=>{vis=e.at(-1).isIntersecting;if(vis)go()}).observe(sky);addEventListener('anim',go);set();
+ const h=document.querySelector('header'),f=()=>h.classList.toggle('on',scrollY>8);addEventListener('scroll',f,{passive:true});f();
 })();
 </script>
 <script type="module">
-/* animations (Motion) : tout monte derrière un bord net, les signaux avancent de gauche à droite */
+/* animations : un seul ressort, les textes montent, les images gardent de la profondeur */
 import {createScopedAnimate,scopeMotion,inView,scroll,hover,press,stagger} from 'motion';
-const animate=createScopedAnimate({reduceMotion:false});
-const NET={type:'spring',visualDuration:.22,bounce:.18},POSE={type:'spring',visualDuration:.6,bounce:0},EASE=[.22,1,.36,1];
+const animate=createScopedAnimate({reduceMotion:false}),DOUX={type:'spring',visualDuration:.7,bounce:0},VIF={type:'spring',visualDuration:.25,bounce:.25};
 const R=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const bas=e=>e.getBoundingClientRect().top>innerHeight,ZONE={margin:'100000px 0px -10% 0px'};
-function lignes(h){h.classList.remove('sp');const txt=h.dataset.txt??=h.textContent.trim();h.innerHTML=txt.split(/ +/).map(w=>`<span style="display:inline-block">${w}</span>`).join(' ');
- const L=[];let y=null;for(const w of h.children){if(y===null||Math.abs(w.offsetTop-y)>4){L.push([]);y=w.offsetTop}L.at(-1).push(w.textContent)}
- h.innerHTML=L.map(l=>`<span class="ln"><span>${l.join(' ')}</span></span>`).join(' ');h.classList.add('sp')}
-$$('.btn').forEach(b=>{const t=b.textContent.trim();b.innerHTML=`<span class="fill" aria-hidden="true"></span><span class="btn-in"><span class="lbl-win"><span class="lbl">${t}</span><span class="lbl2" aria-hidden="true">${t}</span></span></span>`});
-function setup({bind}){
- const ac=new AbortController(),on=(e,n,f)=>e.addEventListener(n,bind(f),{signal:ac.signal,passive:true});
- scroll(animate('#prog',{scaleX:[0,1]},{ease:'linear'}));
- /* textes */
- $$('[data-titre]').forEach(h=>{if(!bas(h))return;h.classList.add('wait');inView(h,()=>{h.classList.remove('wait');animate(h.querySelectorAll('.ln>span'),{y:['150%','0%']},{...POSE,delay:stagger(.08)})},ZONE)});
- $$('.up').forEach(e=>{if(!bas(e))return;e.classList.add('wait');inView(e,()=>{e.classList.remove('wait');animate(e,{opacity:[0,1],y:[32,0]},POSE)},ZONE)});
- /* photos */
- const k=innerWidth<800?[3,1.07]:[6,1.14];
- $$('.ph').forEach(p=>{const z=p.querySelector('.zoom'),img=p.querySelector('img'),fig=p.parentElement;
-  if(bas(p)){p.classList.add('wait');inView(fig,()=>{p.classList.remove('wait');animate(p,{clipPath:['inset(100% 0% 0% 0%)','inset(0% 0% 0% 0%)']},{duration:.9,ease:EASE});if(z)animate(z,{scale:[1.12,1]},{duration:.9,ease:EASE})},ZONE)}
-  if(z)scroll(animate(img,{transform:[`translateY(-${k[0]}%) scale(${k[1]})`,`translateY(${k[0]}%) scale(${k[1]})`]},{ease:'linear'}),{target:fig,offset:['start end','end start']})});
- /* robot : le titre monte derrière la roue */
- scroll(animate('#rt',{transform:['translateY(22%)','translateY(-22%)']},{ease:'linear'}),{target:$('.cut'),offset:['start end','start start']});
- if(matchMedia('(hover:hover) and (pointer:fine)').matches){const cut=$('.cut'),pics=$$('.cut img');on(cut,'pointermove',e=>{const r=cut.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;animate(pics,{x:x*-18,scale:1.03},POSE);});on(cut,'pointerleave',()=>animate(pics,{x:0,scale:1},POSE))}
- /* boutons et lignes de projets : la couleur monte */
- $$('.btn').forEach(b=>{const q=s=>b.querySelector(s);let h=false,f=false;const maj=bind(()=>{const o=h||f;animate(q('.fill'),{scaleY:o?1:0},NET);animate(q('.lbl'),{y:o?'-100%':'0%'},NET);animate(q('.lbl2'),{y:o?'0%':'100%'},NET)});
-  hover(b,()=>{h=true;maj();return()=>{h=false;maj()}});on(b,'focus',()=>{f=b.matches(':focus-visible');maj()});on(b,'blur',()=>{f=false;maj()});
-  press(b,()=>{animate(b,{scale:.96},NET);return()=>animate(b,{scale:1},NET)})});
- $$('.idx li').forEach(l=>{const f=l.querySelector('.fill'),t=l.querySelector('h3');hover(l,()=>{l.classList.add('on');animate(f,{scaleY:1},NET);animate(t,{x:16},NET);return()=>{l.classList.remove('on');animate(f,{scaleY:0},NET);animate(t,{x:0},NET)}})});
- /* armoire : la photo reste, le plan change avec le texte */
- const s0=$('#s0 img'),s1=$('#s1');let cur=0;s0.style.transformOrigin='28% 17%';
- const plan=bind(i=>{if(i===cur)return;const o=cur;cur=i;animate(s0,{scale:i===0?1:2.1},{duration:1.1,ease:EASE});if(i===2||o===2)animate(s1,{clipPath:i===2?'inset(0% 0% 0% 0%)':'inset(100% 0% 0% 0%)'},{duration:.9,ease:EASE})});
- const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&plan($$('.blk').indexOf(e.target))),{rootMargin:'-50% 0px -50% 0px'});$$('.blk').forEach(b=>io.observe(b));
+const bas=e=>e.getBoundingClientRect().top>innerHeight*.94,ZONE={margin:'100000px 0px -8% 0px'};
+let debut=true;
+function setup(){
+ if(debut&&scrollY<80)animate('h1 .l, #hero .sub, #hero .row',{opacity:[0,1],y:[22,0],filter:['blur(6px)','blur(0px)']},{...DOUX,visualDuration:.9,delay:stagger(.11)});debut=false;
+ /* les éléments d'un même groupe arrivent l'un après l'autre */
+ $$('.up').forEach(e=>{if(!bas(e))return;const i=e.closest('.sk,.cols,.hd')?[...e.parentElement.children].indexOf(e):0;e.classList.add('wait');inView(e,()=>{e.classList.remove('wait');animate(e,{opacity:[0,1],y:[26,0]},{...DOUX,delay:i*.08})},ZONE)});
+ /* les panneaux s'ouvrent au défilement, l'image glisse à l'intérieur */
+ $$('.pan').forEach(p=>scroll(animate(p,{transform:['scale(.93)','scale(1)']},{ease:'linear'}),{target:p,offset:['start end','start 45%']}));
+ scroll(animate('.duo .pan img',{transform:['translateY(-4%)','translateY(4%)']},{ease:'linear'}),{target:$('.duo .pan'),offset:['start end','end start']});
+ $$('.btn').forEach(b=>{hover(b,()=>{animate(b,{scale:1.035},VIF);return()=>animate(b,{scale:1},VIF)});press(b,()=>{animate(b,{scale:.96},VIF);return()=>animate(b,{scale:b.matches(':hover')?1.035:1},VIF)})});
  R.classList.add('pret');
- return()=>{ac.abort();io.disconnect();R.classList.remove('pret');$$('.wait').forEach(e=>e.classList.remove('wait'));$$('.idx li.on').forEach(e=>e.classList.remove('on'))}}
-await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,800))]);
-$$('[data-titre]').forEach(lignes);
-let sc=null;const bt=$('#anim');
-function regle(on){R.classList.toggle('anim',on);sc?.cancel();sc=on?scopeMotion(setup):null;bt.textContent=on?'Couper les animations':'Activer les animations';dispatchEvent(new CustomEvent('anim',{detail:on}))}
+ return()=>{R.classList.remove('pret');$$('.wait').forEach(e=>e.classList.remove('wait'))}}
+let sc=null,ln=null,Lenis=null;const bt=$('#anim');
+const fluide=()=>{ln?.destroy();ln=Lenis&&R.classList.contains('anim')?new Lenis({autoRaf:true,lerp:.14,anchors:true,respectReducedMotion:false}):null};
+function regle(on){R.classList.toggle('anim',on);sc?.cancel();sc=on?scopeMotion(setup):null;fluide();bt.textContent=on?'Couper les animations':'Activer les animations';dispatchEvent(new Event('anim'))}
 bt.onclick=()=>{const on=!R.classList.contains('anim');try{localStorage.anim=on?'on':'off'}catch(e){}regle(on)};
 regle(R.classList.contains('anim'));
-if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
-let w=innerWidth,tm;addEventListener('resize',()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(()=>$$('[data-titre]').forEach(lignes),150)});
+import('lenis').then(m=>{Lenis=m.default;fluide()}).catch(()=>{});
 </script>
-<script type="module">
-/* maquette : la 3D ne se charge qu'à l'approche de la section */
-const zone=document.getElementById('mc3d');
-new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){o.disconnect();lancer().catch(()=>{document.getElementById('sim').hidden=true;zone.style.display='none'})}},{rootMargin:'1200px'}).observe(zone);
-async function lancer(){
-const [T,{RoundedBoxGeometry},{RoomEnvironment}]=await Promise.all([import('three'),import('three/addons/geometries/RoundedBoxGeometry.js'),import('three/addons/environments/RoomEnvironment.js')]);
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=v=>{v=clamp(v,0,1);return v*v*(3-2*v)};
-const ACC=0xe3170a,BG=0xededed;
-
-/* socle commun : rendu physique, reflets d'un studio, ombres douces */
-function view(el,fov,build){
- let r;try{r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){throw e}
- r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=1;
- r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.domElement.className='gl';el.prepend(r.domElement);
- const sc=new T.Scene(),pm=new T.PMREMGenerator(r);sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;sc.environmentIntensity=.75;sc.background=new T.Color(BG);
- const cam=new T.PerspectiveCamera(fov,1,.1,200);
- sc.add(new T.HemisphereLight(0xffffff,0xd0d0d0,.7));
- const key=new T.DirectionalLight(0xffffff,2);key.position.set(6,12,8);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=5;key.shadow.bias=-.0005;
- Object.assign(key.shadow.camera,{left:-12,right:12,top:12,bottom:-12,near:1,far:40});sc.add(key);
- const rim=new T.DirectionalLight(0xffffff,.5);rim.position.set(-8,6,-10);sc.add(rim);
- const tick=build(sc,cam,el,r);let on=false,last=0;
- const size=()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
- new ResizeObserver(size).observe(el);size();
- new IntersectionObserver(e=>on=e[0].isIntersecting).observe(el);
- r.setAnimationLoop(t=>{const dt=Math.min((t-last)/1000||.016,.05);last=t;if(on){tick(dt,t/1000);r.render(sc,cam)}});
-}
-const mat=(c,o={})=>new T.MeshPhysicalMaterial(Object.assign({color:c,roughness:.42,metalness:.05,clearcoat:.35,clearcoatRoughness:.3},o));
-const metal=(c=0xc9ced8,o={})=>new T.MeshPhysicalMaterial(Object.assign({color:c,metalness:1,roughness:.3},o));
-const glow=c=>new T.MeshBasicMaterial({color:c,toneMapped:false});
-function mesh(g,m,p,x=0,y=0,z=0){const n=new T.Mesh(g,m);n.position.set(x,y,z);n.castShadow=n.receiveShadow=true;p.add(n);return n}
-const M=(c,o)=>c&&c.isMaterial?c:mat(c,o);
-const rb=(p,w,h,d,c,x,y,z,o,rad)=>mesh(new RoundedBoxGeometry(w,h,d,3,rad??Math.min(.08,Math.min(w,h,d)*.24)),M(c,o),p,x,y,z);
-const cyl=(p,r,h,c,x,y,z,o)=>mesh(new T.CylinderGeometry(r,r,h,48),M(c,o),p,x,y,z);
-const lathe=(pts,seg=48)=>new T.LatheGeometry(pts.map(q=>new T.Vector2(q[0],q[1])),seg);
-function drag(el,cb){let a=null;el.addEventListener('pointerdown',e=>{a=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'});el.addEventListener('pointermove',e=>{if(a){cb(e.clientX-a[0],e.clientY-a[1]);a=[e.clientX,e.clientY]}});['pointerup','pointercancel'].forEach(n=>el.addEventListener(n,()=>{a=null;el.style.cursor='grab'}));el.style.cursor='grab'}
-function label(text){const cv=document.createElement('canvas'),c=cv.getContext('2d'),f='600 30px Archivo, Arial, sans-serif';c.font=f;cv.width=Math.ceil(c.measureText(text).width)+28;cv.height=48;c.font=f;c.fillStyle='#fff';c.fillRect(0,0,cv.width,48);c.fillStyle='#0b0b0b';c.fillText(text,14,34);
- const t=new T.CanvasTexture(cv);t.colorSpace=T.SRGBColorSpace;const s=new T.Sprite(new T.SpriteMaterial({map:t,depthTest:false,toneMapped:false}));s.scale.set(cv.width/150,.32,1);s.renderOrder=9;return s}
-
-/* maquette à vérins */
-view($('#mc3d'),26,(sc,cam,el)=>{
- const V=(x,y,z)=>new T.Vector3(x,y,z),world=new T.Group();sc.add(world);
- const alu=metal(0xc9cccf,{roughness:.42}),tole=mat(0x8f9499,{roughness:.6,clearcoat:.15}),chrome=metal(0xeef2f8,{roughness:.12}),graph=mat(0x1b2029,{roughness:.45}),white=mat(0xeef0f4,{roughness:.35,clearcoat:.8});
- /* platine peinte et ses vis, ombre portée sur le fond */
- rb(world,9.4,.3,7.4,tole,2.4,-.15,.6,{},.06);for(let i=0;i<5;i++)[-2.85,4.05].forEach(z=>cyl(world,.08,.06,0x151515,-2+i*2.2,.02,z));rb(world,.02,.01,7.3,0x55595e,4.35,.003,.6,{},.002);
- const sol=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({opacity:.22}));sol.rotation.x=-Math.PI/2;sol.position.y=-.31;sol.receiveShadow=true;sc.add(sol);
- const Y=.34,PH=.38,PW=.95;
- /* plateau tournant */
- const disc=new T.Group();disc.position.set(1.6,0,0);world.add(disc);
- cyl(disc,.82,.15,chrome,0,.075,0);for(let i=0;i<4;i++)cyl(disc,.07,.152,0x2a2f39,Math.cos(i*1.57)*.55,.075,Math.sin(i*1.57)*.55);
- /* magasin d'entrée */
- rb(world,1.3,.15,1.15,alu,3.35,.075,0);rb(world,.42,.15,.7,alu,2.6,.075,0);
- [-.55,.55].forEach(s=>rb(world,1.25,1.85,.08,new T.MeshPhysicalMaterial({color:0xffffff,transparent:true,opacity:.22,roughness:.05,clearcoat:1,depthWrite:false}),3.35,1.05,s));
- /* pièces translucides */
- const part=()=>{const p=new T.Group();rb(p,PW,PH,PW,mat(0xe3170a,{roughness:.22,clearcoat:1,clearcoatRoughness:.08}),0,0,0,{},.06);rb(p,.5,.06,.16,0x1b2029,0,PH/2+.02,0);world.add(p);return p};
- const queue=[part(),part(),part(),part()];
- /* vérin pneumatique profilé : tige et poussoir en contact avec la pièce */
- function jack(x,z,ang,len){const g=new T.Group();g.position.set(x,Y,z);g.rotation.y=ang;world.add(g);
-  rb(g,1.25,.42,.42,metal(0xa9adb2,{roughness:.28}),-.82,0,0,{},.05);[-1.5,-.16].forEach(p=>rb(g,.14,.48,.48,graph,p,0,0,{},.04));
-  const led=mesh(new T.SphereGeometry(.045,12,12),new T.MeshStandardMaterial({color:0x1b2029,emissive:ACC,emissiveIntensity:0}),g,-.82,.24,.12);
-  const rod=cyl(g,.06,1,chrome,0,0,0);rod.rotation.z=Math.PI/2;
-  const head=rb(g,.16,.4,.7,graph,0,0,0,{},.04);
-  return{g,led,len,set(e){const l=e*len+.1;rod.scale.y=l;rod.position.x=l/2;head.position.x=l+.08}}}
- const A=jack(3.35+PW/2+.16+.1,0,Math.PI,1.75);              /* alimentation : pousse vers le plateau */
- const GAP=.25,B=jack(1.6,-(PW/2+.26+GAP),-Math.PI/2,2+GAP);  /* éjection : en retrait pour laisser tourner la pièce */
- /* casier de sortie : deux colonnes */
- const D=1.15,rack=new T.Group();world.add(rack);
- rb(rack,2.4,.15,2.4,white,2.175,.075,2.0);[-.575,.575,1.725].forEach(p=>rb(rack,.08,.42,2.4,white,1.6+p,.36,2.0));rb(rack,2.4,.42,.08,white,2.175,.36,3.2);
- const C=jack(1.6+1.725+.04+.16+.1,2.0,Math.PI,D);           /* casier : le poussoir est fixé à la paroi */
- /* capteur de rotation au-dessus du plateau */
- rb(world,.18,1.7,.18,alu,-.4,.85,.9);rb(world,2.3,.16,.24,graph,.6,1.62,.625).rotation.y=.268;
- rb(world,.3,.44,.3,graph,1.6,1.4,.35);const beam=cyl(world,.03,1.05,glow(ACC),1.6,.7,.35);beam.material=beam.material.clone();beam.material.transparent=true;
- /* îlot de distributeurs */
- rb(world,1.6,.36,.8,graph,-.4,.18,-2.6);const coils=[-.85,-.4,.05].map(x=>{rb(world,.34,.32,.78,alu,x,.52,-2.6);return mesh(new T.SphereGeometry(.05,12,12),new T.MeshStandardMaterial({color:0x1b2029,emissive:ACC,emissiveIntensity:0}),world,x,.72,-2.25)});
- /* étiquettes */
- const tag=(p,t,x,y,z)=>{const s=label(t);s.position.set(x,y,z);p.add(s);return s};
- const tagsM=[tag(world,'Magasin',3.35,2.3,0),tag(world,'Vérin d\'alimentation',5.0,1.0,0),tag(world,'Vérin d\'éjection',1.6,1.0,-1.7),tag(world,'Vérin du casier',5.0,1.0,2.0),tag(world,'Capteur',1.6,2.0,.35),tag(world,'Casier',2.2,.95,3.6),tag(world,'Distributeurs',-.4,1.25,-2.6)];
- const hose=(pts)=>mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts,false,'catmullrom',.25),100,.045,8),mat(0x151515,{roughness:.5,clearcoat:.4}),world);
- hose([V(-.85,.6,-2.95),V(-.85,.25,-3.05),V(3,.25,-3.05),V(5.9,.25,-2.6),V(6.2,.3,-.6),V(5.95,Y+.2,0),V(5.6,Y+.2,0)]);
- hose([V(-.4,.6,-2.95),V(-.2,.25,-3.1),V(.9,.25,-3.05),V(1.5,.4,-2.95),V(1.6,Y+.2,-2.7),V(1.6,Y+.2,-2.5)]);
- hose([V(.05,.6,-2.95),V(.6,.25,-3.2),V(4,.25,-3.2),V(6.6,.25,-2.4),V(6.6,.25,1.2),V(5.9,Y+.2,2),V(5.14,Y+.2,2)]);
- /* simulation : un cycle complet à chaque lancement */
- const END=16.6,sim=$('#sim'),bar=$('#simb'),steps=$$('#steps li');let u=-1,run=false;
- const dire=t=>{const l=sim.querySelectorAll('.lbl,.lbl2');l.length?l.forEach(e=>e.textContent=t):sim.textContent=t};
- sim.onclick=()=>{run=!run;u=run?0:-1;dire(run?'Arrêter':'Lancer le cycle')};let hx=0,vx=0;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();hx=((e.clientX-r.left)/r.width-.5)*-.24});el.addEventListener('pointerleave',()=>hx=0);
- let yaw=0;drag(el,x=>yaw=clamp(yaw-x*.006,-.9,.9));
- const ext=(t,a)=>sm((t-a)/.63)*(1-sm((t-a-1.12)/.68));
- return(dt)=>{
-  if(run&&(u+=dt)>=END){u=END;run=false;dire('Relancer le cycle')}
-  const a=ext(u,0)+ext(u,8.4),b=ext(u,4.4)+ext(u,12.8),c=sm(u-6.6)-sm(u-15.2),spin=u<8.4?sm((u-1.8)/2):1+sm((u-10.2)/2);
-  const step=!run?-1:u<1.8?0:u<4.4?1:u<6.6?2:u<8.4?3:u<15.2?4:5;
-  bar.style.transform=`scaleX(${clamp(u/END,0,1)})`;vx+=(hx-vx)*.07;
-  steps.forEach((l,i)=>l.classList.toggle('on',i===step));
-  A.set(a);B.set(b);C.set(c);disc.rotation.y=spin*Math.PI/2;rack.position.x=-D*c;
-  /* chaque pièce suit le poussoir qui la déplace ; la pile descend quand la tige est rentrée */
-  const left=sm((u-1.8)/.3)+sm((u-10.2)/.3);
-  queue.forEach((p,i)=>{const s=i===0?u:i===1?u-8.4:-1;
-   if(s<0){p.position.set(3.35,Y+(i-left)*.4,0);p.rotation.y=0;return}
-   p.position.set(3.35-A.len*sm(s/.63),Y,Math.max(0,B.len*sm((s-4.4)/.63)-GAP));p.rotation.y=sm((s-1.8)/2)*Math.PI/2;
-   if(s>5.1)p.position.x=1.6+i*D+rack.position.x});
-  [a,b,c].forEach((v,i)=>{const on=v>.05?3:0;[A,B,C][i].led.material.emissiveIntensity=on;coils[i].material.emissiveIntensity=on});
-  beam.visible=step===1||(step===4&&u>10.2&&u<12.8);
-  const narrow=el.clientWidth<620,d=19.5*Math.max(1,1.45/cam.aspect);tagsM.forEach(t=>t.visible=!narrow);const q=yaw+vx+.14;
-  cam.position.set(2.4+Math.sin(q)*d*.66,d*.75,.5+Math.cos(q)*d*.66);cam.lookAt(2.4,.1,.55)}});
-}
+<script>
+/* maquette à vérins : plan vu de dessus, aux positions de la photo */
+(function(){
+ const $=s=>document.getElementById(s),B='#0a5fd0',G='#8b939f',sm=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
+ const r=(x,y,w,h,f,q=6,o='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${o}/>`,tr='stroke="#8b939f" stroke-width="2.5"';
+ const vis=(x,y)=>`<circle cx="${x}" cy="${y}" r="8" fill="#c3c9d1"/>`;
+ /* corps de vérin dessiné vers la droite, nez en 0,0 */
+ const verin=(L)=>r(-L,-25,L,50,'#dfe3e8',6,tr)+r(-L-6,-33,34,66,'#aab1bc',6)+r(-30,-33,34,66,'#aab1bc',6)+`<path d="M${-L+44}-9H-46" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`;
+ const piece=i=>`<g id="pc${i}">${r(-52,-52,104,104,B,10)}${r(-28,-8,56,16,'#fff',8,'opacity=".85"')}</g>`;
+ $('plan').innerHTML=r(0,0,1400,1060,'#f7f8fa',0)+'<path d="M840 0V1060" stroke="#d9dde3" stroke-width="3"/>'
+ +[[20,65],[415,30],[925,25],[1323,20],[20,370],[1380,377],[20,985],[1380,990],[74,1037],[413,1037],[755,1037],[910,1041]].map(p=>vis(...p)).join('')
+ +`<g fill="none" stroke="${G}" stroke-width="6" stroke-linejoin="round"><path class="air" d="M320 150H560V75H700"/><path class="air" d="M205 290V620Q205 640 185 640H130Q110 640 110 660V755"/><path class="air" d="M320 110H500V22H1140V140H1050"/></g>`
+ +r(180,60,160,230,'#dfe3e8',10,tr)+[195,243,291].map(x=>r(x,78,36,150,'#fff',5,tr)).join('')+[243,195,291].map(x=>`<circle class="ev" cx="${x+18}" cy="255" r="10" fill="#b4bbc5"/>`).join('')
+ +r(652,226,184,172,'#e6e9ed',8,tr)+r(669,398,14,330,'#c9ced6',3)+r(775,398,14,330,'#c9ced6',3)
+ +`<circle cx="729" cy="787" r="98" fill="#e6e9ed" ${tr}/><g id="plt">${[0,90,180,270].map(a=>`<circle cx="729" cy="707" r="7" fill="#8b939f" transform="rotate(${a} 729 787)"/>`).join('')}</g>`
+ +`<g id="cas">${r(1005,520,74,56,'#aab1bc',6)}${r(846,574,390,284,'#fff',10,tr)}<path d="M846 716H1226" ${tr}/>${r(1222,566,28,300,'#c9ced6',4)}</g>`
+ +[2,0,1].map(piece).join('')
+ +`<rect id="ta" x="722" y="180" width="14" height="10" fill="#aab1bc"/><g id="ha">${r(677,244,104,32,'#6f7783',5)}</g><g transform="translate(729 190) rotate(90)">${verin(165)}</g>`
+ +`<rect id="tb" x="540" y="780" height="14" width="10" fill="#aab1bc"/><g id="hb">${r(577,735,32,104,'#6f7783',5)}</g><g transform="translate(550 787)">${verin(470)}</g>`
+ +`<rect id="tc" x="1035" y="440" width="14" height="10" fill="#aab1bc"/><g transform="translate(1042 450) rotate(90)">${verin(320)}</g>`
+ +`<g opacity=".88">${`<path d="M470 520L965 668L947 728L452 580Z" fill="#eef0f3" ${tr}/>`}<path d="M640 590L860 656" stroke="#6f7783" stroke-width="40" stroke-linecap="round"/></g><path d="M840 668L786 716" stroke="#6f7783" stroke-width="5"/><circle id="cap" cx="782" cy="720" r="13" fill="#b4bbc5"/>`
+ +[[260,42,'Distributeurs'],[915,320,'Magasin'],[315,885,"Vérin d'éjection"],[925,100,"Vérin d'alimentation"],[1185,400,'Vérin du casier'],[729,930,'Plateau tournant'],[540,505,'Capteur'],[1315,720,'Casier']].map(([x,y,t])=>`<text x="${x}" y="${y}">${t}</text>`).join('');
+ const END=16.6,pas=['Un vérin pousse la pièce sur le plateau.','Le plateau tourne, le capteur confirme.','Un vérin éjecte la pièce dans le casier.','Le casier se décale d’une rangée.','La deuxième pièce suit le même trajet.','Le casier revient au départ.'];
+ const air=[...$('plan').querySelectorAll('.air')],ev=[...$('plan').querySelectorAll('.ev')],T=(id,v)=>$(id).setAttribute('transform',v),bt=$('sim'),dit=$('say');
+ let u=0,run=false,last=0,vu=-1;const ext=(t,a)=>sm((t-a)/.63)*(1-sm((t-a-1.12)/.68));
+ const dessine=()=>{const a=ext(u,0)+ext(u,8.4),b=ext(u,4.4)+ext(u,12.8),c=sm(u-6.6)-sm(u-15.2),sp=u<8.4?sm((u-1.8)/2):1+sm((u-10.2)/2),dy=142*c;
+  T('ha',`translate(0 ${457*a})`);$('ta').setAttribute('height',60+457*a);T('hb',`translate(${500*b} 0)`);$('tb').setAttribute('width',40+500*b);$('tc').setAttribute('height',84+dy);T('cas',`translate(0 ${dy})`);T('plt',`rotate(${sp*90} 729 787)`);
+  for(const i of[0,1,2]){const s=i===0?u:i===1?u-8.4:-1;let x=729,y=330,q=0;if(s>=0){y+=457*sm(s/.63);q=90*sm((s-1.8)/2);x+=Math.max(0,500*sm((s-4.4)/.63)-64);if(s>5.1)y=787-142*i+dy}T('pc'+i,`translate(${x} ${y}) rotate(${q})`)}
+  $('pc1').style.opacity=u>1.8?1:0;$('pc2').style.opacity=u>10.2||u===0?1:0;
+  [a,b,c].forEach((v,i)=>{const on=v>.05;air[i].setAttribute('stroke',on?B:'#c3c9d1');ev[i].setAttribute('fill',on?B:'#b4bbc5')});
+  $('cap').setAttribute('fill',(u>1.8&&u<4.4)||(u>10.2&&u<12.8)?B:'#b4bbc5');$('simb').style.transform=`scaleX(${u/END})`};
+ const tour=n=>{if(!run)return;u=Math.min(END,u+Math.min((n-last)/1000,.05));last=n;const k=u<1.8?0:u<4.4?1:u<6.6?2:u<8.4?3:u<15.2?4:5;if(k!==vu){vu=k;dit.textContent=`Étape ${k+1} sur 6. ${pas[k]}`}dessine();
+  if(u>=END){run=false;bt.textContent='Relancer la simulation';dit.textContent='Cycle terminé : deux pièces rangées.'}else requestAnimationFrame(tour)};
+ bt.onclick=()=>{run=!run;u=0;vu=-1;$('mq').classList.add('go');bt.textContent=run?'Arrêter':'Lancer la simulation';if(run){last=performance.now();requestAnimationFrame(tour)}else{dit.textContent='Simulation arrêtée.';dessine()}};dessine();
+})();
+/* robot suiveur de ligne, vu de dessus */
+(function(){
+ const R=document.documentElement,$=s=>document.getElementById(s),svg=document.querySelector('#rb svg'),B='#0a5fd0';
+ const L='M70 330C215 330 205 110 350 110H920V330H440';
+ svg.innerHTML=`<path d="${L}" fill="none" stroke="#343942" stroke-width="10"/><path d="M570 110H670" stroke="#fff" stroke-width="17"/><rect x="384" y="268" width="26" height="124" rx="5" fill="#8b939f"/><g id="cote" opacity="0"><path d="M412 252H484M412 244v16M484 244v16" stroke="${B}" stroke-width="2.500" fill="none"/><text x="448" y="238" text-anchor="middle" font-size="17" font-weight="600" fill="${B}">15 cm</text></g>
+ <g id="bot"><path id="ond" d="M52-14q8 14 0 28M62-20q11 20 0 40" fill="none" stroke="${B}" stroke-width="2.500" stroke-linecap="round" opacity=".35"/><rect x="-27" y="-56" width="54" height="13" rx="5" fill="#23262c"/><rect x="-27" y="43" width="54" height="13" rx="5" fill="#23262c"/><circle r="45" fill="#f4f5f7" stroke="#8b939f" stroke-width="2"/><rect x="-32" y="-23" width="48" height="46" rx="5" fill="#59616d"/><rect x="-24" y="-15" width="15" height="15" rx="2" fill="#23262c"/><rect x="-24" y="5" width="32" height="9" rx="2" fill="#aab1bc"/><rect x="-2" y="-15" width="10" height="15" rx="2" fill="#aab1bc"/>${[-2,-1,0,1,2].map(i=>`<circle class="ir" cx="30" cy="${i*10}" r="3.800" fill="#c3c9d1"/>`).join('')}</g>`;
+ const p=svg.querySelector('path'),bot=$('bot'),ir=[...svg.querySelectorAll('.ir')],N=p.getTotalLength(),C2=N-480,C1=C2-220,S=[];
+ for(let s=0;s<=N;s+=3){const q=p.getPointAtLength(s);if(!(q.y<111&&q.x>570&&q.x<670))S.push(q)}
+ /* s : distance parcourue, piv : avancement du virage sur place */
+ const STOP=C2+(920-529);let s=20,piv=0,vir=0,att=0,t=0,cap0=null,vg=0,vd=0,vis=false,raf=0,last=0;
+ const pose=dt=>{const q=p.getPointAtLength(s);let h;
+  if(s>=C2)h=90+90*(vir>1?1:piv);else if(s>=C1)h=90*(vir>0?1:piv);else{const a=p.getPointAtLength(Math.min(s+30,C1));h=s>C1-31?0:Math.atan2(a.y-q.y,a.x-q.x)*57.3}
+  const coupe=q.y<111&&q.x>528&&q.x<640;if(!piv&&!att&&!coupe)h+=3.2*Math.sin(t*5.2)*(s>C1-60&&s<C1?0:1);
+  const w=cap0===null||!dt?0:(h-cap0)/dt;cap0=h;const v=att||piv?0:.62;vg+=(Math.min(1,Math.abs(v+w/190))-vg)*.2;vd+=(Math.min(1,Math.abs(v-w/190))-vd)*.2;if(att)vg=vd=0;
+  bot.setAttribute('transform',`translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) rotate(${h.toFixed(1)})`);
+  const c=Math.cos(h/57.3),n=Math.sin(h/57.3);ir.forEach((e,i)=>{const y=(i-2)*10,X=q.x+30*c-y*n,Y=q.y+30*n+y*c;e.setAttribute('fill',S.some(o=>(o.x-X)**2+(o.y-Y)**2<64)?B:'#c3c9d1')});
+  $('cote').setAttribute('opacity',att?1:0);$('ond').setAttribute('opacity',att?1:.35);$('rg1').style.transform=`scaleX(${vg.toFixed(2)})`;$('rd1').style.transform=`scaleX(${vd.toFixed(2)})`;
+  const m=att?'Obstacle à 15 cm : arrêt':piv?'Virage à 90°':coupe?'Coupure de la ligne : il continue':'Suivi de ligne';if($('et').textContent!==m)$('et').textContent=m;
+  /* sur téléphone, la vue suit le robot */
+  const pt=svg.clientWidth<560;svg.setAttribute('viewBox',pt?`${Math.max(0,Math.min(520,q.x-260)).toFixed(1)} ${Math.max(0,Math.min(50,q.y-195)).toFixed(1)} 520 390`:'0 0 1040 440')};
+ const tour=n=>{raf=0;const dt=Math.min((n-last)/1000,.05);last=n;t+=dt;
+  if(att){att+=dt;bot.style.opacity=att>2.8?Math.max(0,1-(att-2.8)/.4):1;if(att>3.3){s=20;vir=piv=att=0;cap0=null}}
+  else if(piv){piv=Math.min(1,piv+dt/.8);if(piv===1){vir++;piv=0}}
+  else{bot.style.opacity=Math.min(1,+(bot.style.opacity||1)+dt*3);const z=vir===0?C1:vir===1?C2:STOP;s=Math.min(z,s+135*dt);if(s===z){if(vir<2)piv=.001;else att=.001}}
+  pose(dt);if(vis&&R.classList.contains('anim'))raf=requestAnimationFrame(tour)};
+ const go=()=>{if(!raf&&vis&&R.classList.contains('anim')){last=performance.now();raf=requestAnimationFrame(tour)}};
+ new IntersectionObserver(e=>{vis=e.at(-1).isIntersecting;go()}).observe(svg);addEventListener('anim',go);addEventListener('resize',()=>pose(0));s=260;pose(0);s=20;
+})();
 </script>
 </body>
 </html>
