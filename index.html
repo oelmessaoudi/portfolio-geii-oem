@@ -3,347 +3,332 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oussama El Messaoudi, électronique embarquée et automatisme</title>
-<meta name="description" content="Portfolio d'Oussama El Messaoudi, étudiant en BUT GEII à l'IUT de Troyes&nbsp;: électronique embarquée, systèmes embarqués et automatisme industriel.">
+<title>Oussama El Messaoudi, systèmes embarqués et automatisme</title>
+<meta name="description" content="Portfolio d'Oussama El Messaoudi, étudiant en BUT GEII à l'IUT de Troyes : électronique, systèmes embarqués et automatisme industriel.">
+<script>try{if(localStorage.anim!=='off')document.documentElement.classList.add('anim')}catch(e){document.documentElement.classList.add('anim')}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07090d;--line:rgba(255,255,255,.09);--edge:rgba(255,255,255,.14);--tx:#aab3c2;--hi:#f4f6fa;--mu:#808a9b;--acc:#8db4ff;--ink:#0a0d14;
---font:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;
---glass:linear-gradient(150deg,rgba(255,255,255,.085),rgba(255,255,255,.02) 60%);--blur:blur(22px) saturate(160%)}
+:root{--w:#fff;--k:#0b0b0b;--g:#5c5c5c;--s:#ededed;--r:#e3170a;--m:clamp(20px,3.2vw,56px);--gap:24px;--bar:56px;
+--t:Archivo,'Arial Narrow',Arial,sans-serif;--c:'STIX Two Text',Georgia,serif;--e:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--tx);font:400 1rem/1.65 var(--font);-webkit-font-smoothing:antialiased}
-body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(900px 620px at 85% -5%,rgba(141,180,255,.11),transparent 70%),radial-gradient(700px 520px at -5% 70%,rgba(141,180,255,.06),transparent 70%)}
-h1,h2,h3,h4{color:var(--hi);font-weight:600;line-height:1.08;letter-spacing:-.025em;overflow-wrap:break-word;min-width:0}
-h2{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:18px}
-h3{font-size:1.2rem;letter-spacing:-.01em;margin-bottom:10px}
-a{color:var(--hi);text-decoration-color:rgba(141,180,255,.6);text-underline-offset:3px}
-img{max-width:100%;display:block;height:auto}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
-section{padding:clamp(72px,10vw,140px) 0;position:relative}
-.intro{max-width:60ch;margin-bottom:44px;font-size:1.08rem}
-.glass{background:radial-gradient(420px circle at var(--mx,30%) var(--my,0%),rgba(255,255,255,.075),transparent 45%),var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--edge);border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(255,255,255,.03),0 30px 60px -32px rgba(0,0,0,.8)}
-header{position:fixed;top:14px;left:0;right:0;z-index:30;pointer-events:none}
-header .bar{pointer-events:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1200px;margin:0 auto;padding:8px 8px 8px 22px;border-radius:999px}
-header b{color:var(--hi);font-weight:600;letter-spacing:-.01em}
-nav{display:flex;flex-wrap:wrap}nav a{color:var(--tx);text-decoration:none;padding:9px 14px;border-radius:999px;font-size:.93rem;transition:background-color .2s,color .2s}nav a:hover{background:rgba(255,255,255,.08);color:var(--hi)}
-#progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--acc);transform-origin:left;transform:scaleX(0);z-index:40}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:inset 0 1px 0 rgba(255,255,255,.16);color:var(--hi);font:500 .95rem var(--font);text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s}
-.btn:hover{border-color:rgba(255,255,255,.3)}
-.btn.main,.btn[aria-pressed="true"]{background:var(--hi);color:var(--ink);border-color:var(--hi)}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-#hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 72px;overflow:hidden}
-#hero3d{position:absolute;inset:0}
-#hero .wrap{position:relative;width:100%;pointer-events:none}#hero a{pointer-events:auto}
-#hero h1{font-size:clamp(3rem,8vw,6.6rem);letter-spacing:-.045em;max-width:9ch}
-#hero h1 .w{display:inline-block}
-#hero .lead{font-size:clamp(1.05rem,1.7vw,1.3rem);max-width:32ch;margin:22px 0 30px;color:var(--hi)}
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.skill{padding:28px 24px}
-.skill svg{width:28px;height:28px;margin-bottom:22px;stroke:var(--acc);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.skill ul{list-style:none;font-size:.93rem}.skill li{padding:8px 0;border-top:1px solid var(--line)}
-.hz{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:center}
-.txt p+p{margin-top:14px}.txt p+h3{margin-top:26px}.txt{max-width:62ch}.txt strong{color:var(--hi);font-weight:500}
-.hz figure{text-align:center}.hz svg{width:100%;max-width:360px;display:block;margin:auto}.hz figcaption{padding:4px 0 0}
-.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 40px;margin:48px 0 34px}
-.tech>div{border-top:1px solid var(--edge);padding-top:16px;min-width:0}.tech h3{font-size:1.05rem}.tech p{font-size:.95rem}
-pre.eq{border:0;padding:10px 0 0;font-size:.82rem;color:var(--acc)}
-.skills,.three{perspective:1200px}
-.lab{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:18px;margin-bottom:18px}
-.view{position:relative;min-height:500px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 25%,#151c2a,#07090d 78%);touch-action:pan-y;transform-origin:50% 100%}
-.view canvas.gl{position:absolute;inset:0;width:100%!important;height:100%!important}
-.panel{padding:24px}
-.panel h4{font-size:1rem;margin-bottom:12px}
-.mono{font-family:var(--mono);color:var(--hi);font-variant-numeric:tabular-nums}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}
-.three .panel p{font-size:.94rem}
-.wiring{overflow-x:auto;padding:14px}.wiring svg{width:100%;min-width:760px;height:auto;display:block}
-.wire{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transition:opacity .25s}
-.wiring.draw .wire{stroke-dasharray:1;stroke-dashoffset:1}
-.wiring.draw.in .wire{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s ease var(--d),opacity .25s}
-.wiring.pick g[data-bus]:not(.on){opacity:.1}
-#sim{width:100%;margin-bottom:16px}
-.steps{list-style:none;counter-reset:s}.steps li{counter-increment:s;display:flex;gap:12px;padding:9px 10px;border-radius:12px;font-size:.9rem;transition:background-color .3s,color .3s}
-.steps li::before{content:counter(s);flex:0 0 26px;height:26px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line);font:500 .8rem var(--mono)}
-.steps li.on{background:rgba(141,180,255,.12);color:var(--hi)}.steps li.on::before{background:var(--acc);border-color:var(--acc);color:var(--ink)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px;align-items:start}
-.gallery figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:rgba(255,255,255,.03)}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#f2f3f0}.gallery img.fit{object-fit:contain}
-figcaption{padding:10px 14px;font-size:.85rem}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));column-gap:28px;margin-top:22px}
-dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.93rem}dd{color:var(--hi);text-align:right;overflow-wrap:anywhere}
-details{margin-top:22px;border-radius:18px}summary{cursor:pointer;padding:15px 20px;color:var(--hi);font-weight:500}
-pre{overflow-x:auto;padding:18px 20px;font:500 .8rem/1.75 var(--mono);color:#d5def0;border-top:1px solid var(--line)}
-.time{list-style:none}.time li{position:relative;padding:0 0 26px 28px;border-left:1px solid var(--edge)}.time li::before{content:'';position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--acc)}.time small{display:block;color:var(--mu);font-family:var(--mono)}.time strong{color:var(--hi);font-weight:500}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
-#contact{text-align:center}#contact .row{justify-content:center;margin-top:28px}
-footer{padding:28px;text-align:center;font-size:.85rem;color:var(--mu);border-top:1px solid var(--line)}
-@media(max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.lab,.cols,.three,.hz{grid-template-columns:minmax(0,1fr)}.view{min-height:400px}}
-@media(max-width:620px){.skills{grid-template-columns:minmax(0,1fr)}header{top:8px;padding:0 8px}header b{display:none}header .bar{justify-content:center;padding:6px}nav a{padding:8px 9px;font-size:.84rem}#hero{align-items:flex-start;padding-top:118px}.view{min-height:360px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-@media(prefers-reduced-transparency:reduce){.glass,.btn{-webkit-backdrop-filter:none;backdrop-filter:none;background:#121722}}
+html,body{overflow-x:clip}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 24px);-webkit-text-size-adjust:100%}
+body{background:var(--w);color:var(--k);font:400 1.1875rem/1.58 var(--c)}
+img{display:block;max-width:100%}ul,ol{list-style:none}
+h1,h2,h3,.big{font-family:var(--t);font-weight:900;font-stretch:62%;letter-spacing:-.005em;word-spacing:.07em;line-height:.95;text-wrap:balance;overflow-wrap:break-word}
+h2{font-size:clamp(3.5rem,10.5vw,11rem)}h2.sm{font-size:clamp(3.2rem,7.5vw,7rem)}
+h3{font-size:clamp(2rem,3.6vw,3.4rem)}
+nav,.btn,figcaption,small,label,.ui{font-family:var(--t);font-weight:500}
+figcaption{font-size:.9rem;line-height:1.45;color:var(--g);padding-top:12px}
+a{color:inherit}:focus-visible{outline:3px solid var(--k);outline-offset:4px}
+.lk{text-decoration:none;padding-bottom:3px;background:linear-gradient(var(--r),var(--r)) 0 100%/100% 2px no-repeat;transition:background-size .35s var(--e)}
+.lk:hover{background-size:0 2px;background-position:100% 100%}
+.wrap{padding:0 var(--m);max-width:2100px;margin:0 auto}
+section{padding-top:clamp(96px,13vw,190px)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.lead{font-size:clamp(1.45rem,2.3vw,2.1rem);line-height:1.34;text-wrap:pretty}
+.txt{max-width:62ch}.txt p+h3{margin-top:44px}.txt h3{margin-bottom:12px}
+
+header{position:sticky;top:0;z-index:20;background:var(--w)}
+header .wrap{height:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:16px}
+header b{font:900 1.35rem var(--t);font-stretch:62%;text-decoration:none}
+nav{display:flex;gap:clamp(14px,2.4vw,34px);font-size:.98rem}
+nav a{text-decoration:none;padding:8px 0;background:linear-gradient(var(--r),var(--r)) 0 calc(100% - 4px)/0 2px no-repeat;transition:background-size .3s var(--e)}nav a:hover{background-size:100% 2px}
+#prog{position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--r);transform:scaleX(0);transform-origin:0 50%}
+
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border:0;background:var(--k);color:#fff;font-size:1.05rem;line-height:1.5;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn.alt{background:var(--w);color:var(--k);box-shadow:inset 0 0 0 2px var(--k)}
+.fill{position:absolute;inset:-1px;background:var(--r);transform:scaleY(0);transform-origin:50% 100%}
+.btn-in,.lbl{position:relative;display:block}.lbl-win{display:block;position:relative;overflow:hidden}
+.lbl2{position:absolute;inset:0;color:#fff;transform:translateY(100%);text-align:center}
+html:not(.anim) .btn:hover{text-decoration:underline}
+
+#hero{padding:0;position:relative;min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;touch-action:pan-y}
+#hero h1{font-size:19vw;line-height:.86;text-transform:uppercase;padding:0 var(--m)}
+#hero.cv h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
+#sig{display:none;width:100%}#hero.cv #sig{display:block}
+#hero .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:28px 48px;padding-top:14px;padding-bottom:32px;width:100%;margin-top:auto}
+#hero .lead{max-width:32ch}#hero .row{display:flex;gap:12px;flex-shrink:0}
+#duty{width:100%;font-size:.9rem;color:var(--g);padding-top:4px;min-height:1.6em;font-variant-numeric:tabular-nums}
+html.anim #hero .foot>*{animation:monte .6s var(--e) both .3s}html.anim #hero .foot>*+*{animation-delay:.38s}
+@keyframes monte{from{transform:translateY(32px);opacity:0}}
+
+.sk{margin-top:clamp(36px,5vw,72px)}.sk li.dom{border-top:2px solid var(--k);padding:26px 0 40px}
+.sk h3{grid-column:1/7;font-size:clamp(2.4rem,5vw,5rem);transition:font-stretch .45s var(--e)}
+.sk .dom:hover h3{font-stretch:78%}
+.sk .d{grid-column:7/13}.sk .d p{font-size:1.3rem;line-height:1.4;margin-bottom:18px}
+.sk .d ul{columns:2;column-gap:var(--gap);color:var(--g);font-size:1.05rem}.sk .d li{break-inside:avoid;padding:3px 0}
+
+.plate{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(28px,4vw,64px);cursor:ew-resize;touch-action:pan-y;overflow:clip}
+.plate div{position:relative}.plate div::before{content:'';position:absolute;left:0;right:0;top:calc(50% - 1.5px);height:3px;background:var(--k)}
+.plate svg{position:relative;display:block;width:100%;height:clamp(280px,35vw,600px)}
+.num{font-weight:700;color:var(--k);font-variant-numeric:tabular-nums;display:inline-block;min-width:2.6em}
+.art{margin-top:clamp(48px,6vw,96px)}.art .lead{grid-column:1/6}.art .txt{grid-column:7/13}
+
+.scene{position:relative;container-type:inline-size;margin-top:0}
+.cut{position:relative;overflow:hidden;aspect-ratio:1280/860;--o:-9.2cqw;background:#777}
+.cut .pic,.cut .wh{position:absolute;max-width:none}.cut .pic{left:0;top:var(--o);width:100cqw;height:100cqw}
+.cut .wh{left:23.5714cqw;top:calc(var(--o) + 18.2143cqw);width:20cqw;height:10.7143cqw}
+.cut h2{position:absolute;left:0;right:0;top:calc(var(--o) + 13cqw);text-align:center;color:#fff;font-size:12.4cqw;line-height:1;white-space:nowrap}
+.rb{margin-top:clamp(48px,6vw,96px);align-items:start}.rb .txt{grid-column:1/7}.rb .side{grid-column:8/13;display:grid;gap:40px}
+.side img{width:100%;height:auto}.side .ink{filter:grayscale(1) contrast(1.25);mix-blend-mode:multiply}
+.quote{margin-top:clamp(72px,9vw,140px);border-top:2px solid var(--k);padding-top:26px}.quote .big{grid-column:1/8;font-size:clamp(2.4rem,5.4vw,5.6rem)}.quote p{grid-column:9/13}
+
+.ph{overflow:hidden;position:relative}.ph .zoom,.ph img{width:100%;height:100%}.ph img{object-fit:cover}
+.pin{margin-top:clamp(48px,6vw,96px)}.stage{display:none}
+.blk{max-width:760px;padding-bottom:72px;position:relative}.blk h3{font-size:clamp(2.6rem,5.2vw,5rem);margin-bottom:18px}.blk .ph{aspect-ratio:4/5;margin-bottom:26px}.blk .ph.l{aspect-ratio:5/4}
+@media(min-width:900px) and (min-height:560px){
+html.pret .pin{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,90px);padding-right:var(--m)}
+html.pret .stage{display:block;position:sticky;top:var(--bar);height:calc(100vh - var(--bar));overflow:hidden;background:var(--s)}
+.stage>div{position:absolute;inset:0;overflow:hidden}.stage img{width:100%;height:100%;object-fit:cover}
+html.pret .blk figure{display:none}html.pret .blk{min-height:82vh;display:flex;flex-direction:column;justify-content:center;padding:0}
+html.pret .pin.wrap{padding-left:0;max-width:none}}
+
+.sim{background:var(--s);margin-top:clamp(64px,9vw,140px);padding:clamp(40px,5vw,80px) 0}
+.sim .grid{align-items:center}.sim .v{grid-column:1/9;position:relative;height:clamp(340px,50vw,720px);touch-action:pan-y;margin-left:calc(var(--m)*-1)}
+.sim canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.sim .p{grid-column:9/13}.sim h3{margin-bottom:22px}
+.sim .btn{width:100%}.bar{height:4px;background:#cfcfcf;margin:18px 0 8px}.bar i{display:block;height:100%;background:var(--r);transform:scaleX(0);transform-origin:0 50%}
+#steps li{font:500 1.02rem/1.35 var(--t);color:var(--g);padding:11px 0 11px 18px;position:relative;transition:color .2s}
+#steps li::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:4px;background:var(--r);transform:scaleY(0);transform-origin:50% 100%;transition:transform .35s var(--e)}
+#steps li.on{color:var(--k);font-weight:700}#steps li.on::before{transform:none}
+
+.idx{margin-top:clamp(36px,5vw,72px)}.idx li{position:relative;overflow:hidden;border-top:2px solid var(--k)}.idx li:last-child{border-bottom:2px solid var(--k)}
+.idx .fill{background:var(--k)}.idx .wrap{position:relative;padding-top:30px;padding-bottom:34px;transition:color .2s}
+.idx h3{grid-column:1/7;font-size:clamp(2.2rem,4.6vw,4.4rem)}.idx p{grid-column:7/13;max-width:60ch}
+.idx li.on .wrap{color:#fff}
+
+.pro .lead{grid-column:1/10;font-size:clamp(1.6rem,3vw,2.7rem);margin:clamp(28px,4vw,56px) 0}
+.tab{grid-column:span 6}.tab h3{margin-bottom:18px}.tab li{display:grid;grid-template-columns:8.2rem 1fr;gap:12px;border-top:1px solid var(--k);padding:14px 0 18px}.tab small{font-size:1rem;color:var(--g);padding-top:3px}
+.prat{grid-column:1/13;border-top:1px solid var(--k);padding-top:16px;margin-top:40px;color:var(--g)}
+
+#contact{background:var(--r);color:#fff;margin-top:clamp(96px,13vw,190px);padding:clamp(64px,8vw,120px) 0 28px;min-height:92svh;display:flex}
+#contact .wrap{width:100%;display:flex;flex-direction:column}#contact h2{font-size:clamp(5rem,19vw,20rem);line-height:.9}
+#contact .lead{max-width:30ch;margin:26px 0 40px}#contact :focus-visible{outline-color:#fff}
+#contact .mail{font:900 clamp(1.7rem,5vw,5rem)/1.05 var(--t);font-stretch:62%;text-decoration:none;align-self:flex-start;overflow-wrap:anywhere}
+#contact .lk,#contact .mail{background:linear-gradient(#fff,#fff) 0 100%/100% 3px no-repeat;transition:background-size .35s var(--e)}#contact .lk:hover,#contact .mail:hover{background-size:0 3px;background-position:100% 100%}
+#contact .row{display:flex;flex-wrap:wrap;gap:16px 36px;margin:34px 0 60px;font:500 1.2rem var(--t)}
+#contact footer{margin-top:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:500 1rem var(--t)}#anim{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:4px 0}
+
+.ln{display:block;overflow:hidden;overflow:clip;padding:.22em .06em .24em;margin:-.22em -.06em -.24em}.ln>span{display:block}.sp{display:flex;flex-direction:column}
+html.anim.pret .wait .ln>span{transform:translateY(150%)}html.anim.pret .up.wait{opacity:0}html.anim.pret .ph.wait{clip-path:inset(100% 0 0 0)}
+@media(max-width:899px){
+.sk h3,.sk .d,.art .lead,.art .txt,.rb .txt,.rb .side,.quote .big,.quote p,.sim .v,.sim .p,.idx h3,.idx p,.pro .lead,.tab{grid-column:1/13}
+.sk .d,.idx p,.quote p{margin-top:16px}.art .txt,.rb .side,.tab+.tab{margin-top:44px}.sim .v{margin-right:calc(var(--m)*-1)}.sim .p{margin-top:24px}}
+@media(max-width:620px){body{font-size:1.125rem}#hero .foot{flex-direction:column;align-items:stretch;padding-bottom:24px}#hero .row{flex-direction:column}header b{display:none}header .wrap{justify-content:space-between}nav{width:100%;justify-content:space-between}
+.plate{grid-template-columns:1fr}.plate svg{height:auto;aspect-ratio:640/480}.cut{aspect-ratio:1;--o:0cqw}.sk .d ul{columns:1}.tab li{grid-template-columns:1fr;gap:0}}
+@media print{.wait,.wait .ln>span{transform:none!important;opacity:1!important;clip-path:none!important}header{position:static}}
 </style>
 </head>
 <body>
-<div id="progress"></div>
-<header><div class="bar glass"><b>Oussama El Messaoudi</b><nav><a href="#competences">Compétences</a><a href="#horizon">Projets</a><a href="#profil">Profil</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><b><a href="#hero" style="text-decoration:none">Oussama El Messaoudi</a></b><nav aria-label="Principal"><a href="#competences">Compétences</a><a href="#horizon">Projets</a><a href="#profil">Profil</a><a href="#contact">Contact</a></nav></div><div id="prog"></div></header>
 <main>
 <section id="hero">
- <div id="hero3d" aria-hidden="true"></div>
- <div class="wrap">
-  <h1>Oussama El Messaoudi</h1>
-  <p class="lead">Électronique embarquée et automatisme industriel. BUT GEII à l'IUT de Troyes.</p>
-  <div class="row"><a class="btn main" href="#horizon">Voir les projets</a><a class="btn" href="CV_Oussama_ElMessaoudi.pdf">Mon CV</a></div>
- </div>
+ <h1>Oussama El&nbsp;Messaoudi</h1>
+ <canvas id="sig" aria-hidden="true"></canvas>
+ <div class="wrap ui" id="duty" aria-hidden="true"></div>
+ <div class="wrap foot"><p class="lead">Je conçois et programme des systèmes embarqués, avec l'aéronautique comme objectif.</p>
+ <div class="row"><a class="btn" href="#horizon">Voir mes projets</a><a class="btn alt" href="CV_Oussama_ElMessaoudi.pdf">Mon CV</a></div></div>
 </section>
 
 <section id="competences"><div class="wrap">
- <h2 data-reveal>Compétences</h2>
- <div class="skills" data-stagger>
-  <article class="skill glass"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 6V2M15 6V2M9 22v-4M15 22v-4M6 9H2M6 15H2M22 9h-4M22 15h-4"/></svg><h3>Électronique et mesure</h3><ul><li>PCB sous KiCad&nbsp;: schéma, routage, plans de masse</li><li>Soudure CMS au four à refusion et traversante</li><li>Circuits analogiques et numériques</li><li>Simulation LTspice et SimulIDE</li><li>Oscilloscope et multimètre</li></ul></article>
-  <article class="skill glass"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Programmation embarquée</h3><ul><li>C/C++ bare-metal sur ATmega328P et ESP32</li><li>I²C, SPI, capteurs et afficheurs</li><li>Machines à états et interruptions</li><li>PWM, ADC, correcteur proportionnel</li><li>C++ et Qt Creator</li></ul></article>
-  <article class="skill glass"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M11 9h6M11 13h6M11 17h6"/></svg><h3>Automatisme industriel</h3><ul><li>Folios, câblage d'armoire triphasée 400 V</li><li>Schneider Modicon M221 et M340</li><li>Ladder, GRAFCET, temporisations, IHM</li><li>EcoStruxure Control Expert, Unity Pro</li><li>Habilitation B1V, consignation, VAT</li></ul></article>
-  <article class="skill glass"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></svg><h3>Méthodes</h3><ul><li>Analyse fonctionnelle</li><li>Procédures d'essais et validation</li><li>Diagnostic de dysfonctionnements</li><li>Dossiers techniques</li><li>Projets en équipe</li></ul></article>
- </div>
+ <h2 class="sm" data-titre>Compétences</h2>
+ <ul class="sk">
+  <li class="dom grid up"><h3>Électronique</h3><div class="d"><p>Je conçois une carte, je la soude et je vérifie ses signaux.</p><ul><li>Schéma et routage sous KiCad</li><li>Soudure CMS et traversante</li><li>Circuits analogiques et numériques</li><li>Simulation LTspice et SimulIDE</li><li>Oscilloscope et multimètre</li></ul></div></li>
+  <li class="dom grid up"><h3>Programmation embarquée</h3><div class="d"><p>J'écris le programme qui lit les capteurs et commande les moteurs ou l'affichage.</p><ul><li>C/C++ sur ATmega328P et ESP32</li><li>Registres et interruptions</li><li>Bus I²C et SPI</li><li>PWM, ADC, machines à états</li><li>Applications PC en C++ avec Qt</li></ul></div></li>
+  <li class="dom grid up"><h3>Automatisme industriel</h3><div class="d"><p>Je câble une armoire à partir de ses plans et je programme son automate.</p><ul><li>Schneider M221 et M340</li><li>GRAFCET, Ladder et IHM</li><li>EcoStruxure Control Expert, Unity Pro</li><li>Câblage triphasé 400 V</li><li>Habilitation B1V, consignation</li></ul></div></li>
+  <li class="dom grid up"><h3>Essais et méthode</h3><div class="d"><p>Je teste par étapes et je remonte jusqu'à la cause d'une panne.</p><ul><li>Analyse fonctionnelle</li><li>Procédures d'essais</li><li>Diagnostic de pannes</li><li>Dossiers techniques</li></ul></div></li>
+ </ul>
 </div></section>
 
-<section id="horizon"><div class="wrap">
- <h2 data-reveal>Horizon artificiel embarqué</h2>
- <p class="intro" data-reveal>Instrument d'attitude pour aéronef&nbsp;: il mesure le roulis φ et le tangage θ avec une centrale inertielle MPU6050, les calcule sur un ESP32 et les affiche sur un écran TFT et sur une supervision Qt/C++.</p>
- <div class="hz" data-reveal>
-  <div class="txt">
-   <h3>Rôle à bord</h3>
-   <p>Sans référence visuelle extérieure, dans un nuage ou de nuit, le pilote ne peut pas se fier à son oreille interne pour connaître son inclinaison. L'instrument lui donne l'attitude de la cellule par rapport au plan horizontal local.</p>
-   <h3>Principe d'affichage</h3>
-   <p>Le boîtier est solidaire du tableau de bord&nbsp;: quand l'avion s'incline de φ, l'instrument s'incline de φ. Le firmware trace donc le ciel, le sol et l'échelle de tangage avec une rotation de −φ. Les deux rotations s'annulent et la ligne blanche reste parallèle à l'horizon réel. La maquette jaune, fixe, représente les ailes&nbsp;: l'angle entre elle et la ligne est le roulis.</p>
-   <p>Le tangage décale la ligne de 3 pixels par degré&nbsp;: nez haut, elle descend et la maquette passe dans le bleu.</p>
+<section id="horizon">
+ <div class="wrap"><h2 data-titre>Horizon artificiel pour avion</h2></div>
+ <div class="plate" id="plate" role="img" aria-label="Un avion vu de derrière s'incline. Son instrument de bord s'incline avec lui, mais la ligne d'horizon de l'instrument reste alignée sur l'horizon réel.">
+  <div><svg viewBox="-320 -236 640 472"><g class="ac" transform="rotate(14)" fill="#0b0b0b"><path d="M0 14L-290-22V-27L-20-8H20L290-27V-22Z"/><path d="M-4-28L-2-125H2L4-28Z"/><path d="M0-20L-105-36V-40L0-30L105-40V-36Z"/><circle r="31"/><circle cx="-104" cy="17" r="16"/><circle cx="104" cy="17" r="16"/></g></svg></div>
+  <div><svg viewBox="-320 -236 640 472"><defs><clipPath id="dq"><circle r="138"/></clipPath></defs><g class="ac" transform="rotate(14)"><path d="M-165-165H165V165H-165Z" fill="#0b0b0b"/><g fill="#5c5c5c"><circle cx="-142" cy="-142" r="8"/><circle cx="142" cy="-142" r="8"/><circle cx="-142" cy="142" r="8"/><circle cx="142" cy="142" r="8"/></g>
+   <g clip-path="url(#dq)"><g class="lev" transform="rotate(-14)"><path d="M-200-200H200V0H-200Z" fill="#fff"/><path d="M-200 0H200V200H-200Z" fill="#8a8a8a"/><path d="M-200 0H200" stroke="#0b0b0b" stroke-width="4"/><path d="M-22-32H22M-40-64H40M-22-96H22M-22 32H22M-40 64H40M-22 96H22" stroke="#0b0b0b" stroke-width="3"/></g></g>
+   <path d="M-104 0h62l42 26 42-26h62" fill="none" stroke="#e3170a" stroke-width="9"/></g></svg></div>
+ </div>
+ <div class="wrap"><figcaption>Avion incliné de <span class="num" id="phi">+14°</span> Image de l'instrument tournée de <span class="num" id="psi">−14°</span><br>La ligne de l'instrument reste dans l'axe de l'horizon réel. Le repère rouge représente les ailes.</figcaption>
+  <div class="grid art"><p class="lead up">Dans un nuage, un pilote peut pencher sans le sentir. Cet instrument lui montre où est l'horizon.</p>
+  <div class="txt up"><h3>De la mesure à l'image</h3><p>Un capteur inertiel mesure la direction de la pesanteur. Un microcontrôleur ESP32 en déduit l'inclinaison de l'avion et filtre les vibrations. Quand l'avion penche à droite, mon programme fait tourner l'image d'autant vers la gauche : la ligne reste parallèle à l'horizon réel. J'ai aussi développé une application Qt/C++ qui affiche l'instrument sur PC.</p>
+  <h3>Sa limite</h3><p>En virage, l'accéléromètre seul peut indiquer des ailes à plat alors que l'avion est incliné. J'ai préparé une variante avec gyroscope pour corriger ce défaut.</p>
+  <p style="margin-top:26px"><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">Voir la démonstration sur LinkedIn</a></p></div></div></div>
+</section>
+
+<section id="robot">
+ <div class="scene"><div class="cut"><img class="pic" src="img/robot.jpg" width="1400" height="1400" alt="Le robot assemblé, posé au sol" loading="lazy"><h2 id="rt">Robot suiveur de ligne</h2><img class="wh" src="img/robot_roue.png" width="280" height="150" alt="" loading="lazy"></div></div>
+ <div class="wrap"><div class="grid rb">
+  <div class="txt"><p class="lead up">Il suit une piste seul, même quand la ligne s'interrompt, et s'arrête à 15 cm d'un obstacle.</p><br>
+   <div class="up"><h3>Mon rôle</h3><p>Dans ce projet en trinôme, j'étais responsable de la carte moteur et du programme de navigation.</p>
+   <h3>La carte</h3><p>Je l'ai routée sous KiCad, puis j'ai soudé ses composants CMS à la main. Elle alimente les deux moteurs et règle leur sens, leur vitesse et leur freinage.</p>
+   <h3>Le programme</h3><p>Cinq capteurs infrarouges lisent la piste. Si le robot dévie, un correcteur proportionnel ralentit une roue et accélère l'autre. Une machine à états gère les virages à 90° et les coupures de ligne. Pour les moteurs et les capteurs, je programme directement les registres du microcontrôleur.</p></div></div>
+  <div class="side"><figure><div class="ph" data-fixe><img src="img/routage_kicad.png" width="512" height="389" alt="Routage de la carte moteur sous KiCad" loading="lazy"></div><figcaption>Le routage de la carte moteur</figcaption></figure>
+  <figure><img class="ink" src="img/schema_vnh.png" width="1430" height="671" alt="Schéma d'un pilote moteur" loading="lazy"><figcaption>Le schéma d'un des deux pilotes moteur</figcaption></figure></div>
+ </div>
+ <div class="grid quote"><p class="big" data-titre>Il se bloquait après le premier virage.</p><p class="up">Une variable gardait sa valeur d'une étape à la suivante. Je l'ai remise à zéro avant chaque transition, et le défaut a disparu.</p></div></div>
+</section>
+
+<section id="armoire">
+ <div class="wrap"><h2 data-titre>Armoire électrique et maquette à vérins</h2><p class="lead up" style="max-width:34em;margin-top:32px">En binôme, nous avons câblé une armoire industrielle, puis programmé l'automate qui fait ranger des pièces à une maquette.</p></div>
+ <div class="wrap pin" id="pin">
+  <div class="stage" aria-hidden="true"><div id="s0"><img src="img/armoire_fini.jpg" alt="" loading="lazy" style="object-position:50% 42%"></div><div id="s1" style="clip-path:inset(100% 0 0 0)"><img src="img/maquette.jpg" alt="" loading="lazy" style="object-position:56% 50%"></div></div>
+  <div>
+   <div class="blk"><figure><div class="ph" data-photo><div class="zoom"><img src="img/armoire_fini.jpg" alt="L'armoire câblée" loading="lazy"></div></div></figure><h3>Câbler</h3><p>Nous sommes partis des plans pour câbler l'armoire triphasée et raccorder son automate Schneider M340. La partie 400 V commande un moteur dans les deux sens. La partie 24 V relie les boutons, les voyants et l'automate.</p></div>
+   <div class="blk"><h3>Mettre sous tension</h3><p>Avant d'intervenir, nous consignions l'installation et vérifiions l'absence de tension. La mise en service s'est faite par paliers. Le boîtier rouge est un relais de sécurité à deux canaux.</p></div>
+   <div class="blk"><figure><div class="ph l" data-photo><div class="zoom"><img src="img/maquette.jpg" alt="La maquette à vérins" loading="lazy"></div></div></figure><h3>Faire tourner le cycle</h3><p>Le cycle est écrit en GRAFCET, puis transcrit en Ladder. Le signal du capteur variait en début de mouvement, et la machine pouvait passer trop tôt à l'étape suivante. Une temporisation exige maintenant 2 secondes de signal stable avant de continuer.</p></div>
   </div>
-  <figure><svg viewBox="0 0 360 424" role="img" aria-label="Avion vu de derrière, incliné à droite. L'horizon artificiel fixé au tableau de bord s'incline avec lui, sa ligne blanche reste parallèle à l'horizon réel."><defs><clipPath id="scr"><circle cx="180" cy="300" r="70"/></clipPath><linearGradient id="fus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecf3"/><stop offset="1" stop-color="#8791a3"/></linearGradient></defs>
-   <path d="M0 110H360M0 300H360" stroke="#8db4ff" stroke-opacity=".55" stroke-dasharray="5 6"/>
-   <g fill="#808a9b" font-size="11"><text x="0" y="102">Horizon réel</text><text x="0" y="292">Parallèle</text></g>
-   <g class="ac" transform="rotate(20 180 110)"><path d="M166 124l-20 30M194 124l20 30" stroke="#8791a3" stroke-width="3"/><rect x="140" y="148" width="8" height="18" rx="3" fill="#2a303b"/><rect x="212" y="148" width="8" height="18" rx="3" fill="#2a303b"/><path d="M34 106L166 112V122L34 110ZM326 106L194 112V122L326 110Z" fill="url(#fus)"/><ellipse cx="180" cy="110" rx="21" ry="25" fill="url(#fus)"/><path d="M162 100q18-20 36 0l-3 6h-30z" fill="#1b2433"/><path d="M128 97H232V102H128Z" fill="#c3cad6"/><path d="M177 98L179 50h2L183 98Z" fill="#e8ecf3"/></g>
-   <g class="ac" transform="rotate(20 180 300)"><rect x="92" y="212" width="176" height="176" rx="16" fill="#171c26" stroke="#343c4b"/><g fill="#4a5364"><circle cx="106" cy="226" r="4"/><circle cx="254" cy="226" r="4"/><circle cx="106" cy="374" r="4"/><circle cx="254" cy="374" r="4"/></g><circle cx="180" cy="300" r="80" fill="#0a0c10"/>
-    <g clip-path="url(#scr)"><g class="lev" transform="rotate(-20 180 300)"><path d="M60 180H300V300H60Z" fill="#0f73b9"/><path d="M60 300H300V420H60Z" fill="#73411e"/><path d="M60 300H300" stroke="#fff" stroke-width="2.5"/><path d="M169 284h22M169 316h22M160 268h40M160 332h40" stroke="#fff" stroke-width="1.5"/></g></g>
-    <g stroke="#fff" stroke-width="1.5"><path d="M180 222v9" transform="rotate(-60 180 300)"/><path d="M180 222v9" transform="rotate(-45 180 300)"/><path d="M180 222v9" transform="rotate(-30 180 300)"/><path d="M180 222v5" transform="rotate(-20 180 300)"/><path d="M180 222v5" transform="rotate(-10 180 300)"/><path d="M180 222v9" transform="rotate(0 180 300)"/><path d="M180 222v5" transform="rotate(10 180 300)"/><path d="M180 222v5" transform="rotate(20 180 300)"/><path d="M180 222v9" transform="rotate(30 180 300)"/><path d="M180 222v9" transform="rotate(45 180 300)"/><path d="M180 222v9" transform="rotate(60 180 300)"/></g><g class="lev" transform="rotate(-20 180 300)"><path d="M180 232l-5 10h10z" fill="#ffdc00"/></g><path d="M138 300h28l14 9 14-9h28" fill="none" stroke="#ffdc00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-   <figcaption>Avion&nbsp;: roulis φ = <span class="mono" id="phi">+20°</span><br>Tracé dans le repère avion&nbsp;: <span class="mono" id="psi">−20°</span></figcaption></figure>
  </div>
- <div class="tech" data-stagger>
-  <div><h3>Acquisition</h3><p>Lecture directe des registres du MPU6050 (adresse 0x68) en I²C à 400 kHz&nbsp;: 6 octets en rafale depuis 0x3B, soit trois axes sur 16 bits signés. Calibre ±2 g, sensibilité 16 384 LSB/g.</p></div>
-  <div><h3>Calcul d'attitude</h3><p>Au repos, l'accéléromètre mesure la réaction à la pesanteur. Sa projection sur les trois axes donne les angles&nbsp;:</p><pre class="eq">φ = atan2(ay, az)
-θ = atan2(−ax, √(ay² + az²))</pre></div>
-  <div><h3>Filtrage</h3><p>Passe-bas numérique du premier ordre contre le bruit et les vibrations. Pour la liaison Qt, à 50 Hz, la constante de temps est d'environ 56 ms&nbsp;:</p><pre class="eq">φ[n] = 0,7·φ[n−1] + 0,3·φ mesuré</pre></div>
-  <div><h3>Rendu sur le TFT</h3><p>Sur chaque ligne de l'écran, le programme calcule le point de bascule entre ciel et sol, puis trace deux segments en SPI au lieu de tester les 72 000 pixels. Au-delà de ±30°, l'échelle du fond est compressée pour garder l'horizon visible jusqu'à ±90°.</p></div>
-  <div><h3>Supervision Qt</h3><p>Trames ASCII <span class="mono">R:12.50,P:-3.20</span> à 115 200 bauds. QSerialPort remplit un tampon découpé sur le saut de ligne, chaque trame est validée, puis un signal met à jour le widget dessiné avec QPainter.</p></div>
-  <div><h3>Limite et évolution</h3><p>En virage coordonné, l'accéléromètre suit la verticale apparente et non la pesanteur&nbsp;: le roulis affiché tend vers zéro. Il faut y ajouter le gyroscope. J'ai préparé une variante avec filtre complémentaire&nbsp;:</p><pre class="eq">φ = 0,98·(φ + ωx·dt) + 0,02·φ acc</pre></div>
- </div>
- <details class="glass" data-reveal><summary>Extrait du code&nbsp;: calcul de l'attitude et tracé ciel/sol</summary><pre>// Attitude&nbsp;: accéléromètre ±2 g, puis passe-bas
-float ax = rawX / 16384.0f, ay = rawY / 16384.0f, az = rawZ / 16384.0f;
-float newRoll  = atan2(ay, az) * 57.2957795f;
-float newPitch = atan2(-ax, sqrt(ay * ay + az * az)) * 57.2957795f;
-rollDeg  = rollDeg  * 0.7f + newRoll  * 0.3f;
-pitchDeg = pitchDeg * 0.7f + newPitch * 0.3f;
+ <div class="sim" style="margin-top:0"><div class="wrap grid"><div class="v" id="mc3d" aria-label="Simulation 3D de la maquette"></div>
+  <div class="p"><h3>La maquette en marche</h3><button class="btn" id="sim" type="button">Lancer le cycle</button><div class="bar"><i id="simb"></i></div>
+  <ol id="steps"><li>Un vérin pousse la pièce sur le plateau</li><li>Le plateau tourne, le capteur confirme</li><li>Un vérin éjecte la pièce dans le casier</li><li>Le casier se décale d'une colonne</li><li>La deuxième pièce suit le même trajet</li><li>Le casier revient au départ</li></ol></div></div></div>
+</section>
 
-// Tracé&nbsp;: une seule intersection calculée par ligne d'écran
-float base = ly * cr + pitchOffset;      // cr = cos(roulis), sr = sin(roulis)
-int xc = (int)(CX - base / sr);          // bascule ciel / sol
-if (xc &gt; 0)             tft.drawFastHLine(0, y, xc, leftCol);
-if (xc &lt; DISPLAY_WIDTH) tft.drawFastHLine(xc, y, DISPLAY_WIDTH - xc, rightCol);</pre></details>
- <h3 data-reveal style="margin-top:56px">Le câblage</h3>
- <div class="row" id="buses" data-reveal style="margin:14px 0"><button class="btn" data-b="all" aria-pressed="true">Tout</button><button class="btn" data-b="pwr" aria-pressed="false">Alimentation</button><button class="btn" data-b="i2c" aria-pressed="false">I²C vers le capteur</button><button class="btn" data-b="spi" aria-pressed="false">SPI vers l'écran</button></div>
- <div class="glass wiring draw" id="wiring" data-reveal></div>
- <p data-reveal style="margin-top:20px">La vidéo de démonstration est sur <a href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">mon LinkedIn</a>.</p>
-</div></section>
+<section id="autres">
+ <div class="wrap"><h2 class="sm" data-titre>Autres projets</h2></div>
+ <ul class="idx">
+  <li><span class="fill"></span><div class="wrap grid"><h3>Véhicule autonome</h3><p>Un projet d'équipe : un véhicule équipé de LiDAR, suivi à distance depuis un PC. La supervision Qt/C++ reçoit ses données par réseau TCP et se reconnecte seule en cas de coupure.</p></div></li>
+  <li><span class="fill"></span><div class="wrap grid"><h3>Régulation de température</h3><p>En trinôme, un régulateur autour de 38 °C, sans microcontrôleur. Sept cartes câblées déclenchent la chauffe sous 35 °C et la coupent au-dessus de 41 °C. <a class="lk" href="rapport_regulation.pdf">Lire le rapport</a></p></div></li>
+  <li><span class="fill"></span><div class="wrap grid"><h3>Ligne de tri automatisée</h3><p>Une ligne qui trie des pièces à l'aide d'un capteur de couleur. Le programme du M221 gère les capteurs, l'interface opérateur et l'arrêt d'urgence.</p></div></li>
+  <li><span class="fill"></span><div class="wrap grid"><h3>Multimètre numérique</h3><p>Il mesure tension, courant et résistance. J'ai dimensionné et routé les étages de mesure ; un Arduino Nano gère le calibrage automatique et l'affichage.</p></div></li>
+  <li><span class="fill"></span><div class="wrap grid"><h3>Shield Arduino Nano</h3><p>Une carte d'extension avec LED, boutons, potentiomètre et capteur de température. Assemblée au four à refusion et au fer, puis contrôlée composant par composant.</p></div></li>
+ </ul>
+</section>
 
-<section id="robot"><div class="wrap">
- <h2 data-reveal>Robot suiveur de ligne</h2>
- <p class="intro" data-reveal>Robot mobile autonome sur ATmega328P&nbsp;: suivi de piste, franchissement de ruptures de ligne, virages à 90° et arrêt devant un obstacle. Projet en trinôme, j'étais responsable de la carte moteur et du firmware de navigation.</p>
- <div class="tech" data-stagger>
-  <div><h3>Carte de puissance</h3><p>Deux ponts en H intégrés VNH7070BASTR, un par moteur, alimentés en 12 V. INA et INB fixent le sens ou le freinage, PWM règle la tension moyenne du moteur. PCB double face sous KiCad&nbsp;: pistes de puissance élargies, plans de masse, CMS soudés à la main.</p></div>
-  <div><h3>Firmware bare-metal</h3><p>C/C++ par accès direct aux registres, sans couche Arduino pour le PWM et l'ADC. Timer1 en Fast PWM génère les commandes moteur, l'ADC est multiplexé sur 5 capteurs infrarouges.</p></div>
-  <div><h3>Asservissement</h3><p>L'écart entre capteurs gauche et droit sert d'erreur. Le correcteur proportionnel agit en différentiel&nbsp;: il ralentit une roue et accélère l'autre.</p><pre class="eq">e = G − D
-v gauche = v base − 0,04·e
-v droite = v base + 0,04·e</pre></div>
-  <div><h3>Navigation</h3><p>Machine à états&nbsp;: suivi de ligne, virages, ruptures, arrêt. Chaque transition dépend d'un seuil capteur et d'une variable de phase qui mémorise l'avancement de la manœuvre.</p></div>
-  <div><h3>Détection d'obstacle</h3><p>Télémètre à temps de vol VL53L1X en I²C, budget de mesure de 20 ms. Une distance valide de 150 mm ou moins force l'état d'arrêt.</p></div>
-  <div><h3>Défaut résolu</h3><p>Le robot se bloquait après le premier virage. Cause&nbsp;: la variable de phase gardait sa valeur d'un état à l'autre. Correction&nbsp;: remise à zéro avant chaque transition.</p></div>
- </div>
- <dl data-reveal><div><dt>Pilotes moteur</dt><dd>2 × VNH7070BASTR</dd></div><div><dt>Distance</dt><dd>VL53L1X, arrêt à 15 cm</dd></div><div><dt>PWM</dt><dd>Timer1 Fast PWM</dd></div><div><dt>Correcteur</dt><dd>Proportionnel, kp = 0,04</dd></div></dl>
- <div class="gallery" data-stagger><figure><img src="img/robot.jpg" alt="Robot assemblé" loading="lazy"><figcaption>Le robot assemblé</figcaption></figure><figure><a href="img/schema_vnh.png"><img class="fit" src="img/schema_vnh.png" alt="Schéma KiCad" loading="lazy"></a><figcaption>Schéma du VNH7070BASTR</figcaption></figure><figure><a href="img/routage_kicad.png"><img class="fit" src="img/routage_kicad.png" alt="Routage de la carte" loading="lazy"></a><figcaption>Routage de la carte moteur</figcaption></figure><figure><a href="img/arduino_connector.png"><img class="fit" src="img/arduino_connector.png" alt="Connecteur Arduino" loading="lazy"></a><figcaption>Interface PWM, INA et INB</figcaption></figure></div>
- <details class="glass" data-reveal><summary>Extrait du code&nbsp;: correcteur et machine à états</summary><pre>// Correcteur proportionnel&nbsp;: suivi de ligne
-int mesure = G - D;                   // erreur G-D
-int erreur = (int)(kp * mesure);      // kp = 0.04
-vmg = vitesseBase - erreur;
-vmd = vitesseBase + erreur;
-setvitesse(vmg, vmd);
-
-// LiDAR VL53L1X&nbsp;: arrêt obstacle à 15 cm
-sensor.setMeasurementTimingBudget(20000); // 20 ms
-if (distance &gt; 0 &amp;&amp; distance &lt;= 150)
-  etapeSuivante = ARRET_MUR;
-
-// Correction du bug&nbsp;: réinitialisation avant transition
-case VIRAGE_G1:
-  if (phaseC == 1 &amp;&amp; C &gt; seuil) {
-    freins();
-    phaseC = 0;
-    etapeSuivante = SUIVI_LIGNE2;
-  }
-  break;</pre></details>
-</div></section>
-
-<section id="armoire"><div class="wrap">
- <h2 data-reveal>Armoire industrielle et maquette à vérins</h2>
- <p class="intro" data-reveal>En binôme, toute la chaîne&nbsp;: lecture de folios, câblage d'une armoire triphasée 400 V, raccordement de l'automate Schneider M340, mise en service par étapes, programmation et essais sur la maquette.</p>
- <div class="tech" data-stagger>
-  <div><h3>Puissance</h3><p>Triphasé 400 V protégé par disjoncteurs. Les contacteurs KM1 (avant) et KM2 (arrière) commandent les deux sens de marche du moteur, par permutation de deux phases.</p></div>
-  <div><h3>Commande</h3><p>Circuit 24 V continu&nbsp;: boutons, voyants, bobines et entrées/sorties de l'automate. Conducteurs repérés selon les folios et cheminés en goulottes.</p></div>
-  <div><h3>Sécurité</h3><p>Relais de sécurité Allen-Bradley à deux canaux. Avant intervention&nbsp;: consignation, contrôle du VAT sur source connue, mesure, nouveau contrôle. Écran facial, gants isolants et mise sous tension par paliers.</p></div>
-  <div><h3>Programme</h3><p>Cycle séquentiel écrit en GRAFCET, transcrit en Ladder sous EcoStruxure Control Expert et exécuté par le M340, qui pilote les vérins par électrodistributeurs.</p></div>
-  <div><h3>Temporisation</h3><p>Le signal du capteur de rotation varie en début de mouvement et pouvait faire franchir la transition trop tôt. Un bloc TON de 2 s n'autorise le passage que si le signal reste stable.</p></div>
- </div>
- <div class="gallery" data-stagger><figure><img src="img/armoire_fini.jpg" alt="Armoire câblée" loading="lazy"><figcaption>L'armoire réellement câblée</figcaption></figure><figure><img src="img/maquette.jpg" alt="Maquette à vérins" loading="lazy"><figcaption>La maquette pilotée par le M340</figcaption></figure></div>
- <dl data-reveal><div><dt>Automate</dt><dd>Schneider M340</dd></div><div><dt>Logiciel</dt><dd>EcoStruxure Control Expert</dd></div><div><dt>Sécurité</dt><dd>Allen-Bradley 2 canaux</dd></div><div><dt>Habilitation</dt><dd>B1V</dd></div></dl>
- <h3 data-reveal style="margin-top:56px">Le cycle de la maquette</h3>
- <div class="lab" style="margin-top:14px">
-  <div class="view" id="mc3d"></div>
-  <div class="panel glass"><button class="btn main" id="sim">Lancer la simulation</button><ol class="steps" id="steps"><li>Le vérin d'alimentation pousse la pièce du bas du magasin sur le plateau</li><li>Le plateau tourne la pièce sous le capteur (transition validée par TON 2 s)</li><li>Le vérin d'éjection pousse la pièce dans le casier</li><li>Le vérin du casier le décale d'une colonne</li><li>Deuxième pièce&nbsp;: alimentation, rotation, éjection</li><li>Le casier revient en position de départ</li></ol></div>
- </div>
-</div></section>
-
-<section><div class="wrap">
- <h2 data-reveal>Autres projets</h2>
- <div class="three" data-stagger>
-  <div class="panel glass"><h3>Régulation de température</h3><p>Régulation tout ou rien à hystérésis, entièrement câblée, en 7 cartes. Le signal du capteur passe par un amplificateur inverseur, puis deux comparateurs (35 et 41 °C) autour d'une consigne de 38 °C. Un transistor commute la chauffe en 12 V. Chaque carte est validée à l'oscilloscope. <a href="rapport_regulation.pdf">Rapport PDF</a></p></div>
-  <div class="panel glass"><h3>Multimètre numérique</h3><p>Étages de conditionnement pour les modes voltmètre, ampèremètre et ohmmètre, dimensionnés puis routés sous KiCad. L'Arduino Nano convertit la mesure, gère le choix du mode et le calibrage automatique, et multiplexe l'afficheur 4 chiffres.</p></div>
-  <div class="panel glass"><h3>Shield Arduino Nano</h3><p>Crème à braser, placement des CMS et passage au four à refusion, puis soudure des traversants au fer. LED, boutons, potentiomètre et CTN sont contrôlés un par un avec un programme de test dédié.</p></div>
-  <div class="panel glass"><h3>Véhicule autonome</h3><p>En équipe, capteurs RPLiDAR et TFmini. Supervision Qt/C++ sur 5 liaisons TCP&nbsp;: mouvement, LiDAR (360 distances par tour), batterie, comportement et commande. Messages sérialisés par QDataStream, lus par transactions, avec reconnexion automatique toutes les 100 ms.</p></div>
-  <div class="panel glass"><h3>Ligne de tri automatisée</h3><p>Automate Modicon M221 programmé en GRAFCET et Ladder&nbsp;: gestion des capteurs, étalonnage du capteur chromatique, interface homme-machine et arrêt d'urgence.</p></div>
- </div>
-</div></section>
-
-<section id="profil"><div class="wrap">
- <h2 data-reveal>Profil</h2>
- <p class="intro" data-reveal>Étudiant en 2e année de BUT GEII à l'IUT de Troyes, parcours électronique et systèmes embarqués. Titulaire du Brevet d'initiation à l'aéronautique, je m'oriente vers l'embarqué aéronautique.</p>
- <div class="cols" data-stagger>
-  <ul class="time"><li><small>Depuis 2026</small><strong>Opérateur de surveillance, Troyes Parc Auto</strong><br>Supervision à distance, maintenance de premier niveau des automates d'accès.</li><li><small>2025</small><strong>Opérateur logistique, GSF Ariane</strong><br>Tri et acheminement de colis.</li></ul>
-  <ul class="time"><li><small>Depuis 2025</small><strong>BUT GEII, IUT de Troyes</strong></li><li><small>2024</small><strong>Brevet d'initiation à l'aéronautique</strong></li><li><small>2024</small><strong>Bac général, mathématiques et physique-chimie</strong><br>Lycée Camille Claudel, Troyes</li></ul>
- </div>
- <dl data-reveal><div><dt>Localisation</dt><dd>Troyes, mobile en France</dd></div><div><dt>Permis</dt><dd>B, véhicule personnel</dd></div><div><dt>Anglais</dt><dd>Professionnel</dd></div><div><dt>Espagnol</dt><dd>Intermédiaire</dd></div></dl>
-</div></section>
-
-<section id="contact"><div class="wrap">
- <h2 data-reveal>Contact</h2>
- <div class="row" data-stagger><a class="btn main" href="mailto:oussama.elmessaoudi@proton.me">oussama.elmessaoudi@proton.me</a><a class="btn" href="tel:+33749403078">07 49 40 30 78</a><a class="btn" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">LinkedIn</a><a class="btn" href="CV_Oussama_ElMessaoudi.pdf">CV</a></div>
- <p data-reveal style="margin-top:22px"><a href="mailto:oussama.el-messaoudi@etudiant.univ-reims.fr">oussama.el-messaoudi@etudiant.univ-reims.fr</a></p>
+<section id="profil"><div class="wrap grid pro">
+ <h2 class="sm" data-titre style="grid-column:1/13">Profil</h2>
+ <p class="lead up">Je suis en 2e année de BUT GEII à l'IUT de Troyes, parcours électronique et systèmes embarqués. J'ai obtenu le Brevet d'initiation à l'aéronautique, et c'est dans ce secteur que je veux travailler.</p>
+ <div class="tab up"><h3>Formation</h3><ul><li><small>Depuis 2025</small><div>BUT GEII, IUT de Troyes</div></li><li><small>2024</small><div>Brevet d'initiation à l'aéronautique</div></li><li><small>2024</small><div>Bac général, mathématiques et physique-chimie, lycée Camille Claudel, Troyes</div></li></ul></div>
+ <div class="tab up"><h3>Expérience</h3><ul><li><small>Depuis 2026</small><div>Opérateur de surveillance, Troyes Parc Auto. Supervision à distance et maintenance de premier niveau des automates d'accès.</div></li><li><small>2025</small><div>Opérateur logistique, GSF Ariane. Tri et acheminement de colis.</div></li></ul></div>
+ <p class="prat">Troyes, mobile en France. Permis B, véhicule personnel. Anglais professionnel, espagnol intermédiaire.</p>
 </div></section>
 </main>
-<footer>Oussama El Messaoudi, BUT GEII, IUT de Troyes</footer>
+<section id="contact"><div class="wrap">
+ <h2 data-titre>Contact</h2>
+ <p class="lead">Une question sur un projet, ou un sujet à me proposer ? Écrivez-moi ou appelez-moi.</p>
+ <a class="mail" href="mailto:oussama.elmessaoudi@proton.me">oussama.elmessaoudi@proton.me</a>
+ <div class="row"><a class="lk" href="tel:+33749403078">07 49 40 30 78</a><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" rel="noopener">LinkedIn</a><a class="lk" href="CV_Oussama_ElMessaoudi.pdf">CV</a><a class="lk" href="mailto:oussama.el-messaoudi@etudiant.univ-reims.fr">E-mail universitaire</a></div>
+ <footer><span>BUT GEII, IUT de Troyes</span><button id="anim" type="button">Couper les animations</button></footer>
+</div></section>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/","motion":"https://cdn.jsdelivr.net/npm/motion@15.0.1/+esm"}}</script>
 <script>
-/* câblage ESP32, MPU6050, ST7789 */
+/* bannière : le nom est haché en PWM, la courbe est le filtrage RC de ces impulsions */
 (function(){
- const $$=s=>[...document.querySelectorAll(s)],box=document.getElementById('wiring');
- const right=['D23','D22','TX0','RX0','D21','D19','D18','D5','TX2','RX2','D4','D2','D15','GND','3V3'];
- const left=['EN','VP','VN','D34','D35','D32','D33','D25','D26','D27','D14','D12','D13','GND','VIN'];
- const ey=n=>150+right.indexOf(n)*26;
- const txt=(x,y,t,a='start',c='#fff',s=11)=>`<text x="${x}" y="${y}" fill="${c}" font-size="${s}" font-family="Geist Mono,monospace" text-anchor="${a}">${t}</text>`;
- const pad=(x,y)=>`<circle cx="${x}" cy="${y}" r="6" fill="#cfd3da"/><circle cx="${x}" cy="${y}" r="2.5" fill="#222"/>`;
- let s='<svg viewBox="0 0 1000 620" role="img" aria-label="Câblage entre ESP32, MPU6050 et écran ST7789"><defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>';
- /* ESP32 DevKit */
- s+='<rect x="62" y="48" width="240" height="500" rx="12" fill="#000" opacity=".4"/><rect x="54" y="38" width="240" height="500" rx="12" fill="#15181e" stroke="#343a46"/>';
- [[66,50],[282,50],[66,526],[282,526]].forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#07090d" stroke="#cfd3da" stroke-width="2"/>`);
- s+='<rect x="108" y="46" width="132" height="190" rx="4" fill="#20242b"/><path d="M118 82V56h14v22h14V56h14v22h14V56h14v22h14V56h14v26h12" fill="none" stroke="#c9ad6a" stroke-width="4"/>';
- s+='<rect x="112" y="90" width="124" height="140" rx="5" fill="#c4c9d1" stroke="#8d949e"/>'+txt(174,150,'ESP-WROOM-32','middle','#333',13)+txt(174,176,'ESP32','middle','#555',20);
- s+='<rect x="150" y="318" width="50" height="50" fill="#0a0c10" stroke="#555"/>'+txt(175,347,'USB-UART','middle','#999',8);
- s+='<rect x="140" y="498" width="68" height="48" rx="5" fill="#b8bec7"/><rect x="152" y="528" width="44" height="14" fill="#5d646e"/>';
- [106,214].forEach((x,i)=>s+=`<rect x="${x}" y="470" width="30" height="30" rx="4" fill="#9aa1ab"/><circle cx="${x+15}" cy="485" r="8" fill="#14161a"/>`+txt(x+15,462,i?'BOOT':'EN','middle'));
- right.forEach((n,i)=>{s+=pad(282,ey(n))+txt(270,ey(n)+4,n,'end');s+=pad(66,ey(n))+txt(78,ey(n)+4,left[i])});
- s+='<rect x="54" y="38" width="240" height="500" rx="12" fill="url(#sh)"/>';
- /* MPU6050 GY-521 */
- const mpu=['VCC','GND','SCL','SDA','XDA','XCL','AD0','INT'],my=n=>56+mpu.indexOf(n)*28;
- s+='<rect x="678" y="38" width="200" height="248" rx="8" fill="#000" opacity=".4"/><rect x="670" y="28" width="200" height="248" rx="8" fill="#1a4fa8" stroke="#4a7fd6"/>';
- s+='<rect x="758" y="116" width="58" height="58" rx="3" fill="#15171c"/><circle cx="767" cy="125" r="3" fill="#ddd"/>'+txt(787,150,'MPU6050','middle','#bbb',9)+txt(790,208,'GY-521','middle','#fff',15)+txt(790,232,'X ↑  Y →','middle','#c6d6f5');
- [[742,90],[842,90],[742,196],[842,196],[782,78]].forEach(p=>s+=`<rect x="${p[0]}" y="${p[1]}" width="16" height="8" fill="#b9a27a"/>`);
- [[850,48],[850,256]].forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="#07090d" stroke="#cfd3da" stroke-width="3"/>`);
- mpu.forEach(n=>s+=pad(686,my(n))+txt(698,my(n)+4,n));
- s+='<rect x="670" y="28" width="200" height="248" rx="8" fill="url(#sh)"/>';
- /* écran ST7789 */
- const tft=['GND','VCC','SCL','SDA','RES','DC','CS','BLK'],ty=n=>350+tft.indexOf(n)*30;
- s+='<rect x="678" y="330" width="288" height="270" rx="8" fill="#000" opacity=".4"/><rect x="670" y="320" width="288" height="270" rx="8" fill="#7d1f2b" stroke="#b44a57"/>';
- s+='<rect x="728" y="338" width="216" height="234" rx="6" fill="#0b0b0d"/><svg x="741" y="355" width="190" height="190" viewBox="0 0 190 190"><g transform="rotate(-12 95 95)"><rect x="-60" y="-80" width="310" height="175" fill="#0f73b9"/><rect x="-60" y="95" width="310" height="175" fill="#73411e"/><path d="M-60 95H250M70 65h50M70 125h50M80 35h30M80 155h30" stroke="#fff" stroke-width="2"/></g><path d="M40 95h35l20 14 20-14h35" fill="none" stroke="#ffdc00" stroke-width="5"/></svg>';
- s+=txt(836,564,'ST7789','middle','#aaa',9);
- tft.forEach(n=>s+=pad(686,ty(n))+txt(698,ty(n)+4,n));
- s+='<rect x="670" y="320" width="288" height="270" rx="8" fill="url(#sh)"/>';
- /* fils : bus, couleur, broche ESP32, arrivée en y, couloir en x */
- const W=[['pwr','#e5484d','3V3',my('VCC'),470,'VCC du MPU6050'],['pwr','#8a93a3','GND',my('GND'),488,'GND du MPU6050'],
- ['i2c','#e9c46a','D22',my('SCL'),452,'SCL du MPU6050'],['i2c','#7fc8a9','D21',my('SDA'),506,'SDA du MPU6050'],
- ['pwr','#8a93a3','GND',ty('GND'),560,'GND de l\'écran'],['pwr','#e5484d','3V3',ty('VCC'),542,'VCC de l\'écran'],
- ['spi','#8db4ff','D18',ty('SCL'),434,'SCK de l\'écran'],['spi','#b9a3f5','D23',ty('SDA'),416,'MOSI de l\'écran'],
- ['spi','#f0a06b','D4',ty('RES'),398,'RES de l\'écran'],['spi','#e889b0','D2',ty('DC'),380,'DC de l\'écran'],
- ['spi','#eef1f6','D15',ty('CS'),362,'CS de l\'écran'],['pwr','#e5484d','3V3',ty('BLK'),524,'rétroéclairage']];
- W.forEach((w,i)=>{const [bus,col,pin,y2,x,to]=w,y=ey(pin),k=Math.sign(y2-y)*10,d=`M282 ${y}H${x-10}Q${x} ${y} ${x} ${y+k}V${y2-k}Q${x} ${y2} ${x+10} ${y2}H686`;
-  s+=`<g data-bus="${bus}"><title>${pin} vers ${to}</title><path class="wire" pathLength="1" d="${d}" stroke="${col}" style="--d:${i*.12}s"/></g>`});
- box.innerHTML=s+'</svg>';
- new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){box.classList.add('in');o.disconnect()}},{threshold:.2}).observe(box);
- $$('#buses button').forEach(b=>b.onclick=()=>{$$('#buses button').forEach(o=>o.setAttribute('aria-pressed',o===b));const v=b.dataset.b;box.classList.toggle('pick',v!=='all');box.querySelectorAll('g[data-bus]').forEach(g=>g.classList.toggle('on',g.dataset.bus===v))});
- /* roulis de l'avion et correction de l'instrument */
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const fig=document.querySelector('.hz figure'),ac=[...fig.querySelectorAll('.ac')],lev=[...fig.querySelectorAll('.lev')],phi=document.getElementById('phi'),psi=document.getElementById('psi');let on=false;
-  const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+'°';
-  const tick=t=>{if(!on)return;const a=25*Math.sin(t/1600),r=Math.round(a);ac[0].setAttribute('transform',`rotate(${a} 180 110)`);ac[1].setAttribute('transform',`rotate(${a} 180 300)`);lev.forEach(l=>l.setAttribute('transform',`rotate(${-a} 180 300)`));phi.textContent=sg(r);psi.textContent=sg(-r);requestAnimationFrame(tick)};
-  new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(tick)}else if(!v)on=false}).observe(fig);
- }
- /* reflet du verre qui suit le pointeur */
- addEventListener('pointermove',e=>{const g=e.target.closest&&e.target.closest('.glass');if(!g)return;const r=g.getBoundingClientRect();g.style.setProperty('--mx',e.clientX-r.left+'px');g.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});
+ const R=document.documentElement,hero=document.getElementById('hero'),cv=document.getElementById('sig'),c=cv.getContext('2d'),out=document.getElementById('duty');
+ const lim=(v,a,b)=>Math.max(a,Math.min(b,v)),ease=t=>1-Math.pow(1-lim(t,0,1),4),touch=!matchMedia('(hover:hover)').matches;
+ let W,H,m,small,cap,dpr,red,blk,t0=0,vis=true,raf=0,ph=0,last=0;
+ let N,D=.62,ox=0,oy=0,tN,tD=.62,tx=0,ty=0;
+ const rest=()=>{tN=small?16:40;tD=.62;tx=ty=0};
+ function layer(col){const l=document.createElement('canvas');l.width=cv.width;l.height=cv.height;const x=l.getContext('2d');x.scale(dpr,dpr);x.fillStyle=col;
+  x.font='900 200px Archivo, "Arial Narrow", Arial, sans-serif';if('fontStretch' in x)x.fontStretch='extra-condensed';
+  return{l,draw(p){x.clearRect(0,0,W,H);let y=cap.top;['OUSSAMA','EL MESSAOUDI'].forEach((t,i)=>{const b=x.measureText(t),h=cap.h[i],w=b.actualBoundingBoxLeft+b.actualBoundingBoxRight,a=x.measureText('H').actualBoundingBoxAscent,k=1-ease((p-i*80)/700);
+   x.save();x.beginPath();x.rect(0,y-h*.03,W,h*1.06);x.clip();x.translate(m,y+h+k*h*1.15);x.scale((W-2*m)/w,h/a);x.fillText(t,b.actualBoundingBoxLeft,0);x.restore();y+=h+cap.gap})}}}
+ function size(){W=hero.clientWidth;small=W<700;dpr=Math.min(devicePixelRatio||1,2);m=parseFloat(getComputedStyle(hero.querySelector('.foot')).paddingLeft);
+  const vh=innerHeight,h1=small?Math.min(W*.36,vh*.17):Math.max(110,Math.min(W*.2,vh*.285,(vh-425)/1.69));cap={top:small?18:20,gap:small?12:18,h:[h1,h1*.69]};cap.bot=cap.top+h1*1.69+cap.gap;cap.wave=small?58:Math.min(90,vh*.1);
+  H=Math.round(cap.bot+(small?22:26)+cap.wave+10);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';red=layer('#e3170a');blk=layer('#0b0b0b');red.draw(1e4);blk.draw(1e4);rest();if(N===undefined)N=tN}
+ const duty=x=>lim(D+.33*Math.sin(2*Math.PI*1.5*x/W-ph),.06,.97);
+ function paint(el){const off=small?[3,5]:[8,12],chop=ease((el-400)/900)*W*1.02;
+  if(el<900){red.draw(el);blk.draw(el)}
+  c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+  if(chop>0){c.save();c.beginPath();c.rect(0,0,chop,H);c.clip();c.drawImage(red.l,off[0]+ox,off[1]+oy,W,H);c.restore()}
+  const T=W/N,tau=small?12:38;c.save();c.beginPath();
+  for(let i=0;i<N;i++){const x=i*T,w=duty(x+T/2)*T;if(x<chop)c.rect(x+(T-w)/2,0,w,cap.bot+4)}
+  if(chop<W)c.rect(chop,0,W-chop,cap.bot+4);c.clip();c.drawImage(blk.l,0,0,W,H);c.restore();
+  const y1=H-8,y0=y1-cap.wave;let v=duty(0);c.beginPath();
+  for(let x=-T*4;x<=Math.min(W,chop);x++){const q=((x%T)+T)%T,w=duty(Math.floor(x/T)*T+T/2)*T,u=q>(T-w)/2&&q<(T+w)/2?1:0;v+=(u-v)/tau;if(x>=0)c.lineTo(x,y1-v*(y1-y0))}
+  c.strokeStyle='#e3170a';c.lineWidth=small?2.5:3.5;c.lineJoin='round';c.stroke()}
+ let txt='';const say=()=>{const s='Signal PWM, rapport cyclique '+Math.round(D*100)+' %. '+(touch?'Glissez le doigt sur le nom.':'Bougez la souris.');if(s!==txt)out.textContent=txt=s};
+ function loop(t){raf=0;if(!t0)t0=t;const dt=Math.min((t-last)/1000,.05);last=t;const on=R.classList.contains('anim');
+  const k=1-Math.pow(.92,dt*60);N+=(tN-N)*k;D+=(tD-D)*k;ox+=(tx-ox)*k;oy+=(ty-oy)*k;if(on)ph+=dt*.6;
+  paint(on?t-t0:1e4);say();if(on&&vis)raf=requestAnimationFrame(loop)}
+ const go=()=>{if(!raf){last=performance.now();raf=requestAnimationFrame(loop)}};
+ hero.addEventListener('pointermove',e=>{if(!R.classList.contains('anim'))return;const r=cv.getBoundingClientRect(),x=lim((e.clientX-r.left)/W,0,1),y=lim((e.clientY-r.top)/H,0,1);
+  if(e.pointerType==='touch'){tD=.35+.5*x;return}tN=12+52*x;tD=.85-.5*y;tx=(x-.5)*12;ty=(y-.5)*12},{passive:true});
+ hero.addEventListener('pointerleave',rest);
+ Promise.race([document.fonts?document.fonts.load('900 200px Archivo','OUSSAMA'):0,new Promise(r=>setTimeout(r,1200))]).catch(()=>{}).then(()=>{
+  hero.classList.add('cv');size();new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting;if(vis)go()}).observe(hero);go();
+  document.fonts&&document.fonts.ready.then(()=>{size();go()});
+  let w=innerWidth,h=innerHeight;addEventListener('resize',()=>{if(innerWidth===w&&(small||innerHeight===h))return;w=innerWidth;h=innerHeight;size();go()})});
+ addEventListener('anim',()=>{rest();go()});
+
+ /* horizon : l'avion et l'instrument s'inclinent, la ligne reste horizontale */
+ const pl=document.getElementById('plate'),ac=pl.querySelectorAll('.ac'),lev=pl.querySelector('.lev'),phi=document.getElementById('phi'),psi=document.getElementById('psi');
+ let a=14,ta=null,pv=false,pr=0,pt=0,cl=0;const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+'°';
+ const set=()=>{ac.forEach(g=>g.setAttribute('transform',`rotate(${a.toFixed(2)})`));lev.setAttribute('transform',`rotate(${(-a).toFixed(2)})`);const r=Math.round(a);phi.textContent=sg(r);psi.textContent=sg(-r)};
+ const roll=t=>{pr=0;const dt=Math.min((t-pt)/1000,.05);pt=t;const on=R.classList.contains('anim');if(on)cl+=dt;if(on||ta!==null)a+=((ta??18*Math.sin(cl*.7+.9))-a)*(1-Math.pow(.94,dt*60));set();if(pv&&(on||ta!==null))pr=requestAnimationFrame(roll)};
+ const rg=()=>{if(!pr){pt=performance.now();pr=requestAnimationFrame(roll)}};
+ pl.addEventListener('pointermove',e=>{const r=pl.getBoundingClientRect();ta=((e.clientX-r.left)/r.width-.5)*60;rg()},{passive:true});
+ ['pointerleave','pointercancel'].forEach(n=>pl.addEventListener(n,()=>{ta=null}));
+ new IntersectionObserver(e=>{pv=e[e.length-1].isIntersecting;if(pv)rg()}).observe(pl);addEventListener('anim',rg);
 })();
 </script>
 <script type="module">
-/* animations au défilement (Motion) */
-import {animate,inView,scroll,stagger} from 'motion';
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-scroll(animate('#progress',{scaleX:[0,1]},{ease:'linear'}));
-if(!calm){
- const h=document.querySelector('#hero h1');h.innerHTML=h.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
- animate('#hero .w',{y:[70,0],opacity:[0,1],filter:['blur(12px)','blur(0px)']},{type:'spring',bounce:.2,duration:1.2,delay:stagger(.09)});
- animate('#hero .lead, #hero .row',{y:[24,0],opacity:[0,1]},{duration:.9,ease:[.2,.8,.2,1],delay:stagger(.12,{startDelay:.4})});
- animate('header .bar',{y:[-30,0],opacity:[0,1]},{duration:.8,ease:[.2,.8,.2,1],delay:.2});
- scroll(animate('#hero .wrap',{y:[0,-160],opacity:[1,0]},{ease:'linear'}),{target:document.getElementById('hero'),offset:['start start','end start']});
- const below=el=>el.getBoundingClientRect().top>innerHeight*.9;
- document.querySelectorAll('[data-reveal]').forEach(el=>{if(!below(el))return;el.style.opacity=0;
-  inView(el,()=>{animate(el,{opacity:[0,1],y:[50,0],filter:['blur(10px)','blur(0px)']},{type:'spring',bounce:.12,duration:1})},{amount:.2})});
- document.querySelectorAll('[data-stagger]').forEach(g=>{const kids=[...g.children];if(!below(g))return;kids.forEach(k=>k.style.opacity=0);
-  inView(g,()=>{animate(kids,{opacity:[0,1],y:[60,0],scale:[.96,1]},{type:'spring',bounce:.15,duration:1,delay:stagger(.08)})},{amount:.15})});
- const fine=matchMedia('(pointer: fine)').matches;
- if(fine){document.querySelectorAll('.skill, .three > .panel').forEach(cd=>{cd.addEventListener('pointermove',e=>{const r=cd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;animate(cd,{rotateY:x*12,rotateX:-y*12,y:-6,scale:1.02},{type:'spring',stiffness:260,damping:20})});
-  cd.addEventListener('pointerleave',()=>animate(cd,{rotateY:0,rotateX:0,y:0,scale:1},{type:'spring',stiffness:180,damping:16}))});
-  document.querySelectorAll('.btn').forEach(bt=>{bt.addEventListener('pointermove',e=>{const r=bt.getBoundingClientRect();animate(bt,{x:(e.clientX-r.left-r.width/2)*.22,y:(e.clientY-r.top-r.height/2)*.3},{type:'spring',stiffness:320,damping:18})});
-  bt.addEventListener('pointerleave',()=>animate(bt,{x:0,y:0},{type:'spring',stiffness:220,damping:14}))})}
-}
+/* animations (Motion) : tout monte derrière un bord net, les signaux avancent de gauche à droite */
+import {createScopedAnimate,scopeMotion,inView,scroll,hover,press,stagger} from 'motion';
+const animate=createScopedAnimate({reduceMotion:false});
+const NET={type:'spring',visualDuration:.22,bounce:.18},POSE={type:'spring',visualDuration:.6,bounce:0},EASE=[.22,1,.36,1];
+const R=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bas=e=>e.getBoundingClientRect().top>innerHeight,ZONE={margin:'100000px 0px -10% 0px'};
+function lignes(h){h.classList.remove('sp');const txt=h.dataset.txt??=h.textContent.trim();h.innerHTML=txt.split(/ +/).map(w=>`<span style="display:inline-block">${w}</span>`).join(' ');
+ const L=[];let y=null;for(const w of h.children){if(y===null||Math.abs(w.offsetTop-y)>4){L.push([]);y=w.offsetTop}L.at(-1).push(w.textContent)}
+ h.innerHTML=L.map(l=>`<span class="ln"><span>${l.join(' ')}</span></span>`).join(' ');h.classList.add('sp')}
+$$('.btn').forEach(b=>{const t=b.textContent.trim();b.innerHTML=`<span class="fill" aria-hidden="true"></span><span class="btn-in"><span class="lbl-win"><span class="lbl">${t}</span><span class="lbl2" aria-hidden="true">${t}</span></span></span>`});
+function setup({bind}){
+ const ac=new AbortController(),on=(e,n,f)=>e.addEventListener(n,bind(f),{signal:ac.signal,passive:true});
+ scroll(animate('#prog',{scaleX:[0,1]},{ease:'linear'}));
+ /* textes */
+ $$('[data-titre]').forEach(h=>{if(!bas(h))return;h.classList.add('wait');inView(h,()=>{h.classList.remove('wait');animate(h.querySelectorAll('.ln>span'),{y:['150%','0%']},{...POSE,delay:stagger(.08)})},ZONE)});
+ $$('.up').forEach(e=>{if(!bas(e))return;e.classList.add('wait');inView(e,()=>{e.classList.remove('wait');animate(e,{opacity:[0,1],y:[32,0]},POSE)},ZONE)});
+ /* photos */
+ const k=innerWidth<800?[3,1.07]:[6,1.14];
+ $$('.ph').forEach(p=>{const z=p.querySelector('.zoom'),img=p.querySelector('img'),fig=p.parentElement;
+  if(bas(p)){p.classList.add('wait');inView(fig,()=>{p.classList.remove('wait');animate(p,{clipPath:['inset(100% 0% 0% 0%)','inset(0% 0% 0% 0%)']},{duration:.9,ease:EASE});if(z)animate(z,{scale:[1.12,1]},{duration:.9,ease:EASE})},ZONE)}
+  if(z)scroll(animate(img,{transform:[`translateY(-${k[0]}%) scale(${k[1]})`,`translateY(${k[0]}%) scale(${k[1]})`]},{ease:'linear'}),{target:fig,offset:['start end','end start']})});
+ /* robot : le titre monte derrière la roue */
+ scroll(animate('#rt',{transform:['translateY(22%)','translateY(-22%)']},{ease:'linear'}),{target:$('.cut'),offset:['start end','start start']});
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches){const cut=$('.cut'),pics=$$('.cut img');on(cut,'pointermove',e=>{const r=cut.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;animate(pics,{x:x*-18,scale:1.03},POSE);});on(cut,'pointerleave',()=>animate(pics,{x:0,scale:1},POSE))}
+ /* boutons et lignes de projets : la couleur monte */
+ $$('.btn').forEach(b=>{const q=s=>b.querySelector(s);let h=false,f=false;const maj=bind(()=>{const o=h||f;animate(q('.fill'),{scaleY:o?1:0},NET);animate(q('.lbl'),{y:o?'-100%':'0%'},NET);animate(q('.lbl2'),{y:o?'0%':'100%'},NET)});
+  hover(b,()=>{h=true;maj();return()=>{h=false;maj()}});on(b,'focus',()=>{f=b.matches(':focus-visible');maj()});on(b,'blur',()=>{f=false;maj()});
+  press(b,()=>{animate(b,{scale:.96},NET);return()=>animate(b,{scale:1},NET)})});
+ $$('.idx li').forEach(l=>{const f=l.querySelector('.fill'),t=l.querySelector('h3');hover(l,()=>{l.classList.add('on');animate(f,{scaleY:1},NET);animate(t,{x:16},NET);return()=>{l.classList.remove('on');animate(f,{scaleY:0},NET);animate(t,{x:0},NET)}})});
+ /* armoire : la photo reste, le plan change avec le texte */
+ const s0=$('#s0 img'),s1=$('#s1');let cur=0;s0.style.transformOrigin='28% 17%';
+ const plan=bind(i=>{if(i===cur)return;const o=cur;cur=i;animate(s0,{scale:i===0?1:2.1},{duration:1.1,ease:EASE});if(i===2||o===2)animate(s1,{clipPath:i===2?'inset(0% 0% 0% 0%)':'inset(100% 0% 0% 0%)'},{duration:.9,ease:EASE})});
+ const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&plan($$('.blk').indexOf(e.target))),{rootMargin:'-50% 0px -50% 0px'});$$('.blk').forEach(b=>io.observe(b));
+ R.classList.add('pret');
+ return()=>{ac.abort();io.disconnect();R.classList.remove('pret');$$('.wait').forEach(e=>e.classList.remove('wait'));$$('.idx li.on').forEach(e=>e.classList.remove('on'))}}
+await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,800))]);
+$$('[data-titre]').forEach(lignes);
+let sc=null;const bt=$('#anim');
+function regle(on){R.classList.toggle('anim',on);sc?.cancel();sc=on?scopeMotion(setup):null;bt.textContent=on?'Couper les animations':'Activer les animations';dispatchEvent(new CustomEvent('anim',{detail:on}))}
+bt.onclick=()=>{const on=!R.classList.contains('anim');try{localStorage.anim=on?'on':'off'}catch(e){}regle(on)};
+regle(R.classList.contains('anim'));
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
+let w=innerWidth,tm;addEventListener('resize',()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(()=>$$('[data-titre]').forEach(lignes),150)});
 </script>
 <script type="module">
-import * as T from 'three';
-import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
-import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+/* maquette : la 3D ne se charge qu'à l'approche de la section */
+const zone=document.getElementById('mc3d');
+new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){o.disconnect();lancer().catch(()=>{document.getElementById('sim').hidden=true;zone.style.display='none'})}},{rootMargin:'1200px'}).observe(zone);
+async function lancer(){
+const [T,{RoundedBoxGeometry},{RoomEnvironment}]=await Promise.all([import('three'),import('three/addons/geometries/RoundedBoxGeometry.js'),import('three/addons/environments/RoomEnvironment.js')]);
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=v=>{v=clamp(v,0,1);return v*v*(3-2*v)};
-const ACC=0x8db4ff,BG=0x07090d;
+const ACC=0xe3170a,BG=0xededed;
 
 /* socle commun : rendu physique, reflets d'un studio, ombres douces */
 function view(el,fov,build){
- let r;try{r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){return}
- r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1;
+ let r;try{r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){throw e}
+ r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=1;
  r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.domElement.className='gl';el.prepend(r.domElement);
- const sc=new T.Scene(),pm=new T.PMREMGenerator(r);sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;sc.environmentIntensity=.55;
+ const sc=new T.Scene(),pm=new T.PMREMGenerator(r);sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;sc.environmentIntensity=.75;sc.background=new T.Color(BG);
  const cam=new T.PerspectiveCamera(fov,1,.1,200);
- sc.add(new T.HemisphereLight(0xdfe8ff,0x080a10,.5));
- const key=new T.DirectionalLight(0xffffff,2.4);key.position.set(6,12,8);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=5;key.shadow.bias=-.0005;
+ sc.add(new T.HemisphereLight(0xffffff,0xd0d0d0,.7));
+ const key=new T.DirectionalLight(0xffffff,2);key.position.set(6,12,8);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=5;key.shadow.bias=-.0005;
  Object.assign(key.shadow.camera,{left:-12,right:12,top:12,bottom:-12,near:1,far:40});sc.add(key);
- const rim=new T.DirectionalLight(0xc4d6ff,1.4);rim.position.set(-8,6,-10);sc.add(rim);
+ const rim=new T.DirectionalLight(0xffffff,.5);rim.position.set(-8,6,-10);sc.add(rim);
  const tick=build(sc,cam,el,r);let on=false,last=0;
  const size=()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
  new ResizeObserver(size).observe(el);size();
@@ -352,7 +337,6 @@ function view(el,fov,build){
 }
 const mat=(c,o={})=>new T.MeshPhysicalMaterial(Object.assign({color:c,roughness:.42,metalness:.05,clearcoat:.35,clearcoatRoughness:.3},o));
 const metal=(c=0xc9ced8,o={})=>new T.MeshPhysicalMaterial(Object.assign({color:c,metalness:1,roughness:.3},o));
-const glass=(o={})=>new T.MeshPhysicalMaterial(Object.assign({color:0xffffff,transmission:1,thickness:.8,ior:1.45,roughness:.06,metalness:0,clearcoat:1,clearcoatRoughness:.05,attenuationColor:new T.Color(0xd6e4ff),attenuationDistance:3},o));
 const glow=c=>new T.MeshBasicMaterial({color:c,toneMapped:false});
 function mesh(g,m,p,x=0,y=0,z=0){const n=new T.Mesh(g,m);n.position.set(x,y,z);n.castShadow=n.receiveShadow=true;p.add(n);return n}
 const M=(c,o)=>c&&c.isMaterial?c:mat(c,o);
@@ -360,67 +344,29 @@ const rb=(p,w,h,d,c,x,y,z,o,rad)=>mesh(new RoundedBoxGeometry(w,h,d,3,rad??Math.
 const cyl=(p,r,h,c,x,y,z,o)=>mesh(new T.CylinderGeometry(r,r,h,48),M(c,o),p,x,y,z);
 const lathe=(pts,seg=48)=>new T.LatheGeometry(pts.map(q=>new T.Vector2(q[0],q[1])),seg);
 function drag(el,cb){let a=null;el.addEventListener('pointerdown',e=>{a=[e.clientX,e.clientY];el.setPointerCapture(e.pointerId);el.style.cursor='grabbing'});el.addEventListener('pointermove',e=>{if(a){cb(e.clientX-a[0],e.clientY-a[1]);a=[e.clientX,e.clientY]}});['pointerup','pointercancel'].forEach(n=>el.addEventListener(n,()=>{a=null;el.style.cursor='grab'}));el.style.cursor='grab'}
-function label(text){const cv=document.createElement('canvas'),c=cv.getContext('2d'),f='500 30px Geist, sans-serif';c.font=f;cv.width=Math.ceil(c.measureText(text).width)+44;cv.height=54;c.font=f;
- c.fillStyle='rgba(14,18,26,.82)';c.beginPath();c.roundRect(1,1,cv.width-2,52,26);c.fill();c.strokeStyle='rgba(255,255,255,.22)';c.lineWidth=2;c.stroke();c.fillStyle='#f4f6fa';c.fillText(text,22,37);
- const t=new T.CanvasTexture(cv);t.colorSpace=T.SRGBColorSpace;const s=new T.Sprite(new T.SpriteMaterial({map:t,depthTest:false,toneMapped:false}));s.scale.set(cv.width/150,.36,1);s.renderOrder=9;return s}
-
-/* bannière : carte électronique, une seule teinte, lentille de verre */
-view($('#hero3d'),36,(sc,cam)=>{
- sc.fog=new T.Fog(BG,16,34);
- const g=new T.Group();sc.add(g);
- rb(g,13.4,.22,8.8,0x111620,0,-.11,0,{roughness:.55,clearcoat:.8,clearcoatRoughness:.25},.1);
- const trace=metal(0x9fb0cc,{roughness:.35}),pulses=[];
- const hc=document.createElement('canvas');hc.width=hc.height=64;const hx=hc.getContext('2d'),hg=hx.createRadialGradient(32,32,0,32,32,32);hg.addColorStop(0,'rgba(255,255,255,1)');hg.addColorStop(.25,'rgba(141,180,255,.8)');hg.addColorStop(1,'rgba(141,180,255,0)');hx.fillStyle=hg;hx.fillRect(0,0,64,64);const halo=new T.CanvasTexture(hc);
- let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
- for(let side=0;side<4;side++)for(let i=-5;i<=5;i++){
-  const o=i*.22,a=.25+Math.abs(i)*.03,dg=Math.abs(o)*1.25,sx=side<2?(side?1:-1):0,sz=side<2?0:(side-2?1:-1);
-  const pt=(along,lat)=>side<2?new T.Vector3(sx*along,.02,lat):new T.Vector3(lat,.02,sz*along);
-  const end=side<2?4.7+rnd()*1.3:3.4+rnd()*.5;
-  const p=new T.CurvePath();const A=pt(1.55,o),B=pt(1.55+a,o),C=pt(1.55+a+dg,o+Math.sign(o)*dg),D=pt(Math.max(end,1.55+a+dg+.3),o+Math.sign(o)*dg);
-  [[A,B],[B,C],[C,D]].forEach(s=>p.add(new T.LineCurve3(s[0],s[1])));
-  mesh(new T.TubeGeometry(p,60,.022,6),trace,g);
-  const via=mesh(new T.TorusGeometry(.07,.025,10,24),metal(0xc7d0de),g,D.x,.02,D.z);via.rotation.x=Math.PI/2;
-  if(rnd()<.4){const b=mesh(new T.SphereGeometry(.05,12,12),glow(ACC),g);const h=new T.Sprite(new T.SpriteMaterial({map:halo,transparent:true,opacity:.9,blending:T.AdditiveBlending,depthWrite:false,toneMapped:false}));h.scale.setScalar(.5);b.add(h);pulses.push({b,p,t:rnd(),v:.12+rnd()*.18})}}
- const chip=new T.Group();g.add(chip);
- rb(chip,2.9,.4,2.9,0x0b0d12,0,.26,0,{roughness:.35,clearcoat:1},.12);
- for(let i=-5;i<=5;i++){const o=i*.22;[[o,1.52,.08,.24],[o,-1.52,.08,.24],[1.52,o,.24,.08],[-1.52,o,.24,.08]].forEach(q=>rb(chip,q[2],.07,q[3],metal(0xd9dee7,{roughness:.2}),q[0],.08,q[1]))}
- const cv=document.createElement('canvas');cv.width=cv.height=512;const x=cv.getContext('2d');x.fillStyle='#0b0d12';x.fillRect(0,0,512,512);x.fillStyle='#5f6877';x.textAlign='center';x.font='500 58px Geist, sans-serif';x.fillText('ATMEGA328P',256,250);x.font='400 34px Geist Mono, monospace';x.fillText('GEII · TROYES',256,310);x.beginPath();x.arc(70,70,16,0,7);x.fill();
- const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;const lab=new T.Mesh(new T.PlaneGeometry(2.6,2.6),new T.MeshStandardMaterial({map:tx,roughness:.5}));lab.rotation.x=-Math.PI/2;lab.position.y=.465;chip.add(lab);
- const lens=rb(g,3.8,.34,3.8,glass(),0,1.5,0,{},.17);
- [[-5.6,-3.2],[-4.9,-3.2],[5.4,3.3]].forEach(p=>{mesh(lathe([[0,0],[.34,0],[.36,.05],[.36,.95],[.33,1.02],[0,1.04]]),metal(0xb9c1cd,{roughness:.35}),g,p[0],0,p[1]);cyl(g,.37,.6,0x1a1f29,p[0],.32,p[1])});
- for(let i=0;i<22;i++){let px,pz;do{px=(rnd()-.5)*12;pz=(rnd()-.5)*7.8}while(Math.abs(px)<3.2&&Math.abs(pz)<2.9||Math.abs(px)<2.8||Math.abs(pz)<2.6);const rr=rnd()<.5;
-  const gq=new T.Group();gq.position.set(px,0,pz);gq.rotation.y=rr?Math.PI/2:0;g.add(gq);rb(gq,.36,.12,.18,0x1b1f27,0,.06,0);[-.2,.2].forEach(e=>rb(gq,.08,.13,.19,metal(0xd2d8e2),e,.065,0))}
- [[-4.6,3.6],[4.3,-3.6]].forEach(p=>{rb(g,2,.42,.52,0x14171e,p[0],.21,p[1]);for(let i=0;i<7;i++)cyl(g,.04,.6,metal(0xd2d8e2),p[0]-.78+i*.26,.55,p[1])});
- [[-6.2,-3.9],[6.2,-3.9],[-6.2,3.9],[6.2,3.9]].forEach(p=>{const m=mesh(new T.TorusGeometry(.18,.05,10,30),metal(0xc7d0de),g,p[0],.02,p[1]);m.rotation.x=Math.PI/2});
- let mx=0,my=0,sx=0,sy=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
- return(dt,t)=>{const k=calm?0:1,s=clamp(scrollY/innerHeight,0,1),wide=cam.aspect>1;
-  sx+=(mx-sx)*.05;sy+=(my-sy)*.05;
-  g.position.set(wide?5:0,wide?-.4:-3.6,0);g.scale.setScalar(wide?.95:.62);
-  g.rotation.set(.1+sy*.15+s*.35,-.55+sx*.4+Math.sin(t*.2)*.1*k-s*.6,0);
-  lens.position.y=1.5+Math.sin(t*1.1)*.12*k+s*2.6;lens.rotation.set(Math.sin(t*.7)*.06*k+s*.5,t*.15*k,Math.cos(t*.6)*.05*k);
-  pulses.forEach(p=>{p.t=(p.t+dt*p.v*k)%1;p.b.position.copy(p.p.getPointAt(p.t))});
-  cam.position.set(0,9.6-s*2,13.4-s*2.5);cam.lookAt(0,0,0)}});
+function label(text){const cv=document.createElement('canvas'),c=cv.getContext('2d'),f='600 30px Archivo, Arial, sans-serif';c.font=f;cv.width=Math.ceil(c.measureText(text).width)+28;cv.height=48;c.font=f;c.fillStyle='#fff';c.fillRect(0,0,cv.width,48);c.fillStyle='#0b0b0b';c.fillText(text,14,34);
+ const t=new T.CanvasTexture(cv);t.colorSpace=T.SRGBColorSpace;const s=new T.Sprite(new T.SpriteMaterial({map:t,depthTest:false,toneMapped:false}));s.scale.set(cv.width/150,.32,1);s.renderOrder=9;return s}
 
 /* maquette à vérins */
-view($('#mc3d'),40,(sc,cam,el)=>{
- sc.fog=new T.Fog(BG,18,40);
+view($('#mc3d'),26,(sc,cam,el)=>{
  const V=(x,y,z)=>new T.Vector3(x,y,z),world=new T.Group();sc.add(world);
- const alu=metal(0xb7bdc8,{roughness:.42}),chrome=metal(0xeef2f8,{roughness:.12}),graph=mat(0x1b2029,{roughness:.45}),white=mat(0xeef0f4,{roughness:.35,clearcoat:.8});
- /* plaque de base en profilé aluminium */
- rb(world,9.4,.3,7.4,alu,2.4,-.15,.6,{},.06);for(let i=0;i<9;i++)rb(world,9.2,.02,.05,0x2a2f39,2.4,.005,-2.8+i*.85,{},.01);
+ const alu=metal(0xc9cccf,{roughness:.42}),tole=mat(0x8f9499,{roughness:.6,clearcoat:.15}),chrome=metal(0xeef2f8,{roughness:.12}),graph=mat(0x1b2029,{roughness:.45}),white=mat(0xeef0f4,{roughness:.35,clearcoat:.8});
+ /* platine peinte et ses vis, ombre portée sur le fond */
+ rb(world,9.4,.3,7.4,tole,2.4,-.15,.6,{},.06);for(let i=0;i<5;i++)[-2.85,4.05].forEach(z=>cyl(world,.08,.06,0x151515,-2+i*2.2,.02,z));rb(world,.02,.01,7.3,0x55595e,4.35,.003,.6,{},.002);
+ const sol=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({opacity:.22}));sol.rotation.x=-Math.PI/2;sol.position.y=-.31;sol.receiveShadow=true;sc.add(sol);
  const Y=.34,PH=.38,PW=.95;
  /* plateau tournant */
  const disc=new T.Group();disc.position.set(1.6,0,0);world.add(disc);
  cyl(disc,.82,.15,chrome,0,.075,0);for(let i=0;i<4;i++)cyl(disc,.07,.152,0x2a2f39,Math.cos(i*1.57)*.55,.075,Math.sin(i*1.57)*.55);
  /* magasin d'entrée */
  rb(world,1.3,.15,1.15,alu,3.35,.075,0);rb(world,.42,.15,.7,alu,2.6,.075,0);
- [-.55,.55].forEach(s=>rb(world,1.25,1.85,.08,new T.MeshPhysicalMaterial({color:0xdfe9ff,transparent:true,opacity:.16,roughness:.05,clearcoat:1,depthWrite:false}),3.35,1.05,s));
+ [-.55,.55].forEach(s=>rb(world,1.25,1.85,.08,new T.MeshPhysicalMaterial({color:0xffffff,transparent:true,opacity:.22,roughness:.05,clearcoat:1,depthWrite:false}),3.35,1.05,s));
  /* pièces translucides */
- const part=()=>{const p=new T.Group();rb(p,PW,PH,PW,glass({attenuationColor:new T.Color(0x7fa6f0),attenuationDistance:.9,thickness:1}),0,0,0,{},.06);rb(p,.5,.06,.16,0x1b2029,0,PH/2+.02,0);world.add(p);return p};
+ const part=()=>{const p=new T.Group();rb(p,PW,PH,PW,mat(0xe3170a,{roughness:.22,clearcoat:1,clearcoatRoughness:.08}),0,0,0,{},.06);rb(p,.5,.06,.16,0x1b2029,0,PH/2+.02,0);world.add(p);return p};
  const queue=[part(),part(),part(),part()];
  /* vérin pneumatique profilé : tige et poussoir en contact avec la pièce */
  function jack(x,z,ang,len){const g=new T.Group();g.position.set(x,Y,z);g.rotation.y=ang;world.add(g);
-  rb(g,1.25,.42,.42,metal(0x5d6573,{roughness:.32}),-.82,0,0,{},.05);[-1.5,-.16].forEach(p=>rb(g,.14,.48,.48,graph,p,0,0,{},.04));
+  rb(g,1.25,.42,.42,metal(0xa9adb2,{roughness:.28}),-.82,0,0,{},.05);[-1.5,-.16].forEach(p=>rb(g,.14,.48,.48,graph,p,0,0,{},.04));
   const led=mesh(new T.SphereGeometry(.045,12,12),new T.MeshStandardMaterial({color:0x1b2029,emissive:ACC,emissiveIntensity:0}),g,-.82,.24,.12);
   const rod=cyl(g,.06,1,chrome,0,0,0);rod.rotation.z=Math.PI/2;
   const head=rb(g,.16,.4,.7,graph,0,0,0,{},.04);
@@ -439,19 +385,21 @@ view($('#mc3d'),40,(sc,cam,el)=>{
  /* étiquettes */
  const tag=(p,t,x,y,z)=>{const s=label(t);s.position.set(x,y,z);p.add(s);return s};
  const tagsM=[tag(world,'Magasin',3.35,2.3,0),tag(world,'Vérin d\'alimentation',5.0,1.0,0),tag(world,'Vérin d\'éjection',1.6,1.0,-1.7),tag(world,'Vérin du casier',5.0,1.0,2.0),tag(world,'Capteur',1.6,2.0,.35),tag(world,'Casier',2.2,.95,3.6),tag(world,'Distributeurs',-.4,1.25,-2.6)];
- const hose=(pts)=>mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts,false,'catmullrom',.25),100,.045,8),mat(0x5f86c9,{roughness:.5,clearcoat:.6}),world);
+ const hose=(pts)=>mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts,false,'catmullrom',.25),100,.045,8),mat(0x151515,{roughness:.5,clearcoat:.4}),world);
  hose([V(-.85,.6,-2.95),V(-.85,.25,-3.05),V(3,.25,-3.05),V(5.9,.25,-2.6),V(6.2,.3,-.6),V(5.95,Y+.2,0),V(5.6,Y+.2,0)]);
  hose([V(-.4,.6,-2.95),V(-.2,.25,-3.1),V(.9,.25,-3.05),V(1.5,.4,-2.95),V(1.6,Y+.2,-2.7),V(1.6,Y+.2,-2.5)]);
  hose([V(.05,.6,-2.95),V(.6,.25,-3.2),V(4,.25,-3.2),V(6.6,.25,-2.4),V(6.6,.25,1.2),V(5.9,Y+.2,2),V(5.14,Y+.2,2)]);
  /* simulation : un cycle complet à chaque lancement */
- const END=16.6,sim=$('#sim'),steps=$$('#steps li');let u=-1,run=false;
- sim.onclick=()=>{run=!run;u=run?0:-1;sim.textContent=run?'Arrêter':'Lancer la simulation'};
+ const END=16.6,sim=$('#sim'),bar=$('#simb'),steps=$$('#steps li');let u=-1,run=false;
+ const dire=t=>{const l=sim.querySelectorAll('.lbl,.lbl2');l.length?l.forEach(e=>e.textContent=t):sim.textContent=t};
+ sim.onclick=()=>{run=!run;u=run?0:-1;dire(run?'Arrêter':'Lancer le cycle')};let hx=0,vx=0;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();hx=((e.clientX-r.left)/r.width-.5)*-.24});el.addEventListener('pointerleave',()=>hx=0);
  let yaw=0;drag(el,x=>yaw=clamp(yaw-x*.006,-.9,.9));
  const ext=(t,a)=>sm((t-a)/.63)*(1-sm((t-a-1.12)/.68));
  return(dt)=>{
-  if(run&&(u+=dt)>=END){u=END;run=false;sim.textContent='Relancer la simulation'}
+  if(run&&(u+=dt)>=END){u=END;run=false;dire('Relancer le cycle')}
   const a=ext(u,0)+ext(u,8.4),b=ext(u,4.4)+ext(u,12.8),c=sm(u-6.6)-sm(u-15.2),spin=u<8.4?sm((u-1.8)/2):1+sm((u-10.2)/2);
   const step=!run?-1:u<1.8?0:u<4.4?1:u<6.6?2:u<8.4?3:u<15.2?4:5;
+  bar.style.transform=`scaleX(${clamp(u/END,0,1)})`;vx+=(hx-vx)*.07;
   steps.forEach((l,i)=>l.classList.toggle('on',i===step));
   A.set(a);B.set(b);C.set(c);disc.rotation.y=spin*Math.PI/2;rack.position.x=-D*c;
   /* chaque pièce suit le poussoir qui la déplace ; la pile descend quand la tige est rentrée */
@@ -462,8 +410,9 @@ view($('#mc3d'),40,(sc,cam,el)=>{
    if(s>5.1)p.position.x=1.6+i*D+rack.position.x});
   [a,b,c].forEach((v,i)=>{const on=v>.05?3:0;[A,B,C][i].led.material.emissiveIntensity=on;coils[i].material.emissiveIntensity=on});
   beam.visible=step===1||(step===4&&u>10.2&&u<12.8);
-  const narrow=cam.aspect<1.1,d=narrow?15.5:11;tagsM.forEach(t=>t.visible=!narrow);
-  cam.position.set(2.5+Math.sin(yaw+.12)*d*.62,d*.78,.5+Math.cos(yaw+.12)*d*.62);cam.lookAt(2.5,0,.5)}});
+  const narrow=el.clientWidth<620,d=19.5*Math.max(1,1.45/cam.aspect);tagsM.forEach(t=>t.visible=!narrow);const q=yaw+vx+.14;
+  cam.position.set(2.4+Math.sin(q)*d*.66,d*.75,.5+Math.cos(q)*d*.66);cam.lookAt(2.4,.1,.55)}});
+}
 </script>
 </body>
 </html>
