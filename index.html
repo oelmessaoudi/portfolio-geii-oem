@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oussama El Messaoudi, électronique embarquée et automatisme</title>
-<meta name="description" content="Portfolio d'Oussama El Messaoudi, étudiant en BUT GEII à l'IUT de Troyes : électronique embarquée, systèmes embarqués et automatisme industriel.">
+<meta name="description" content="Portfolio d'Oussama El Messaoudi, étudiant en BUT GEII à l'IUT de Troyes&nbsp;: électronique embarquée, systèmes embarqués et automatisme industriel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
@@ -46,12 +46,12 @@ nav{display:flex;flex-wrap:wrap}nav a{color:var(--tx);text-decoration:none;paddi
 .skill{padding:28px 24px}
 .skill svg{width:28px;height:28px;margin-bottom:22px;stroke:var(--acc);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .skill ul{list-style:none;font-size:.93rem}.skill li{padding:8px 0;border-top:1px solid var(--line)}
-.hz{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:center}
-.txt p+p{margin-top:16px}.txt{max-width:62ch}.txt strong{color:var(--hi);font-weight:500}
-.hz figure{text-align:center}.hz svg{width:100%;max-width:240px;display:block;margin:auto}.hz figcaption{padding:4px 0 0}
-.dev,.lev{transform-box:view-box;transform-origin:130px 130px;animation:tilt 5s ease-in-out infinite alternate}.lev{animation-name:level}
-@keyframes tilt{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
-@keyframes level{from{transform:rotate(24deg)}to{transform:rotate(-24deg)}}
+.hz{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:center}
+.txt p+p{margin-top:14px}.txt p+h3{margin-top:26px}.txt{max-width:62ch}.txt strong{color:var(--hi);font-weight:500}
+.hz figure{text-align:center}.hz svg{width:100%;max-width:360px;display:block;margin:auto}.hz figcaption{padding:4px 0 0}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 40px;margin:48px 0 34px}
+.tech>div{border-top:1px solid var(--edge);padding-top:16px;min-width:0}.tech h3{font-size:1.05rem}.tech p{font-size:.95rem}
+pre.eq{border:0;padding:10px 0 0;font-size:.82rem;color:var(--acc)}
 .skills,.three{perspective:1200px}
 .lab{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:18px;margin-bottom:18px}
 .view{position:relative;min-height:500px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 25%,#151c2a,#07090d 78%);touch-action:pan-y;transform-origin:50% 100%}
@@ -84,7 +84,7 @@ pre{overflow-x:auto;padding:18px 20px;font:500 .8rem/1.75 var(--mono);color:#d5d
 footer{padding:28px;text-align:center;font-size:.85rem;color:var(--mu);border-top:1px solid var(--line)}
 @media(max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.lab,.cols,.three,.hz{grid-template-columns:minmax(0,1fr)}.view{min-height:400px}}
 @media(max-width:620px){.skills{grid-template-columns:minmax(0,1fr)}header{top:8px;padding:0 8px}header b{display:none}header .bar{justify-content:center;padding:6px}nav a{padding:8px 9px;font-size:.84rem}#hero{align-items:flex-start;padding-top:118px}.view{min-height:360px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dev{animation:none;transform:rotate(-18deg)}.lev{animation:none;transform:rotate(18deg)}.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media(prefers-reduced-transparency:reduce){.glass,.btn{-webkit-backdrop-filter:none;backdrop-filter:none;background:#121722}}
 </style>
 </head>
@@ -104,7 +104,7 @@ footer{padding:28px;text-align:center;font-size:.85rem;color:var(--mu);border-to
 <section id="competences"><div class="wrap">
  <h2 data-reveal>Compétences</h2>
  <div class="skills" data-stagger>
-  <article class="skill glass"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 6V2M15 6V2M9 22v-4M15 22v-4M6 9H2M6 15H2M22 9h-4M22 15h-4"/></svg><h3>Électronique et mesure</h3><ul><li>PCB sous KiCad : schéma, routage, plans de masse</li><li>Soudure CMS au four à refusion et traversante</li><li>Circuits analogiques et numériques</li><li>Simulation LTspice et SimulIDE</li><li>Oscilloscope et multimètre</li></ul></article>
+  <article class="skill glass"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 6V2M15 6V2M9 22v-4M15 22v-4M6 9H2M6 15H2M22 9h-4M22 15h-4"/></svg><h3>Électronique et mesure</h3><ul><li>PCB sous KiCad&nbsp;: schéma, routage, plans de masse</li><li>Soudure CMS au four à refusion et traversante</li><li>Circuits analogiques et numériques</li><li>Simulation LTspice et SimulIDE</li><li>Oscilloscope et multimètre</li></ul></article>
   <article class="skill glass"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Programmation embarquée</h3><ul><li>C/C++ bare-metal sur ATmega328P et ESP32</li><li>I²C, SPI, capteurs et afficheurs</li><li>Machines à états et interruptions</li><li>PWM, ADC, correcteur proportionnel</li><li>C++ et Qt Creator</li></ul></article>
   <article class="skill glass"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M11 9h6M11 13h6M11 17h6"/></svg><h3>Automatisme industriel</h3><ul><li>Folios, câblage d'armoire triphasée 400 V</li><li>Schneider Modicon M221 et M340</li><li>Ladder, GRAFCET, temporisations, IHM</li><li>EcoStruxure Control Expert, Unity Pro</li><li>Habilitation B1V, consignation, VAT</li></ul></article>
   <article class="skill glass"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></svg><h3>Méthodes</h3><ul><li>Analyse fonctionnelle</li><li>Procédures d'essais et validation</li><li>Diagnostic de dysfonctionnements</li><li>Dossiers techniques</li><li>Projets en équipe</li></ul></article>
@@ -113,19 +113,45 @@ footer{padding:28px;text-align:center;font-size:.85rem;color:var(--mu);border-to
 
 <section id="horizon"><div class="wrap">
  <h2 data-reveal>Horizon artificiel embarqué</h2>
- <p class="intro" data-reveal>Dans un nuage, un pilote ne voit plus le sol. L'horizon artificiel lui indique comment son avion est incliné. J'en ai réalisé un avec un ESP32, un capteur MPU6050 et un écran TFT, avec une supervision en temps réel sous Qt.</p>
+ <p class="intro" data-reveal>Instrument d'attitude pour aéronef&nbsp;: il mesure le roulis φ et le tangage θ avec une centrale inertielle MPU6050, les calcule sur un ESP32 et les affiche sur un écran TFT et sur une supervision Qt/C++.</p>
  <div class="hz" data-reveal>
   <div class="txt">
-   <p><strong>Le capteur mesure.</strong> Le MPU6050 réunit un accéléromètre, qui sait où est le bas, et un gyroscope, qui mesure les rotations. L'ESP32 le lit environ 200 fois par seconde en I²C.</p>
-   <p><strong>L'ESP32 calcule.</strong> Un filtre complémentaire combine les deux : 98 % de gyroscope pour la réactivité, 2 % d'accéléromètre pour corriger la dérive. Il en sort le roulis et le tangage.</p>
-   <p><strong>L'écran compense.</strong> Le dessin tourne à l'opposé du boîtier, donc la ligne d'horizon reste parallèle au sol. La supervision Qt affiche le même instrument à partir des mesures reçues par liaison série.</p>
+   <h3>Rôle à bord</h3>
+   <p>Sans référence visuelle extérieure, dans un nuage ou de nuit, le pilote ne peut pas se fier à son oreille interne pour connaître son inclinaison. L'instrument lui donne l'attitude de la cellule par rapport au plan horizontal local.</p>
+   <h3>Principe d'affichage</h3>
+   <p>Le boîtier est solidaire du tableau de bord&nbsp;: quand l'avion s'incline de φ, l'instrument s'incline de φ. Le firmware trace donc le ciel, le sol et l'échelle de tangage avec une rotation de −φ. Les deux rotations s'annulent et la ligne blanche reste parallèle à l'horizon réel. La maquette jaune, fixe, représente les ailes&nbsp;: l'angle entre elle et la ligne est le roulis.</p>
+   <p>Le tangage décale la ligne de 3 pixels par degré&nbsp;: nez haut, elle descend et la maquette passe dans le bleu.</p>
   </div>
-  <figure><svg viewBox="0 0 260 260" role="img" aria-label="L'écran s'incline, la ligne d'horizon reste à plat"><defs><clipPath id="scr"><rect x="62" y="62" width="136" height="136" rx="3"/></clipPath></defs>
-   <g class="dev"><rect x="48" y="46" width="164" height="178" rx="8" fill="#7d1f2b"/><rect x="55" y="55" width="150" height="152" rx="5" fill="#0b0b0d"/>
-    <g clip-path="url(#scr)"><g class="lev"><rect x="-70" y="-70" width="400" height="200" fill="#0f73b9"/><rect x="-70" y="130" width="400" height="200" fill="#73411e"/><path d="M-70 130H330" stroke="#fff" stroke-width="2.5"/><path d="M112 106h36M112 154h36M121 94h18M121 118h18M121 142h18M121 166h18M112 82h36M112 178h36" stroke="#fff" stroke-width="1.5"/></g></g>
-    <path d="M88 130h30l12 9 12-9h30" fill="none" stroke="#ffdc00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <g fill="#cfd3da"><circle cx="77" cy="216" r="3"/><circle cx="92" cy="216" r="3"/><circle cx="107" cy="216" r="3"/><circle cx="122" cy="216" r="3"/><circle cx="137" cy="216" r="3"/><circle cx="152" cy="216" r="3"/><circle cx="167" cy="216" r="3"/><circle cx="182" cy="216" r="3"/></g></g></svg><figcaption>L'écran s'incline, l'horizon reste à plat.</figcaption></figure>
+  <figure><svg viewBox="0 0 360 424" role="img" aria-label="Avion vu de derrière, incliné à droite. L'horizon artificiel fixé au tableau de bord s'incline avec lui, sa ligne blanche reste parallèle à l'horizon réel."><defs><clipPath id="scr"><circle cx="180" cy="300" r="70"/></clipPath><linearGradient id="fus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecf3"/><stop offset="1" stop-color="#8791a3"/></linearGradient></defs>
+   <path d="M0 110H360M0 300H360" stroke="#8db4ff" stroke-opacity=".55" stroke-dasharray="5 6"/>
+   <g fill="#808a9b" font-size="11"><text x="0" y="102">Horizon réel</text><text x="0" y="292">Parallèle</text></g>
+   <g class="ac" transform="rotate(20 180 110)"><path d="M166 124l-20 30M194 124l20 30" stroke="#8791a3" stroke-width="3"/><rect x="140" y="148" width="8" height="18" rx="3" fill="#2a303b"/><rect x="212" y="148" width="8" height="18" rx="3" fill="#2a303b"/><path d="M34 106L166 112V122L34 110ZM326 106L194 112V122L326 110Z" fill="url(#fus)"/><ellipse cx="180" cy="110" rx="21" ry="25" fill="url(#fus)"/><path d="M162 100q18-20 36 0l-3 6h-30z" fill="#1b2433"/><path d="M128 97H232V102H128Z" fill="#c3cad6"/><path d="M177 98L179 50h2L183 98Z" fill="#e8ecf3"/></g>
+   <g class="ac" transform="rotate(20 180 300)"><rect x="92" y="212" width="176" height="176" rx="16" fill="#171c26" stroke="#343c4b"/><g fill="#4a5364"><circle cx="106" cy="226" r="4"/><circle cx="254" cy="226" r="4"/><circle cx="106" cy="374" r="4"/><circle cx="254" cy="374" r="4"/></g><circle cx="180" cy="300" r="80" fill="#0a0c10"/>
+    <g clip-path="url(#scr)"><g class="lev" transform="rotate(-20 180 300)"><path d="M60 180H300V300H60Z" fill="#0f73b9"/><path d="M60 300H300V420H60Z" fill="#73411e"/><path d="M60 300H300" stroke="#fff" stroke-width="2.5"/><path d="M169 284h22M169 316h22M160 268h40M160 332h40" stroke="#fff" stroke-width="1.5"/></g></g>
+    <g stroke="#fff" stroke-width="1.5"><path d="M180 222v9" transform="rotate(-60 180 300)"/><path d="M180 222v9" transform="rotate(-45 180 300)"/><path d="M180 222v9" transform="rotate(-30 180 300)"/><path d="M180 222v5" transform="rotate(-20 180 300)"/><path d="M180 222v5" transform="rotate(-10 180 300)"/><path d="M180 222v9" transform="rotate(0 180 300)"/><path d="M180 222v5" transform="rotate(10 180 300)"/><path d="M180 222v5" transform="rotate(20 180 300)"/><path d="M180 222v9" transform="rotate(30 180 300)"/><path d="M180 222v9" transform="rotate(45 180 300)"/><path d="M180 222v9" transform="rotate(60 180 300)"/></g><g class="lev" transform="rotate(-20 180 300)"><path d="M180 232l-5 10h10z" fill="#ffdc00"/></g><path d="M138 300h28l14 9 14-9h28" fill="none" stroke="#ffdc00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+   <figcaption>Avion&nbsp;: roulis φ = <span class="mono" id="phi">+20°</span><br>Tracé dans le repère avion&nbsp;: <span class="mono" id="psi">−20°</span></figcaption></figure>
  </div>
+ <div class="tech" data-stagger>
+  <div><h3>Acquisition</h3><p>Lecture directe des registres du MPU6050 (adresse 0x68) en I²C à 400 kHz&nbsp;: 6 octets en rafale depuis 0x3B, soit trois axes sur 16 bits signés. Calibre ±2 g, sensibilité 16 384 LSB/g.</p></div>
+  <div><h3>Calcul d'attitude</h3><p>Au repos, l'accéléromètre mesure la réaction à la pesanteur. Sa projection sur les trois axes donne les angles&nbsp;:</p><pre class="eq">φ = atan2(ay, az)
+θ = atan2(−ax, √(ay² + az²))</pre></div>
+  <div><h3>Filtrage</h3><p>Passe-bas numérique du premier ordre contre le bruit et les vibrations. Pour la liaison Qt, à 50 Hz, la constante de temps est d'environ 56 ms&nbsp;:</p><pre class="eq">φ[n] = 0,7·φ[n−1] + 0,3·φ mesuré</pre></div>
+  <div><h3>Rendu sur le TFT</h3><p>Sur chaque ligne de l'écran, le programme calcule le point de bascule entre ciel et sol, puis trace deux segments en SPI au lieu de tester les 72 000 pixels. Au-delà de ±30°, l'échelle du fond est compressée pour garder l'horizon visible jusqu'à ±90°.</p></div>
+  <div><h3>Supervision Qt</h3><p>Trames ASCII <span class="mono">R:12.50,P:-3.20</span> à 115 200 bauds. QSerialPort remplit un tampon découpé sur le saut de ligne, chaque trame est validée, puis un signal met à jour le widget dessiné avec QPainter.</p></div>
+  <div><h3>Limite et évolution</h3><p>En virage coordonné, l'accéléromètre suit la verticale apparente et non la pesanteur&nbsp;: le roulis affiché tend vers zéro. Il faut y ajouter le gyroscope. J'ai préparé une variante avec filtre complémentaire&nbsp;:</p><pre class="eq">φ = 0,98·(φ + ωx·dt) + 0,02·φ acc</pre></div>
+ </div>
+ <details class="glass" data-reveal><summary>Extrait du code&nbsp;: calcul de l'attitude et tracé ciel/sol</summary><pre>// Attitude&nbsp;: accéléromètre ±2 g, puis passe-bas
+float ax = rawX / 16384.0f, ay = rawY / 16384.0f, az = rawZ / 16384.0f;
+float newRoll  = atan2(ay, az) * 57.2957795f;
+float newPitch = atan2(-ax, sqrt(ay * ay + az * az)) * 57.2957795f;
+rollDeg  = rollDeg  * 0.7f + newRoll  * 0.3f;
+pitchDeg = pitchDeg * 0.7f + newPitch * 0.3f;
+
+// Tracé&nbsp;: une seule intersection calculée par ligne d'écran
+float base = ly * cr + pitchOffset;      // cr = cos(roulis), sr = sin(roulis)
+int xc = (int)(CX - base / sr);          // bascule ciel / sol
+if (xc &gt; 0)             tft.drawFastHLine(0, y, xc, leftCol);
+if (xc &lt; DISPLAY_WIDTH) tft.drawFastHLine(xc, y, DISPLAY_WIDTH - xc, rightCol);</pre></details>
  <h3 data-reveal style="margin-top:56px">Le câblage</h3>
  <div class="row" id="buses" data-reveal style="margin:14px 0"><button class="btn" data-b="all" aria-pressed="true">Tout</button><button class="btn" data-b="pwr" aria-pressed="false">Alimentation</button><button class="btn" data-b="i2c" aria-pressed="false">I²C vers le capteur</button><button class="btn" data-b="spi" aria-pressed="false">SPI vers l'écran</button></div>
  <div class="glass wiring draw" id="wiring" data-reveal></div>
@@ -134,23 +160,32 @@ footer{padding:28px;text-align:center;font-size:.85rem;color:var(--mu);border-to
 
 <section id="robot"><div class="wrap">
  <h2 data-reveal>Robot suiveur de ligne</h2>
- <p class="intro" data-reveal>Il suit une piste, franchit des ruptures de ligne, négocie des virages à 90° et s'arrête devant un obstacle. En trinôme, j'étais responsable de la carte moteur et du firmware de navigation.</p>
- <p data-reveal>Carte de commande à double pont en H VNH7070BASTR routée sous KiCad et soudée à la main. Firmware C/C++ sur ATmega328P par accès direct aux registres : Fast PWM, ADC multiplexé sur 5 capteurs infrarouges, machine à états et LiDAR VL53L1X en I²C. Un bug de persistance mémoire bloquait le robot après le premier virage : je l'ai résolu en réinitialisant les variables de phase avant chaque changement d'état.</p>
- <dl data-reveal><div><dt>Pilote moteur</dt><dd>VNH7070BASTR</dd></div><div><dt>Distance</dt><dd>VL53L1X, arrêt à 15 cm</dd></div><div><dt>PWM</dt><dd>Timer1 Fast PWM</dd></div><div><dt>Correcteur</dt><dd>Proportionnel, kp = 0,04</dd></div></dl>
+ <p class="intro" data-reveal>Robot mobile autonome sur ATmega328P&nbsp;: suivi de piste, franchissement de ruptures de ligne, virages à 90° et arrêt devant un obstacle. Projet en trinôme, j'étais responsable de la carte moteur et du firmware de navigation.</p>
+ <div class="tech" data-stagger>
+  <div><h3>Carte de puissance</h3><p>Deux ponts en H intégrés VNH7070BASTR, un par moteur, alimentés en 12 V. INA et INB fixent le sens ou le freinage, PWM règle la tension moyenne du moteur. PCB double face sous KiCad&nbsp;: pistes de puissance élargies, plans de masse, CMS soudés à la main.</p></div>
+  <div><h3>Firmware bare-metal</h3><p>C/C++ par accès direct aux registres, sans couche Arduino pour le PWM et l'ADC. Timer1 en Fast PWM génère les commandes moteur, l'ADC est multiplexé sur 5 capteurs infrarouges.</p></div>
+  <div><h3>Asservissement</h3><p>L'écart entre capteurs gauche et droit sert d'erreur. Le correcteur proportionnel agit en différentiel&nbsp;: il ralentit une roue et accélère l'autre.</p><pre class="eq">e = G − D
+v gauche = v base − 0,04·e
+v droite = v base + 0,04·e</pre></div>
+  <div><h3>Navigation</h3><p>Machine à états&nbsp;: suivi de ligne, virages, ruptures, arrêt. Chaque transition dépend d'un seuil capteur et d'une variable de phase qui mémorise l'avancement de la manœuvre.</p></div>
+  <div><h3>Détection d'obstacle</h3><p>Télémètre à temps de vol VL53L1X en I²C, budget de mesure de 20 ms. Une distance valide de 150 mm ou moins force l'état d'arrêt.</p></div>
+  <div><h3>Défaut résolu</h3><p>Le robot se bloquait après le premier virage. Cause&nbsp;: la variable de phase gardait sa valeur d'un état à l'autre. Correction&nbsp;: remise à zéro avant chaque transition.</p></div>
+ </div>
+ <dl data-reveal><div><dt>Pilotes moteur</dt><dd>2 × VNH7070BASTR</dd></div><div><dt>Distance</dt><dd>VL53L1X, arrêt à 15 cm</dd></div><div><dt>PWM</dt><dd>Timer1 Fast PWM</dd></div><div><dt>Correcteur</dt><dd>Proportionnel, kp = 0,04</dd></div></dl>
  <div class="gallery" data-stagger><figure><img src="img/robot.jpg" alt="Robot assemblé" loading="lazy"><figcaption>Le robot assemblé</figcaption></figure><figure><a href="img/schema_vnh.png"><img class="fit" src="img/schema_vnh.png" alt="Schéma KiCad" loading="lazy"></a><figcaption>Schéma du VNH7070BASTR</figcaption></figure><figure><a href="img/routage_kicad.png"><img class="fit" src="img/routage_kicad.png" alt="Routage de la carte" loading="lazy"></a><figcaption>Routage de la carte moteur</figcaption></figure><figure><a href="img/arduino_connector.png"><img class="fit" src="img/arduino_connector.png" alt="Connecteur Arduino" loading="lazy"></a><figcaption>Interface PWM, INA et INB</figcaption></figure></div>
- <details class="glass" data-reveal><summary>Extrait du code : correcteur et machine à états</summary><pre>// Correcteur proportionnel : suivi de ligne
+ <details class="glass" data-reveal><summary>Extrait du code&nbsp;: correcteur et machine à états</summary><pre>// Correcteur proportionnel&nbsp;: suivi de ligne
 int mesure = G - D;                   // erreur G-D
 int erreur = (int)(kp * mesure);      // kp = 0.04
 vmg = vitesseBase - erreur;
 vmd = vitesseBase + erreur;
 setvitesse(vmg, vmd);
 
-// LiDAR VL53L1X : arrêt obstacle à 15 cm
+// LiDAR VL53L1X&nbsp;: arrêt obstacle à 15 cm
 sensor.setMeasurementTimingBudget(20000); // 20 ms
 if (distance &gt; 0 &amp;&amp; distance &lt;= 150)
   etapeSuivante = ARRET_MUR;
 
-// Correction du bug : réinitialisation avant transition
+// Correction du bug&nbsp;: réinitialisation avant transition
 case VIRAGE_G1:
   if (phaseC == 1 &amp;&amp; C &gt; seuil) {
     freins();
@@ -162,25 +197,31 @@ case VIRAGE_G1:
 
 <section id="armoire"><div class="wrap">
  <h2 data-reveal>Armoire industrielle et maquette à vérins</h2>
- <p class="intro" data-reveal>En binôme, toute la chaîne : lecture de folios, câblage d'une armoire triphasée 400 V, raccordement de l'automate Schneider M340, mise en service par étapes, programmation et essais sur la maquette.</p>
- <p data-reveal>Puissance en triphasé 400 V (disjoncteurs, contacteurs KM1 et KM2), commande en 24 V continu, chaque conducteur repéré et cheminé en goulottes. Vérification d'absence de tension avant intervention, EPI et mise sous tension par paliers. Cycle écrit en GRAFCET puis transcrit en Ladder.</p>
+ <p class="intro" data-reveal>En binôme, toute la chaîne&nbsp;: lecture de folios, câblage d'une armoire triphasée 400 V, raccordement de l'automate Schneider M340, mise en service par étapes, programmation et essais sur la maquette.</p>
+ <div class="tech" data-stagger>
+  <div><h3>Puissance</h3><p>Triphasé 400 V protégé par disjoncteurs. Les contacteurs KM1 (avant) et KM2 (arrière) commandent les deux sens de marche du moteur, par permutation de deux phases.</p></div>
+  <div><h3>Commande</h3><p>Circuit 24 V continu&nbsp;: boutons, voyants, bobines et entrées/sorties de l'automate. Conducteurs repérés selon les folios et cheminés en goulottes.</p></div>
+  <div><h3>Sécurité</h3><p>Relais de sécurité Allen-Bradley à deux canaux. Avant intervention&nbsp;: consignation, contrôle du VAT sur source connue, mesure, nouveau contrôle. Écran facial, gants isolants et mise sous tension par paliers.</p></div>
+  <div><h3>Programme</h3><p>Cycle séquentiel écrit en GRAFCET, transcrit en Ladder sous EcoStruxure Control Expert et exécuté par le M340, qui pilote les vérins par électrodistributeurs.</p></div>
+  <div><h3>Temporisation</h3><p>Le signal du capteur de rotation varie en début de mouvement et pouvait faire franchir la transition trop tôt. Un bloc TON de 2 s n'autorise le passage que si le signal reste stable.</p></div>
+ </div>
  <div class="gallery" data-stagger><figure><img src="img/armoire_fini.jpg" alt="Armoire câblée" loading="lazy"><figcaption>L'armoire réellement câblée</figcaption></figure><figure><img src="img/maquette.jpg" alt="Maquette à vérins" loading="lazy"><figcaption>La maquette pilotée par le M340</figcaption></figure></div>
  <dl data-reveal><div><dt>Automate</dt><dd>Schneider M340</dd></div><div><dt>Logiciel</dt><dd>EcoStruxure Control Expert</dd></div><div><dt>Sécurité</dt><dd>Allen-Bradley 2 canaux</dd></div><div><dt>Habilitation</dt><dd>B1V</dd></div></dl>
  <h3 data-reveal style="margin-top:56px">Le cycle de la maquette</h3>
  <div class="lab" style="margin-top:14px">
   <div class="view" id="mc3d"></div>
-  <div class="panel glass"><button class="btn main" id="sim">Lancer la simulation</button><ol class="steps" id="steps"><li>Le vérin d'alimentation pousse la pièce du bas du magasin sur le plateau</li><li>Le plateau tourne la pièce sous le capteur (temporisation TON 2 s)</li><li>Le vérin d'éjection pousse la pièce dans le casier</li><li>Le vérin du casier le décale d'une colonne</li><li>Deuxième pièce : alimentation, rotation, éjection</li><li>Le casier revient en position de départ</li></ol></div>
+  <div class="panel glass"><button class="btn main" id="sim">Lancer la simulation</button><ol class="steps" id="steps"><li>Le vérin d'alimentation pousse la pièce du bas du magasin sur le plateau</li><li>Le plateau tourne la pièce sous le capteur (transition validée par TON 2 s)</li><li>Le vérin d'éjection pousse la pièce dans le casier</li><li>Le vérin du casier le décale d'une colonne</li><li>Deuxième pièce&nbsp;: alimentation, rotation, éjection</li><li>Le casier revient en position de départ</li></ol></div>
  </div>
 </div></section>
 
 <section><div class="wrap">
  <h2 data-reveal>Autres projets</h2>
  <div class="three" data-stagger>
-  <div class="panel glass"><h3>Régulation de température</h3><p>Boucle de régulation entre 35 et 38 °C en 7 cartes sur plaque pastillée, validée bloc par bloc à l'oscilloscope. <a href="rapport_regulation.pdf">Rapport PDF</a></p></div>
-  <div class="panel glass"><h3>Multimètre numérique</h3><p>Étude, routage KiCad et soudure d'un multimètre V, A et Ω avec Arduino Nano, afficheur 4 chiffres multiplexé et calibrage automatique.</p></div>
-  <div class="panel glass"><h3>Shield Arduino Nano</h3><p>Soudure CMS au four à refusion et traversante : LED, boutons, potentiomètre et CTN, validés un par un.</p></div>
-  <div class="panel glass"><h3>Véhicule autonome</h3><p>En équipe, sous Qt et C++ : acquisition et supervision des capteurs RPLiDAR et TFmini, échanges TCP/IP.</p></div>
-  <div class="panel glass"><h3>Ligne de tri automatisée</h3><p>Automate Modicon M221 en Ladder et GRAFCET, gestion des capteurs et de l'interface homme-machine.</p></div>
+  <div class="panel glass"><h3>Régulation de température</h3><p>Régulation tout ou rien à hystérésis, entièrement câblée, en 7 cartes. Le signal du capteur passe par un amplificateur inverseur, puis deux comparateurs (35 et 41 °C) autour d'une consigne de 38 °C. Un transistor commute la chauffe en 12 V. Chaque carte est validée à l'oscilloscope. <a href="rapport_regulation.pdf">Rapport PDF</a></p></div>
+  <div class="panel glass"><h3>Multimètre numérique</h3><p>Étages de conditionnement pour les modes voltmètre, ampèremètre et ohmmètre, dimensionnés puis routés sous KiCad. L'Arduino Nano convertit la mesure, gère le choix du mode et le calibrage automatique, et multiplexe l'afficheur 4 chiffres.</p></div>
+  <div class="panel glass"><h3>Shield Arduino Nano</h3><p>Crème à braser, placement des CMS et passage au four à refusion, puis soudure des traversants au fer. LED, boutons, potentiomètre et CTN sont contrôlés un par un avec un programme de test dédié.</p></div>
+  <div class="panel glass"><h3>Véhicule autonome</h3><p>En équipe, capteurs RPLiDAR et TFmini. Supervision Qt/C++ sur 5 liaisons TCP&nbsp;: mouvement, LiDAR (360 distances par tour), batterie, comportement et commande. Messages sérialisés par QDataStream, lus par transactions, avec reconnexion automatique toutes les 100 ms.</p></div>
+  <div class="panel glass"><h3>Ligne de tri automatisée</h3><p>Automate Modicon M221 programmé en GRAFCET et Ladder&nbsp;: gestion des capteurs, étalonnage du capteur chromatique, interface homme-machine et arrêt d'urgence.</p></div>
  </div>
 </div></section>
 
@@ -234,7 +275,7 @@ case VIRAGE_G1:
  const tft=['GND','VCC','SCL','SDA','RES','DC','CS','BLK'],ty=n=>350+tft.indexOf(n)*30;
  s+='<rect x="678" y="330" width="288" height="270" rx="8" fill="#000" opacity=".4"/><rect x="670" y="320" width="288" height="270" rx="8" fill="#7d1f2b" stroke="#b44a57"/>';
  s+='<rect x="728" y="338" width="216" height="234" rx="6" fill="#0b0b0d"/><svg x="741" y="355" width="190" height="190" viewBox="0 0 190 190"><g transform="rotate(-12 95 95)"><rect x="-60" y="-80" width="310" height="175" fill="#0f73b9"/><rect x="-60" y="95" width="310" height="175" fill="#73411e"/><path d="M-60 95H250M70 65h50M70 125h50M80 35h30M80 155h30" stroke="#fff" stroke-width="2"/></g><path d="M40 95h35l20 14 20-14h35" fill="none" stroke="#ffdc00" stroke-width="5"/></svg>';
- s+=txt(836,564,'ST7789 240×240','middle','#aaa',9);
+ s+=txt(836,564,'ST7789','middle','#aaa',9);
  tft.forEach(n=>s+=pad(686,ty(n))+txt(698,ty(n)+4,n));
  s+='<rect x="670" y="320" width="288" height="270" rx="8" fill="url(#sh)"/>';
  /* fils : bus, couleur, broche ESP32, arrivée en y, couloir en x */
@@ -249,6 +290,13 @@ case VIRAGE_G1:
  box.innerHTML=s+'</svg>';
  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){box.classList.add('in');o.disconnect()}},{threshold:.2}).observe(box);
  $$('#buses button').forEach(b=>b.onclick=()=>{$$('#buses button').forEach(o=>o.setAttribute('aria-pressed',o===b));const v=b.dataset.b;box.classList.toggle('pick',v!=='all');box.querySelectorAll('g[data-bus]').forEach(g=>g.classList.toggle('on',g.dataset.bus===v))});
+ /* roulis de l'avion et correction de l'instrument */
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const fig=document.querySelector('.hz figure'),ac=[...fig.querySelectorAll('.ac')],lev=[...fig.querySelectorAll('.lev')],phi=document.getElementById('phi'),psi=document.getElementById('psi');let on=false;
+  const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v)+'°';
+  const tick=t=>{if(!on)return;const a=25*Math.sin(t/1600),r=Math.round(a);ac[0].setAttribute('transform',`rotate(${a} 180 110)`);ac[1].setAttribute('transform',`rotate(${a} 180 300)`);lev.forEach(l=>l.setAttribute('transform',`rotate(${-a} 180 300)`));phi.textContent=sg(r);psi.textContent=sg(-r);requestAnimationFrame(tick)};
+  new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(tick)}else if(!v)on=false}).observe(fig);
+ }
  /* reflet du verre qui suit le pointeur */
  addEventListener('pointermove',e=>{const g=e.target.closest&&e.target.closest('.glass');if(!g)return;const r=g.getBoundingClientRect();g.style.setProperty('--mx',e.clientX-r.left+'px');g.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});
 })();
