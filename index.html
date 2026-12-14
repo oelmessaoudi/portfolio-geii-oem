@@ -12,7 +12,7 @@
 <meta property="og:title" content="Portfolio d'Oussama El Messaoudi"><meta property="og:description" content="Électronique, systèmes embarqués et automatisme. Projets, compétences et CV.">
 <meta name="robots" content="max-image-preview:none"><meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"Portfolio d'Oussama El Messaoudi","url":"https://oelmessaoudi.github.io/portfolio-geii-oem/","inLanguage":"fr","mainEntity":{"@type":"Person","name":"Oussama El Messaoudi","givenName":"Oussama","familyName":"El Messaoudi","url":"https://oelmessaoudi.github.io/portfolio-geii-oem/","description":"Étudiant en BUT GEII à l'IUT de Troyes, électronique et systèmes embarqués","affiliation":{"@type":"CollegeOrUniversity","name":"IUT de Troyes"},"knowsAbout":["Électronique","Systèmes embarqués","Automatisme industriel","KiCad","ESP32","C++"],"sameAs":["https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/","https://github.com/oelmessaoudi"]}}</script>
-<script>try{if(localStorage.anim!=='off')document.documentElement.classList.add('anim')}catch(e){document.documentElement.classList.add('anim')}</script>
+<script>document.documentElement.classList.add('anim')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
@@ -238,7 +238,7 @@ footer button:hover,footer a:hover{color:var(--ink)}.fd{display:flex;gap:22px;fl
 <section id="contact"><div class="w"><h2 class="up">Contact</h2><p class="sub up">Une question sur un projet, ou un sujet à me proposer ?</p>
  <a class="btn" href="mailto:oussama.elmessaoudi@proton.me">oussama.elmessaoudi@proton.me</a>
  <div class="more"><a class="lk" href="tel:+33749403078">07 49 40 30 78</a><a class="lk" href="https://www.linkedin.com/in/oussama-el-messaoudi-a301b132b/" target="_blank" rel="me noopener">LinkedIn</a><a class="lk" href="CV_Oussama_ElMessaoudi.pdf" target="_blank" rel="noopener">CV en PDF</a></div>
- <footer><span>Portfolio d'Oussama El Messaoudi, IUT de Troyes</span><span class="fd"><a href="mentions-legales.html">Mentions légales</a><button id="anim" type="button">Couper les animations</button></span></footer>
+ <footer><span>Portfolio d'Oussama El Messaoudi, IUT de Troyes</span><a href="mentions-legales.html">Mentions légales</a></footer>
 </div></section>
 <dialog id="zoom" aria-label="Image agrandie"><button id="zx" type="button" aria-label="Fermer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2L14 14M14 2L2 14"/></svg></button><img alt=""><p></p></dialog>
 <script type="importmap">{"imports":{"motion":"https://cdn.jsdelivr.net/npm/motion@15.0.1/+esm","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.3.30/+esm"}}</script>
@@ -301,10 +301,9 @@ function setup(){
  $$('.btn').forEach(b=>{hover(b,()=>{animate(b,{scale:1.035},VIF);return()=>animate(b,{scale:1},VIF)});press(b,()=>{animate(b,{scale:.96},VIF);return()=>animate(b,{scale:b.matches(':hover')?1.035:1},VIF)})});
  R.classList.add('pret');
  return()=>{R.classList.remove('pret');$$('.wait').forEach(e=>e.classList.remove('wait'))}}
-let sc=null,ln=null,Lenis=null;const bt=$('#anim');
+let sc=null,ln=null,Lenis=null;
 const fluide=()=>{ln?.destroy();ln=Lenis&&R.classList.contains('anim')?new Lenis({autoRaf:true,lerp:.14,anchors:true,respectReducedMotion:false}):null};
-function regle(on){R.classList.toggle('anim',on);sc?.cancel();sc=on?scopeMotion(setup):null;fluide();bt.textContent=on?'Couper les animations':'Activer les animations';dispatchEvent(new Event('anim'))}
-bt.onclick=()=>{const on=!R.classList.contains('anim');try{localStorage.anim=on?'on':'off'}catch(e){}regle(on)};
+function regle(on){R.classList.toggle('anim',on);sc?.cancel();sc=on?scopeMotion(setup):null;fluide();dispatchEvent(new Event('anim'))}
 regle(R.classList.contains('anim'));
 addEventListener('zoom',()=>$('#zoom').open?ln?.stop():ln?.start());
 import('lenis').then(m=>{Lenis=m.default;fluide()}).catch(()=>{});
